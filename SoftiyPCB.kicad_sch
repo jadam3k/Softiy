@@ -826,6 +826,26 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 87.63) (xy 69.85 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b62172a-498e-4ccb-943c-1ba96fce34a7")
+	)
+	(wire
+		(pts
+			(xy 69.85 86.36) (xy 67.31 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13f979b5-2e9a-4816-95ff-2268aa516dfa")
+	)
+	(wire
+		(pts
 			(xy 52.07 86.36) (xy 55.88 86.36)
 		)
 		(stroke
@@ -938,7 +958,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener_Small")
-		(at 91.44 102.87 0)
+		(at 69.85 90.17 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -949,27 +969,29 @@
 		(fields_autoplaced yes)
 		(uuid "17f7b21f-62e9-478f-90ac-dcef5d65eec0")
 		(property "Reference" "D2"
-			(at 91.44 96.52 0)
+			(at 72.39 88.8999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "SMBJ40A"
-			(at 91.44 99.06 0)
+			(at 72.39 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C157525_SMB_L4_6-W3_6-LS5_3-RD"
-			(at 91.44 102.87 90)
+			(at 69.85 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -980,7 +1002,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Littelfuse-SMBJ40A_C157525.pdf"
-			(at 91.44 102.87 90)
+			(at 69.85 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -991,7 +1013,7 @@
 			)
 		)
 		(property "Description" "Zener diode, small symbol"
-			(at 91.44 102.87 0)
+			(at 69.85 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1002,7 +1024,7 @@
 			)
 		)
 		(property "LCSC" "C157525"
-			(at 91.44 102.87 0)
+			(at 69.85 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1013,7 +1035,7 @@
 			)
 		)
 		(property "Manufacturer" "Littelfuse(美国力特)"
-			(at 91.44 102.87 0)
+			(at 69.85 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

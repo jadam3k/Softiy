@@ -814,9 +814,19 @@
 			(embedded_fonts no)
 		)
 	)
+	(wire
+		(pts
+			(xy 52.07 86.36) (xy 55.88 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf1c4e57-b53b-497b-9dcd-5be43c400b14")
+	)
 	(symbol
 		(lib_id "lcsc_imported:KF128-5_08-2P")
-		(at 55.88 82.55 180)
+		(at 46.99 87.63 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -827,7 +837,7 @@
 		(fields_autoplaced yes)
 		(uuid "0244ea9a-1590-43d2-8492-0af3b36787bd")
 		(property "Reference" "U1"
-			(at 55.88 73.66 0)
+			(at 46.99 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -837,7 +847,7 @@
 			)
 		)
 		(property "Value" "KF128-5.08-2P"
-			(at 55.88 76.2 0)
+			(at 46.99 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -847,7 +857,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C474952_CONN-TH_P5_08_KF128-5_08-2P"
-			(at 55.88 72.39 0)
+			(at 46.99 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -858,7 +868,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2408211511_Cixi-Kefa-Elec-KF128-5-08-2P-AA_C474952.pdf"
-			(at 58.166 82.677 0)
+			(at 49.276 87.757 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -869,7 +879,7 @@
 			)
 		)
 		(property "Description" "KF128-5.08-2P"
-			(at 55.88 82.55 0)
+			(at 46.99 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -880,7 +890,7 @@
 			)
 		)
 		(property "LCSC" "C474952"
-			(at 55.88 82.55 0)
+			(at 46.99 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -891,7 +901,7 @@
 			)
 		)
 		(property "Manufacturer" "KEFA(科发)"
-			(at 55.88 82.55 0)
+			(at 46.99 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1122,7 +1132,7 @@
 	)
 	(symbol
 		(lib_id "Device:Fuse_Small")
-		(at 91.44 83.82 0)
+		(at 58.42 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1133,7 +1143,7 @@
 		(fields_autoplaced yes)
 		(uuid "c155593a-4661-4e7a-86d0-d4036eba5506")
 		(property "Reference" "U2"
-			(at 91.44 78.74 0)
+			(at 58.42 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1143,7 +1153,7 @@
 			)
 		)
 		(property "Value" "2A"
-			(at 91.44 81.28 0)
+			(at 58.42 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1153,7 +1163,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C179005_FUSE-SMD_L6_1-W2_6"
-			(at 91.44 83.82 0)
+			(at 58.42 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1164,7 +1174,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Littelfuse-0454002-MR_C179005.pdf"
-			(at 91.44 83.82 0)
+			(at 58.42 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1175,7 +1185,7 @@
 			)
 		)
 		(property "Description" "Fuse, small symbol"
-			(at 91.44 83.82 0)
+			(at 58.42 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1186,7 +1196,7 @@
 			)
 		)
 		(property "LCSC" "C179005"
-			(at 91.44 83.82 0)
+			(at 58.42 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1197,7 +1207,7 @@
 			)
 		)
 		(property "Manufacturer" "Littelfuse(美国力特)"
-			(at 91.44 83.82 0)
+			(at 58.42 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

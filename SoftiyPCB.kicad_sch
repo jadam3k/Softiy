@@ -816,7 +816,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:KF128-5_08-2P")
-		(at 58.42 71.12 180)
+		(at 55.88 82.55 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -827,7 +827,7 @@
 		(fields_autoplaced yes)
 		(uuid "0244ea9a-1590-43d2-8492-0af3b36787bd")
 		(property "Reference" "U1"
-			(at 58.42 62.23 0)
+			(at 55.88 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -837,7 +837,7 @@
 			)
 		)
 		(property "Value" "KF128-5.08-2P"
-			(at 58.42 64.77 0)
+			(at 55.88 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -847,7 +847,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C474952_CONN-TH_P5_08_KF128-5_08-2P"
-			(at 58.42 60.96 0)
+			(at 55.88 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -858,7 +858,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2408211511_Cixi-Kefa-Elec-KF128-5-08-2P-AA_C474952.pdf"
-			(at 60.706 71.247 0)
+			(at 58.166 82.677 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -869,7 +869,7 @@
 			)
 		)
 		(property "Description" "KF128-5.08-2P"
-			(at 58.42 71.12 0)
+			(at 55.88 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -880,7 +880,7 @@
 			)
 		)
 		(property "LCSC" "C474952"
-			(at 58.42 71.12 0)
+			(at 55.88 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -891,7 +891,7 @@
 			)
 		)
 		(property "Manufacturer" "KEFA(科发)"
-			(at 58.42 71.12 0)
+			(at 55.88 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1224,7 +1224,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized_Small")
-		(at 62.23 97.79 0)
+		(at 91.44 107.95 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1235,29 +1235,29 @@
 		(fields_autoplaced yes)
 		(uuid "ef90db6c-9501-425e-9023-e2f75823e5a5")
 		(property "Reference" "C1"
-			(at 64.77 95.9738 0)
+			(at 93.98 107.226 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "EEUFS2A470"
-			(at 64.77 98.5138 0)
+		(property "Value" "47uF"
+			(at 93.98 109.766 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C407995_CAP-TH_BD10_0-P5_00-D1_0-FD"
-			(at 62.23 97.79 0)
+			(at 91.44 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1268,7 +1268,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_PANASONIC-EEUFS2A470_C407995.pdf"
-			(at 62.23 97.79 0)
+			(at 91.44 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1279,7 +1279,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
-			(at 62.23 97.79 0)
+			(at 91.44 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1290,7 +1290,7 @@
 			)
 		)
 		(property "LCSC" "C407995"
-			(at 62.23 97.79 0)
+			(at 91.44 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1301,7 +1301,7 @@
 			)
 		)
 		(property "Manufacturer" "PANASONIC(松下)"
-			(at 62.23 97.79 0)
+			(at 91.44 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

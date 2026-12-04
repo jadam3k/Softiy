@@ -2026,6 +2026,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 106.68) (xy 71.12 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30e7b461-d2de-431e-98b0-b8f452302315")
+	)
+	(wire
+		(pts
 			(xy 35.56 102.87) (xy 45.72 102.87)
 		)
 		(stroke
@@ -2176,6 +2186,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 100.33) (xy 74.93 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "640a41c6-8f01-4154-aeda-0d28f110fe1c")
+	)
+	(wire
+		(pts
 			(xy 45.72 95.25) (xy 55.88 95.25)
 		)
 		(stroke
@@ -2193,6 +2213,16 @@
 			(type default)
 		)
 		(uuid "66509eb0-9287-491a-bd82-fef3b2efea90")
+	)
+	(wire
+		(pts
+			(xy 71.12 111.76) (xy 71.12 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67dea991-2190-467f-b657-e6d7525f153a")
 	)
 	(wire
 		(pts
@@ -3084,6 +3114,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 71.12 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "340fa3e7-b3fb-4c25-94e6-9c7bb340a9fd")
+		(property "Reference" "#PWR08"
+			(at 71.12 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 71.12 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f2e8c9a-2b5b-4888-a492-182fbc444f9f")
+		)
+		(instances
+			(project "SoftiyPCB"
+				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 35.56 104.14 0)
 		(unit 1)
 		(body_style 1)
@@ -3162,7 +3270,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 86.36 129.54 0)
+		(at 71.12 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3173,7 +3281,7 @@
 		(fields_autoplaced yes)
 		(uuid "3b4683e0-5d30-476c-8aae-543871e4da0c")
 		(property "Reference" "R1"
-			(at 88.9 128.2699 0)
+			(at 73.66 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3184,7 +3292,7 @@
 			)
 		)
 		(property "Value" "64.9k"
-			(at 88.9 130.8099 0)
+			(at 73.66 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3195,7 +3303,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C137692_R0603"
-			(at 86.36 129.54 0)
+			(at 71.12 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3206,7 +3314,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0603FR-0764K9L_C137692.pdf"
-			(at 86.36 129.54 0)
+			(at 71.12 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3217,7 +3325,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 86.36 129.54 0)
+			(at 71.12 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3228,7 +3336,7 @@
 			)
 		)
 		(property "LCSC" "C137692"
-			(at 86.36 129.54 0)
+			(at 71.12 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3239,7 +3347,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO(国巨)"
-			(at 86.36 129.54 0)
+			(at 71.12 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

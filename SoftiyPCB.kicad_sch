@@ -5,14 +5,21 @@
 	(uuid "93022c58-3673-41a3-ae57-ef2ff6463f52")
 	(paper "A4")
 	(lib_symbols
-		(symbol "lcsc_imported:0454002_MR"
+		(symbol "Device:Fuse_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 1.27 0)
+			(property "Reference" "F"
+				(at 0 -1.524 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -21,8 +28,8 @@
 					)
 				)
 			)
-			(property "Value" "0454002.MR"
-				(at 0 -2.54 0)
+			(property "Value" "Fuse_Small"
+				(at 0 1.524 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -31,29 +38,7 @@
 					)
 				)
 			)
-			(property "Footprint" "lcsc_footprints:C179005_FUSE-SMD_L6_1-W2_6"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Littelfuse-0454002-MR_C179005.pdf"
-				(at -2.286 0.127 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "0454002.MR"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -64,7 +49,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C179005"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -75,7 +60,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "Littelfuse(美国力特)"
+			(property "Description" "Fuse, small symbol"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -86,21 +71,43 @@
 					)
 				)
 			)
-			(symbol "0454002_MR_1_1"
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_Small_0_1"
 				(rectangle
-					(start -2.54 1.016)
-					(end 2.54 -1.016)
+					(start -1.27 0.508)
+					(end 1.27 -0.508)
 					(stroke
 						(width 0)
 						(type default)
 					)
 					(fill
-						(type background)
+						(type none)
 					)
 				)
 				(polyline
 					(pts
-						(xy -2.54 0) (xy 2.54 0)
+						(xy -1.27 0) (xy 1.27 0)
 					)
 					(stroke
 						(width 0)
@@ -110,38 +117,40 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
+			)
+			(symbol "Fuse_Small_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.27)
+					(name ""
 						(effects
 							(font
-								(size 1 1)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1 1)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
-				(pin unspecified line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.27)
+					(name ""
 						(effects
 							(font
-								(size 1 1)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1 1)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -396,8 +405,8 @@
 		)
 	)
 	(symbol
-		(lib_id "lcsc_imported:0454002_MR")
-		(at 99.06 86.36 0)
+		(lib_id "Device:Fuse_Small")
+		(at 91.44 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -408,7 +417,7 @@
 		(fields_autoplaced yes)
 		(uuid "c155593a-4661-4e7a-86d0-d4036eba5506")
 		(property "Reference" "U2"
-			(at 99.06 80.01 0)
+			(at 91.44 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -418,7 +427,7 @@
 			)
 		)
 		(property "Value" "0454002.MR"
-			(at 99.06 82.55 0)
+			(at 91.44 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -428,7 +437,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C179005_FUSE-SMD_L6_1-W2_6"
-			(at 99.06 96.52 0)
+			(at 91.44 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -439,7 +448,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Littelfuse-0454002-MR_C179005.pdf"
-			(at 96.774 86.233 0)
+			(at 91.44 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -449,8 +458,8 @@
 				)
 			)
 		)
-		(property "Description" "0454002.MR"
-			(at 99.06 86.36 0)
+		(property "Description" "Fuse, small symbol"
+			(at 91.44 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -461,7 +470,7 @@
 			)
 		)
 		(property "LCSC" "C179005"
-			(at 99.06 86.36 0)
+			(at 91.44 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -472,7 +481,7 @@
 			)
 		)
 		(property "Manufacturer" "Littelfuse(美国力特)"
-			(at 99.06 86.36 0)
+			(at 91.44 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -931,6 +931,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 92.71) (xy 83.82 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "465484ad-a297-4f16-aa66-cf3c9fa15747")
+	)
+	(wire
+		(pts
 			(xy 69.85 93.98) (xy 83.82 93.98)
 		)
 		(stroke
@@ -978,6 +988,16 @@
 			(type default)
 		)
 		(uuid "bf1c4e57-b53b-497b-9dcd-5be43c400b14")
+	)
+	(wire
+		(pts
+			(xy 83.82 86.36) (xy 83.82 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fecf23aa-cffb-4ca7-8a03-a861ee2b57c5")
 	)
 	(symbol
 		(lib_id "power:GND")

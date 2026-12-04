@@ -1765,6 +1765,12 @@
 		(color 0 0 0 0)
 		(uuid "fc1d3883-f69e-4f98-ad75-6c4303358943")
 	)
+	(junction
+		(at 110.49 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff4ed0a7-ad6b-4710-abad-5dd33a0ab9a4")
+	)
 	(no_connect
 		(at 102.87 101.6)
 		(uuid "bda137a5-bda8-40d8-b27f-94321e0c0302")
@@ -1888,6 +1894,16 @@
 			(type default)
 		)
 		(uuid "421988f5-30e4-46b0-b56d-d4cf50e0d41d")
+	)
+	(wire
+		(pts
+			(xy 110.49 105.41) (xy 110.49 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "452dd571-7e0a-4bf5-b631-f72cd5e93c2b")
 	)
 	(wire
 		(pts
@@ -2081,6 +2097,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 105.41) (xy 110.49 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8282cbc6-6180-4dfe-9660-e44eee7c26b8")
+	)
+	(wire
+		(pts
 			(xy 35.56 102.87) (xy 35.56 104.14)
 		)
 		(stroke
@@ -2268,6 +2294,16 @@
 			(type default)
 		)
 		(uuid "f1a525dc-a8c9-4863-881b-9aeeb9e6bb65")
+	)
+	(wire
+		(pts
+			(xy 110.49 104.14) (xy 102.87 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2f22ca2-a00c-4e45-beda-2c09b8d1d76c")
 	)
 	(wire
 		(pts
@@ -3893,8 +3929,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 110.49 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8dcb0273-0d8f-4025-ab4a-5585142802b4")
+		(property "Reference" "#PWR06"
+			(at 110.49 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 110.49 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 110.49 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26e029a4-be6c-4df1-8323-200188037a5b")
+		)
+		(instances
+			(project "SoftiyPCB"
+				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
-		(at 113.03 152.4 0)
+		(at 110.49 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3905,7 +4019,7 @@
 		(fields_autoplaced yes)
 		(uuid "aad2c438-3864-4100-857c-0ee39256fec9")
 		(property "Reference" "R3"
-			(at 115.57 151.1299 0)
+			(at 113.03 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3916,7 +4030,7 @@
 			)
 		)
 		(property "Value" "24.9k"
-			(at 115.57 153.6699 0)
+			(at 113.03 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3927,7 +4041,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C137761_R0603"
-			(at 113.03 152.4 0)
+			(at 110.49 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3938,7 +4052,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0603FR-0724K9L_C137761.pdf"
-			(at 113.03 152.4 0)
+			(at 110.49 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3949,7 +4063,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 113.03 152.4 0)
+			(at 110.49 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3960,7 +4074,7 @@
 			)
 		)
 		(property "LCSC" "C137761"
-			(at 113.03 152.4 0)
+			(at 110.49 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3971,7 +4085,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO(国巨)"
-			(at 113.03 152.4 0)
+			(at 110.49 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

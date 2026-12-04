@@ -929,6 +929,22 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction
+		(at 69.85 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0931fca6-8af4-4986-98be-8950a38c35ec")
+	)
+	(wire
+		(pts
+			(xy 67.31 86.36) (xy 69.85 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07e3280d-861c-496b-b710-b7a0a2a9e4bd")
+	)
 	(wire
 		(pts
 			(xy 83.82 92.71) (xy 83.82 93.98)
@@ -951,6 +967,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 93.98) (xy 69.85 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "584752fb-17c6-494d-ae0b-97a857dac42f")
+	)
+	(wire
+		(pts
 			(xy 52.07 88.9) (xy 53.34 88.9)
 		)
 		(stroke
@@ -958,6 +984,16 @@
 			(type default)
 		)
 		(uuid "66509eb0-9287-491a-bd82-fef3b2efea90")
+	)
+	(wire
+		(pts
+			(xy 60.96 86.36) (xy 62.23 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6be93d1a-8f2b-4d1e-826d-bbdebe72cc8a")
 	)
 	(wire
 		(pts
@@ -988,6 +1024,16 @@
 			(type default)
 		)
 		(uuid "bf1c4e57-b53b-497b-9dcd-5be43c400b14")
+	)
+	(wire
+		(pts
+			(xy 69.85 86.36) (xy 69.85 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1a525dc-a8c9-4863-881b-9aeeb9e6bb65")
 	)
 	(wire
 		(pts
@@ -1181,7 +1227,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener_Small")
-		(at 69.85 90.17 90)
+		(at 69.85 90.17 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1199,7 +1245,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "SMBJ40A"
@@ -1210,7 +1256,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C157525_SMB_L4_6-W3_6-LS5_3-RD"

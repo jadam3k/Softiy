@@ -816,6 +816,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 86.36) (xy 62.23 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b44840c-cc3b-4bd9-8ac5-20479135f9ae")
+	)
+	(wire
+		(pts
 			(xy 52.07 86.36) (xy 55.88 86.36)
 		)
 		(stroke
@@ -1030,7 +1040,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky_Small")
-		(at 91.44 92.71 0)
+		(at 64.77 86.36 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1041,7 +1051,7 @@
 		(fields_autoplaced yes)
 		(uuid "6ac42105-ce56-4819-8f28-b7fc2b2624c8")
 		(property "Reference" "D1"
-			(at 91.186 86.36 0)
+			(at 65.024 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1051,7 +1061,7 @@
 			)
 		)
 		(property "Value" "SS510"
-			(at 91.186 88.9 0)
+			(at 65.024 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1061,7 +1071,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C19229_SMC_L7_1-W6_2-LS8_1-R-RD"
-			(at 91.44 92.71 90)
+			(at 64.77 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1072,7 +1082,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2408090954_MDD-Microdiode-Semiconductor-SS510C_C19229.pdf"
-			(at 91.44 92.71 90)
+			(at 64.77 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1083,7 +1093,7 @@
 			)
 		)
 		(property "Description" "Schottky diode, small symbol"
-			(at 91.44 92.71 0)
+			(at 64.77 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1094,7 +1104,7 @@
 			)
 		)
 		(property "LCSC" "C19229"
-			(at 91.44 92.71 0)
+			(at 64.77 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1105,7 +1115,7 @@
 			)
 		)
 		(property "Manufacturer" "MDD(辰达半导体)"
-			(at 91.44 92.71 0)
+			(at 64.77 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -1296,8 +1296,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 1.27 0)
+			(property "Reference" "U3"
+				(at 0 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1307,7 +1307,7 @@
 				)
 			)
 			(property "Value" "LMR38020SDDAR"
-				(at 0 -2.54 0)
+				(at 0 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1467,7 +1467,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 13.97 -1.27 180)
+					(at 13.97 -5.08 180)
 					(length 2.54)
 					(name "FB"
 						(effects
@@ -1485,7 +1485,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 13.97 -3.81 180)
+					(at 13.97 -2.54 180)
 					(length 2.54)
 					(name "PG"
 						(effects
@@ -1503,7 +1503,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 13.97 1.27 180)
+					(at 13.97 5.08 180)
 					(length 2.54)
 					(name "BOOT"
 						(effects
@@ -1521,7 +1521,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 13.97 3.81 180)
+					(at 13.97 1.27 180)
 					(length 2.54)
 					(name "SW"
 						(effects
@@ -3176,8 +3176,8 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 118.11 88.9 0)
-		(mirror y)
+		(at 106.68 90.17 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3187,7 +3187,7 @@
 		(dnp no)
 		(uuid "6b3b4bf7-3091-4b95-8256-a8d7c9b0a9bb")
 		(property "Reference" "C7"
-			(at 115.57 87.6299 0)
+			(at 103.505 97.1551 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3198,7 +3198,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 115.57 90.1699 0)
+			(at 103.505 94.6151 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3209,7 +3209,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C268011_C0603"
-			(at 118.11 88.9 0)
+			(at 106.68 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3220,7 +3220,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811011224_Taiyo-Yuden-HMK107B7104KAHT_C268011.pdf"
-			(at 118.11 88.9 0)
+			(at 106.68 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3231,7 +3231,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 118.11 99.06 0)
+			(at 116.84 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3242,7 +3242,7 @@
 			)
 		)
 		(property "LCSC" "C268011"
-			(at 118.11 88.9 0)
+			(at 106.68 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3253,7 +3253,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN(太诱)"
-			(at 118.11 88.9 0)
+			(at 106.68 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

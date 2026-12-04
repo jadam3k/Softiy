@@ -3187,7 +3187,7 @@
 		(dnp no)
 		(uuid "6b3b4bf7-3091-4b95-8256-a8d7c9b0a9bb")
 		(property "Reference" "C7"
-			(at 103.505 97.1551 90)
+			(at 107.696 87.376 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3198,7 +3198,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 103.505 94.6151 90)
+			(at 109.728 85.598 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

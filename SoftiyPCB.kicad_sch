@@ -2185,7 +2185,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RC0603FR-0724K9L"
+		(property "Value" "24.9k"
 			(at 115.57 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)

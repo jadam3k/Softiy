@@ -1937,6 +1937,16 @@
 	)
 	(wire
 		(pts
+			(xy 102.87 93.98) (xy 104.14 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78899752-1939-4e17-9542-7cbc66ccd596")
+	)
+	(wire
+		(pts
 			(xy 62.23 63.5) (xy 62.23 64.77)
 		)
 		(stroke
@@ -2027,6 +2037,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 90.17) (xy 104.14 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d20911ea-2714-4eec-a5f3-7beec5c9d866")
+	)
+	(wire
+		(pts
 			(xy 45.72 102.87) (xy 45.72 101.6)
 		)
 		(stroke
@@ -2054,6 +2074,16 @@
 			(type default)
 		)
 		(uuid "f1a525dc-a8c9-4863-881b-9aeeb9e6bb65")
+	)
+	(wire
+		(pts
+			(xy 104.14 90.17) (xy 105.41 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9a4244b-7623-4ec6-b326-e70eb446d218")
 	)
 	(wire
 		(pts
@@ -3176,7 +3206,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 106.68 90.17 90)
+		(at 107.95 90.17 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -3187,7 +3217,7 @@
 		(dnp no)
 		(uuid "6b3b4bf7-3091-4b95-8256-a8d7c9b0a9bb")
 		(property "Reference" "C7"
-			(at 107.95 85.598 90)
+			(at 109.22 85.598 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3198,7 +3228,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 109.728 87.376 90)
+			(at 110.998 87.376 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3209,7 +3239,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C268011_C0603"
-			(at 106.68 90.17 0)
+			(at 107.95 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3220,7 +3250,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811011224_Taiyo-Yuden-HMK107B7104KAHT_C268011.pdf"
-			(at 106.68 90.17 0)
+			(at 107.95 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3231,7 +3261,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 116.84 90.17 0)
+			(at 118.11 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3242,7 +3272,7 @@
 			)
 		)
 		(property "LCSC" "C268011"
-			(at 106.68 90.17 0)
+			(at 107.95 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3253,7 +3283,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN(太诱)"
-			(at 106.68 90.17 0)
+			(at 107.95 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

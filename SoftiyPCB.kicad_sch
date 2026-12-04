@@ -1700,7 +1700,7 @@
 		(uuid "78163e8d-6b88-452a-bebd-80ced92cc6b1")
 	)
 	(junction
-		(at 68.58 95.25)
+		(at 71.12 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "80cb4af9-57e1-4710-9980-83c9e8dbf6fb")
@@ -1731,7 +1731,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 97.79) (xy 68.58 97.79)
+			(xy 74.93 97.79) (xy 71.12 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1751,7 +1751,17 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 97.79) (xy 68.58 95.25)
+			(xy 88.9 88.9) (xy 86.36 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a19890c-2b64-46a1-98b9-58bb0368231b")
+	)
+	(wire
+		(pts
+			(xy 71.12 97.79) (xy 71.12 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1828,6 +1838,16 @@
 			(type default)
 		)
 		(uuid "4bdc255b-8a1c-4c48-b720-8c392f7aebf4")
+	)
+	(wire
+		(pts
+			(xy 88.9 90.17) (xy 88.9 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ffd93fb-0b8d-4a9d-a1d8-d6d6a8bd9fb6")
 	)
 	(wire
 		(pts
@@ -1931,6 +1951,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 88.9) (xy 86.36 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "984313df-85ff-4a56-b003-c2872ba57564")
+	)
+	(wire
+		(pts
 			(xy 76.2 57.15) (xy 62.23 57.15)
 		)
 		(stroke
@@ -1941,23 +1971,13 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 95.25) (xy 68.58 95.25)
+			(xy 66.04 95.25) (xy 74.93 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a782e8f1-df60-4865-8455-55cc6733d693")
-	)
-	(wire
-		(pts
-			(xy 68.58 95.25) (xy 74.93 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b6990f2e-d22b-449c-8e71-58714cad60bb")
 	)
 	(wire
 		(pts
@@ -3445,6 +3465,85 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 86.36 90.17 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ad3873f6-306f-431e-87b8-4dcdd6151871")
+		(property "Reference" "#PWR04"
+			(at 80.01 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 82.55 90.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 86.36 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53d257b7-8b62-4fb1-b1ee-e327bf2d4f45")
+		)
+		(instances
+			(project "SoftiyPCB"
+				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)

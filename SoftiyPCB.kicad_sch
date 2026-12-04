@@ -979,26 +979,6 @@
 		)
 		(uuid "bf1c4e57-b53b-497b-9dcd-5be43c400b14")
 	)
-	(wire
-		(pts
-			(xy 83.82 92.71) (xy 83.82 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf71c963-6890-48ff-b051-2a441690cd1d")
-	)
-	(wire
-		(pts
-			(xy 83.82 87.63) (xy 83.82 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cdcd73fd-6d0f-4fbc-bb86-25dc4c9d564f")
-	)
 	(symbol
 		(lib_id "power:GND")
 		(at 69.85 95.25 0)
@@ -1567,7 +1547,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized_Small")
-		(at 83.82 90.17 180)
+		(at 83.82 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1578,25 +1558,25 @@
 		(fields_autoplaced yes)
 		(uuid "ef90db6c-9501-425e-9023-e2f75823e5a5")
 		(property "Reference" "C1"
-			(at 86.36 89.446 0)
+			(at 86.36 88.3538 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "47uF"
-			(at 86.36 91.986 0)
+			(at 86.36 90.8938 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C407995_CAP-TH_BD10_0-P5_00-D1_0-FD"

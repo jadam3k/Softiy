@@ -1676,22 +1676,34 @@
 		)
 	)
 	(junction
+		(at 66.04 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06d40313-9e74-46f7-a737-f31417c7869e")
+	)
+	(junction
 		(at 62.23 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0931fca6-8af4-4986-98be-8950a38c35ec")
 	)
 	(junction
-		(at 55.88 104.14)
+		(at 55.88 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51256703-7b76-4fb5-80a7-a4bafb642b2e")
 	)
 	(junction
-		(at 55.88 96.52)
+		(at 55.88 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78163e8d-6b88-452a-bebd-80ced92cc6b1")
+	)
+	(junction
+		(at 68.58 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80cb4af9-57e1-4710-9980-83c9e8dbf6fb")
 	)
 	(junction
 		(at 62.23 64.77)
@@ -1700,22 +1712,32 @@
 		(uuid "a0b1cc1c-3c98-413e-acd6-d9537dd3d2b1")
 	)
 	(junction
-		(at 35.56 104.14)
+		(at 35.56 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbbfab1b-e39a-4bc7-9443-85d6ffbe2f6e")
 	)
 	(junction
-		(at 45.72 104.14)
+		(at 45.72 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "db0fbf08-3d3d-4738-9b59-162a27cff62f")
 	)
 	(junction
-		(at 45.72 96.52)
+		(at 45.72 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec45ebf8-16e6-43e0-9396-ad205dc053cc")
+	)
+	(wire
+		(pts
+			(xy 74.93 97.79) (xy 68.58 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06bf249f-12a7-429b-802d-c2a5e8949c31")
 	)
 	(wire
 		(pts
@@ -1729,7 +1751,17 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 104.14) (xy 55.88 104.14)
+			(xy 68.58 97.79) (xy 68.58 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "218d64eb-7908-4078-8c8a-2029a2ca66d1")
+	)
+	(wire
+		(pts
+			(xy 66.04 102.87) (xy 55.88 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1739,7 +1771,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 96.52) (xy 66.04 96.52)
+			(xy 55.88 95.25) (xy 66.04 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1749,7 +1781,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 104.14) (xy 45.72 104.14)
+			(xy 35.56 102.87) (xy 45.72 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1769,7 +1801,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 96.52) (xy 55.88 97.79)
+			(xy 55.88 95.25) (xy 55.88 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1779,7 +1811,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 104.14) (xy 45.72 104.14)
+			(xy 55.88 102.87) (xy 45.72 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1799,7 +1831,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 102.87) (xy 66.04 104.14)
+			(xy 66.04 101.6) (xy 66.04 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1819,7 +1851,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 97.79) (xy 35.56 96.52)
+			(xy 35.56 96.52) (xy 35.56 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1829,7 +1861,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 96.52) (xy 55.88 96.52)
+			(xy 45.72 95.25) (xy 55.88 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1869,7 +1901,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 96.52) (xy 45.72 96.52)
+			(xy 35.56 95.25) (xy 45.72 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1889,7 +1921,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 104.14) (xy 35.56 105.41)
+			(xy 35.56 102.87) (xy 35.56 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1909,6 +1941,26 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 95.25) (xy 68.58 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a782e8f1-df60-4865-8455-55cc6733d693")
+	)
+	(wire
+		(pts
+			(xy 68.58 95.25) (xy 74.93 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6990f2e-d22b-449c-8e71-58714cad60bb")
+	)
+	(wire
+		(pts
 			(xy 45.72 57.15) (xy 48.26 57.15)
 		)
 		(stroke
@@ -1919,7 +1971,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 96.52) (xy 45.72 97.79)
+			(xy 45.72 95.25) (xy 45.72 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1929,7 +1981,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 96.52) (xy 66.04 97.79)
+			(xy 66.04 95.25) (xy 66.04 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1939,7 +1991,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 104.14) (xy 45.72 102.87)
+			(xy 45.72 102.87) (xy 45.72 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1949,7 +2001,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 102.87) (xy 35.56 104.14)
+			(xy 35.56 101.6) (xy 35.56 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1979,7 +2031,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 102.87) (xy 55.88 104.14)
+			(xy 55.88 101.6) (xy 55.88 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1998,7 +2050,7 @@
 		(uuid "252c4b37-f114-47cb-bc0d-fe044da700c9")
 	)
 	(label "VIN_PROT"
-		(at 35.56 96.52 180)
+		(at 35.56 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2189,7 +2241,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 55.88 100.33 0)
+		(at 55.88 99.06 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2200,7 +2252,7 @@
 		(dnp no)
 		(uuid "0b827e30-a7db-4034-8293-c37154697921")
 		(property "Reference" "C6"
-			(at 53.34 99.0599 0)
+			(at 53.34 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2211,7 +2263,7 @@
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 53.34 101.5999 0)
+			(at 53.34 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2222,7 +2274,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C92775_C1210"
-			(at 55.88 100.33 0)
+			(at 55.88 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2233,7 +2285,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2211282300_Taiyo-Yuden-HMK325B7225KN-T_C92775.pdf"
-			(at 55.88 100.33 0)
+			(at 55.88 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2244,7 +2296,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 55.88 110.49 0)
+			(at 55.88 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2255,7 +2307,7 @@
 			)
 		)
 		(property "LCSC" "C92775"
-			(at 55.88 100.33 0)
+			(at 55.88 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2266,7 +2318,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN(太诱)"
-			(at 55.88 100.33 0)
+			(at 55.88 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2499,7 +2551,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 35.56 105.41 0)
+		(at 35.56 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2510,7 +2562,7 @@
 		(fields_autoplaced yes)
 		(uuid "3970df3b-b5dd-4c20-b2d8-6fb22af0c18b")
 		(property "Reference" "#PWR03"
-			(at 35.56 111.76 0)
+			(at 35.56 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2521,7 +2573,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 35.56 110.49 0)
+			(at 35.56 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2531,7 +2583,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 35.56 105.41 0)
+			(at 35.56 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2542,7 +2594,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 105.41 0)
+			(at 35.56 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2553,7 +2605,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 35.56 105.41 0)
+			(at 35.56 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2681,7 +2733,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 35.56 100.33 0)
+		(at 35.56 99.06 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2692,7 +2744,7 @@
 		(dnp no)
 		(uuid "3f60e36c-6386-4512-b39a-ca96194d34a0")
 		(property "Reference" "C2"
-			(at 33.02 99.0599 0)
+			(at 33.02 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2703,7 +2755,7 @@
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 33.02 101.5999 0)
+			(at 33.02 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2714,7 +2766,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C92775_C1210"
-			(at 35.56 100.33 0)
+			(at 35.56 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2725,7 +2777,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2211282300_Taiyo-Yuden-HMK325B7225KN-T_C92775.pdf"
-			(at 35.56 100.33 0)
+			(at 35.56 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2736,7 +2788,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 35.56 110.49 0)
+			(at 35.56 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2747,7 +2799,7 @@
 			)
 		)
 		(property "LCSC" "C92775"
-			(at 35.56 100.33 0)
+			(at 35.56 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2758,7 +2810,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN(太诱)"
-			(at 35.56 100.33 0)
+			(at 35.56 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3192,7 +3244,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 66.04 100.33 0)
+		(at 66.04 99.06 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3203,7 +3255,7 @@
 		(dnp no)
 		(uuid "77382b4a-38d2-4f22-b99a-fbff371271a8")
 		(property "Reference" "C3"
-			(at 63.5 99.0599 0)
+			(at 63.5 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3214,7 +3266,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 63.5 101.5999 0)
+			(at 63.5 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3225,7 +3277,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C268011_C0603"
-			(at 66.04 100.33 0)
+			(at 66.04 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3236,7 +3288,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811011224_Taiyo-Yuden-HMK107B7104KAHT_C268011.pdf"
-			(at 66.04 100.33 0)
+			(at 66.04 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3247,7 +3299,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 66.04 110.49 0)
+			(at 66.04 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3258,7 +3310,7 @@
 			)
 		)
 		(property "LCSC" "C268011"
-			(at 66.04 100.33 0)
+			(at 66.04 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3269,7 +3321,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN(太诱)"
-			(at 66.04 100.33 0)
+			(at 66.04 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3400,7 +3452,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 45.72 100.33 0)
+		(at 45.72 99.06 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3411,7 +3463,7 @@
 		(dnp no)
 		(uuid "b44d14c1-6f57-4a14-be37-11c5f47dbe2e")
 		(property "Reference" "C5"
-			(at 43.18 99.0599 0)
+			(at 43.18 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3422,7 +3474,7 @@
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 43.18 101.5999 0)
+			(at 43.18 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3433,7 +3485,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C92775_C1210"
-			(at 45.72 100.33 0)
+			(at 45.72 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3444,7 +3496,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2211282300_Taiyo-Yuden-HMK325B7225KN-T_C92775.pdf"
-			(at 45.72 100.33 0)
+			(at 45.72 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3455,7 +3507,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 45.72 110.49 0)
+			(at 45.72 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3466,7 +3518,7 @@
 			)
 		)
 		(property "LCSC" "C92775"
-			(at 45.72 100.33 0)
+			(at 45.72 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3477,7 +3529,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN(太诱)"
-			(at 45.72 100.33 0)
+			(at 45.72 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

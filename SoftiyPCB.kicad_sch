@@ -1688,6 +1688,12 @@
 		(uuid "0931fca6-8af4-4986-98be-8950a38c35ec")
 	)
 	(junction
+		(at 111.76 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c3374f4-014b-4aaa-ad6a-eec42e0236ed")
+	)
+	(junction
 		(at 55.88 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1797,6 +1803,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 91.44) (xy 111.76 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cc7d5e4-83fd-424e-81c1-488aa3e5972d")
+	)
+	(wire
+		(pts
 			(xy 35.56 102.87) (xy 45.72 102.87)
 		)
 		(stroke
@@ -1804,6 +1820,16 @@
 			(type default)
 		)
 		(uuid "37f17036-52c6-43b2-982a-0249af9bce3a")
+	)
+	(wire
+		(pts
+			(xy 110.49 91.44) (xy 111.76 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "421988f5-30e4-46b0-b56d-d4cf50e0d41d")
 	)
 	(wire
 		(pts
@@ -2007,6 +2033,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 97.79) (xy 113.03 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adecfcab-7ffa-436c-963a-81fbce21ed3a")
+	)
+	(wire
+		(pts
 			(xy 45.72 57.15) (xy 48.26 57.15)
 		)
 		(stroke
@@ -2037,7 +2073,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 90.17) (xy 104.14 93.98)
+			(xy 104.14 91.44) (xy 104.14 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2067,6 +2103,16 @@
 	)
 	(wire
 		(pts
+			(xy 102.87 97.79) (xy 111.76 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eff46500-ecb2-48cf-b7df-ac6dd05ae603")
+	)
+	(wire
+		(pts
 			(xy 62.23 57.15) (xy 62.23 58.42)
 		)
 		(stroke
@@ -2077,7 +2123,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 90.17) (xy 105.41 90.17)
+			(xy 104.14 91.44) (xy 105.41 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2411,7 +2457,7 @@
 	)
 	(symbol
 		(lib_id "Device:L_Small")
-		(at 110.49 144.78 90)
+		(at 115.57 97.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2422,7 +2468,7 @@
 		(fields_autoplaced yes)
 		(uuid "15bd2a6a-8494-49bc-ac1f-b8cd63652379")
 		(property "Reference" "L1"
-			(at 110.49 139.7 90)
+			(at 115.57 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2432,7 +2478,7 @@
 			)
 		)
 		(property "Value" "15uH"
-			(at 110.49 142.24 90)
+			(at 115.57 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2442,7 +2488,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C780183_IND-SMD_L10_0-W10_0_MDA1040-220M"
-			(at 110.49 144.78 0)
+			(at 115.57 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2453,7 +2499,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_BOURNS-SRP1038A-150M_C780183.pdf"
-			(at 110.49 144.78 0)
+			(at 115.57 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2464,7 +2510,7 @@
 			)
 		)
 		(property "Description" "Inductor, small symbol"
-			(at 110.49 144.78 0)
+			(at 115.57 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2475,7 +2521,7 @@
 			)
 		)
 		(property "LCSC" "C780183"
-			(at 110.49 144.78 0)
+			(at 115.57 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2486,7 +2532,7 @@
 			)
 		)
 		(property "Manufacturer" "BOURNS"
-			(at 110.49 144.78 0)
+			(at 115.57 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3206,7 +3252,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 107.95 90.17 90)
+		(at 107.95 91.44 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -3217,7 +3263,7 @@
 		(dnp no)
 		(uuid "6b3b4bf7-3091-4b95-8256-a8d7c9b0a9bb")
 		(property "Reference" "C7"
-			(at 109.22 85.598 90)
+			(at 109.22 86.868 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3228,7 +3274,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 110.998 87.376 90)
+			(at 110.998 88.646 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3239,7 +3285,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C268011_C0603"
-			(at 107.95 90.17 0)
+			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3250,7 +3296,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811011224_Taiyo-Yuden-HMK107B7104KAHT_C268011.pdf"
-			(at 107.95 90.17 0)
+			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3261,7 +3307,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 118.11 90.17 0)
+			(at 118.11 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3272,7 +3318,7 @@
 			)
 		)
 		(property "LCSC" "C268011"
-			(at 107.95 90.17 0)
+			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3283,7 +3329,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN(太诱)"
-			(at 107.95 90.17 0)
+			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -2006,8 +2006,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 1.27 0)
+			(property "Reference" "U5"
+				(at 0 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2017,7 +2017,7 @@
 				)
 			)
 			(property "Value" "TCAN1042HGVDRQ1"
-				(at 0 -2.54 0)
+				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2134,7 +2134,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 1.27 0)
+					(at -12.7 -5.08 0)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -2170,7 +2170,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 -3.81 0)
+					(at -12.7 1.27 0)
 					(length 2.54)
 					(name "RXD"
 						(effects
@@ -3790,6 +3790,16 @@
 			(type default)
 		)
 		(uuid "80a83c9b-ee43-4ba2-92ce-f486d5a54216")
+	)
+	(wire
+		(pts
+			(xy 54.61 120.65) (xy 64.77 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81d2973d-72f5-401f-9d55-2ebecb3f1153")
 	)
 	(wire
 		(pts
@@ -8183,7 +8193,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 58.42 120.65 90)
+		(at 54.61 120.65 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8194,7 +8204,7 @@
 		(fields_autoplaced yes)
 		(uuid "d3fbcf77-574a-4314-bfec-63b9172577ab")
 		(property "Reference" "#PWR017"
-			(at 62.23 120.65 0)
+			(at 58.42 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8205,7 +8215,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 54.61 120.6499 90)
+			(at 50.8 120.6499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8216,7 +8226,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 120.65 0)
+			(at 54.61 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8227,7 +8237,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 120.65 0)
+			(at 54.61 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8238,7 +8248,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 58.42 120.65 0)
+			(at 54.61 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

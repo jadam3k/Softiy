@@ -4168,7 +4168,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 162.56 57.15 0)
+		(at 194.31 100.33 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4179,7 +4179,7 @@
 		(dnp no)
 		(uuid "465379f6-81fc-42d6-81a6-c3df0d1f42c9")
 		(property "Reference" "C11"
-			(at 160.02 55.8799 0)
+			(at 191.77 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4190,7 +4190,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 160.02 58.4199 0)
+			(at 191.77 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4201,7 +4201,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C268011_C0603"
-			(at 162.56 57.15 0)
+			(at 194.31 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4212,7 +4212,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811011224_Taiyo-Yuden-HMK107B7104KAHT_C268011.pdf"
-			(at 162.56 57.15 0)
+			(at 194.31 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4223,7 +4223,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 162.56 67.31 0)
+			(at 194.31 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4234,7 +4234,7 @@
 			)
 		)
 		(property "LCSC" "C268011"
-			(at 162.56 57.15 0)
+			(at 194.31 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4245,7 +4245,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN(太诱)"
-			(at 162.56 57.15 0)
+			(at 194.31 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4757,7 +4757,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 149.86 66.04 0)
+		(at 181.61 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4768,7 +4768,7 @@
 		(fields_autoplaced yes)
 		(uuid "70611050-6aba-44d3-83c0-773425ccfd84")
 		(property "Reference" "C13"
-			(at 152.4 64.7699 0)
+			(at 184.15 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4779,7 +4779,7 @@
 			)
 		)
 		(property "Value" "3.3nF"
-			(at 152.4 67.3099 0)
+			(at 184.15 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4790,7 +4790,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C1613_C0603"
-			(at 149.86 66.04 0)
+			(at 181.61 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4801,7 +4801,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B332KB8NNNC_C1613.pdf"
-			(at 149.86 66.04 0)
+			(at 181.61 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4812,7 +4812,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 149.86 76.2 0)
+			(at 181.61 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4823,7 +4823,7 @@
 			)
 		)
 		(property "LCSC" "C1613"
-			(at 149.86 66.04 0)
+			(at 181.61 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4834,7 +4834,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 149.86 66.04 0)
+			(at 181.61 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4861,7 +4861,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 151.13 57.15 0)
+		(at 182.88 100.33 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4872,7 +4872,7 @@
 		(dnp no)
 		(uuid "71532724-8dd4-4b65-822a-f6a133964841")
 		(property "Reference" "C12"
-			(at 148.59 55.8799 0)
+			(at 180.34 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4883,7 +4883,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 148.59 58.4199 0)
+			(at 180.34 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4894,7 +4894,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C21397_C1210"
-			(at 151.13 57.15 0)
+			(at 182.88 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4905,7 +4905,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2308111542_Murata-Electronics-GRM32ER71E226KE15L_C21397.pdf"
-			(at 151.13 57.15 0)
+			(at 182.88 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4916,7 +4916,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 151.13 67.31 0)
+			(at 182.88 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4927,7 +4927,7 @@
 			)
 		)
 		(property "LCSC" "C21397"
-			(at 151.13 57.15 0)
+			(at 182.88 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4938,7 +4938,7 @@
 			)
 		)
 		(property "Manufacturer" "muRata(村田)"
-			(at 151.13 57.15 0)
+			(at 182.88 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5719,7 +5719,8 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 170.18 57.15 0)
+		(at 181.61 58.42 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5727,10 +5728,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e2e2b566-65ed-4556-b629-e651ba725cf8")
 		(property "Reference" "C10"
-			(at 172.72 55.8799 0)
+			(at 179.07 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5741,7 +5741,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 172.72 58.4199 0)
+			(at 179.07 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5752,7 +5752,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C882506_C1206"
-			(at 170.18 57.15 0)
+			(at 181.61 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5763,7 +5763,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201242130_Murata-Electronics-GRM31CR71E106KA12K_C882506.pdf"
-			(at 170.18 57.15 0)
+			(at 181.61 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5774,7 +5774,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 170.18 67.31 0)
+			(at 181.61 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5785,7 +5785,7 @@
 			)
 		)
 		(property "LCSC" "C882506"
-			(at 170.18 57.15 0)
+			(at 181.61 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5796,7 +5796,7 @@
 			)
 		)
 		(property "Manufacturer" "muRata(村田)"
-			(at 170.18 57.15 0)
+			(at 181.61 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

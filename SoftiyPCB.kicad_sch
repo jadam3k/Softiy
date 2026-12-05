@@ -2282,6 +2282,12 @@
 		(uuid "6bcb1c5b-01ab-4c77-9568-afa0ade65ba9")
 	)
 	(junction
+		(at 227.33 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6d2231bb-49c1-46d1-9e3c-d2cd9ff1ff7a")
+	)
+	(junction
 		(at 168.91 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2513,6 +2519,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 60.96) (xy 227.33 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2402863a-00e1-4704-9421-c5fe46ab10f0")
+	)
+	(wire
+		(pts
 			(xy 55.88 91.44) (xy 45.72 91.44)
 		)
 		(stroke
@@ -2580,6 +2596,16 @@
 			(type default)
 		)
 		(uuid "37f17036-52c6-43b2-982a-0249af9bce3a")
+	)
+	(wire
+		(pts
+			(xy 227.33 55.88) (xy 227.33 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fe72d88-d159-4441-9352-8887f0e48244")
 	)
 	(wire
 		(pts
@@ -2813,6 +2839,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 58.42) (xy 227.33 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f10cd8f-ac53-4540-b72b-4f78334497ec")
+	)
+	(wire
+		(pts
 			(xy 110.49 93.98) (xy 110.49 92.71)
 		)
 		(stroke
@@ -2860,6 +2896,16 @@
 			(type default)
 		)
 		(uuid "8b248804-85ab-4f66-9f46-7ef2005cfdda")
+	)
+	(wire
+		(pts
+			(xy 227.33 58.42) (xy 231.14 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f84d4e0-d55a-43fb-8caf-08dfc5f4befa")
 	)
 	(wire
 		(pts
@@ -3083,6 +3129,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 60.96) (xy 227.33 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d42ad799-41b5-4be2-a8b2-317a52286a45")
+	)
+	(wire
+		(pts
 			(xy 35.56 91.44) (xy 35.56 90.17)
 		)
 		(stroke
@@ -3120,6 +3176,16 @@
 			(type default)
 		)
 		(uuid "e92d5b03-d8f2-434e-b982-ad5f4556e267")
+	)
+	(wire
+		(pts
+			(xy 226.06 55.88) (xy 227.33 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e99a4821-4df2-4afc-bb8a-ba901bfae9d3")
 	)
 	(wire
 		(pts
@@ -3443,7 +3509,7 @@
 	)
 	(symbol
 		(lib_id "Device:L_Small")
-		(at 234.95 104.14 90)
+		(at 233.68 58.42 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3454,7 +3520,7 @@
 		(fields_autoplaced yes)
 		(uuid "0a809db0-ea8c-45e3-b464-d3ffdcdc10a0")
 		(property "Reference" "L2"
-			(at 234.95 99.06 90)
+			(at 233.68 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3463,8 +3529,8 @@
 				)
 			)
 		)
-		(property "Value" "SRP5030T-2R2M"
-			(at 234.95 101.6 90)
+		(property "Value" "2.2uH"
+			(at 233.68 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3474,7 +3540,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C1329375_IND-SMD_L5_7-W5_2"
-			(at 234.95 104.14 0)
+			(at 233.68 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3485,7 +3551,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_BOURNS-SRP5030T-2R2M_C1329375.pdf"
-			(at 234.95 104.14 0)
+			(at 233.68 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3496,7 +3562,7 @@
 			)
 		)
 		(property "Description" "Inductor, small symbol"
-			(at 234.95 104.14 0)
+			(at 233.68 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3507,7 +3573,7 @@
 			)
 		)
 		(property "LCSC" "C1329375"
-			(at 234.95 104.14 0)
+			(at 233.68 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3518,7 +3584,7 @@
 			)
 		)
 		(property "Manufacturer" "BOURNS"
-			(at 234.95 104.14 0)
+			(at 233.68 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4019,10 +4085,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3911b842-3708-4e08-a0c5-3fb11edb19c5")
 		(property "Reference" "U4"
-			(at 232.41 48.0803 0)
+			(at 222.504 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4032,7 +4097,7 @@
 			)
 		)
 		(property "Value" "TPS62132RGTR"
-			(at 232.41 50.6203 0)
+			(at 222.504 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

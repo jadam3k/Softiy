@@ -3232,7 +3232,7 @@
 		(uuid "cf9a9ee4-843f-4a41-8426-87ab9ea90967")
 	)
 	(junction
-		(at 58.42 120.65)
+		(at 60.96 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d036a03d-43c1-4c85-81fb-967e229fd385")
@@ -3631,7 +3631,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 120.65) (xy 58.42 121.92)
+			(xy 60.96 120.65) (xy 60.96 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3821,7 +3821,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 127) (xy 58.42 128.27)
+			(xy 60.96 127) (xy 60.96 128.27)
 		)
 		(stroke
 			(width 0)
@@ -3851,7 +3851,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 120.65) (xy 58.42 120.65)
+			(xy 58.42 120.65) (xy 64.77 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4231,16 +4231,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 120.65) (xy 64.77 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dfbb417f-f87e-4a4d-b9cc-ef3b09bd3dd2")
-	)
-	(wire
-		(pts
 			(xy 91.44 123.19) (xy 92.71 123.19)
 		)
 		(stroke
@@ -4341,7 +4331,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 128.27) (xy 58.42 128.27)
+			(xy 63.5 128.27) (xy 60.96 128.27)
 		)
 		(stroke
 			(width 0)
@@ -8659,7 +8649,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 54.61 120.65 90)
+		(at 58.42 120.65 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8670,7 +8660,7 @@
 		(fields_autoplaced yes)
 		(uuid "d3fbcf77-574a-4314-bfec-63b9172577ab")
 		(property "Reference" "#PWR017"
-			(at 58.42 120.65 0)
+			(at 62.23 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8681,7 +8671,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 50.8 120.6499 90)
+			(at 54.61 120.6499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8692,7 +8682,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 54.61 120.65 0)
+			(at 58.42 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8703,7 +8693,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 120.65 0)
+			(at 58.42 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8714,7 +8704,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 54.61 120.65 0)
+			(at 58.42 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9176,7 +9166,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 58.42 124.46 0)
+		(at 60.96 124.46 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -9187,7 +9177,7 @@
 		(dnp no)
 		(uuid "fe91582b-6992-4afb-913b-b8cd9f53bed0")
 		(property "Reference" "C14"
-			(at 55.88 123.1899 0)
+			(at 58.42 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9198,7 +9188,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 55.88 125.7299 0)
+			(at 58.42 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9209,7 +9199,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C268011_C0603"
-			(at 58.42 124.46 0)
+			(at 60.96 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9220,7 +9210,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811011224_Taiyo-Yuden-HMK107B7104KAHT_C268011.pdf"
-			(at 58.42 124.46 0)
+			(at 60.96 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9231,7 +9221,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 58.42 134.62 0)
+			(at 60.96 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9242,7 +9232,7 @@
 			)
 		)
 		(property "LCSC" "C268011"
-			(at 58.42 124.46 0)
+			(at 60.96 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9253,7 +9243,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN(太诱)"
-			(at 58.42 124.46 0)
+			(at 60.96 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

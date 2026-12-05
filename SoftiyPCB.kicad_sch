@@ -2306,6 +2306,18 @@
 		(uuid "be19a78a-bc84-41bf-9dfd-334a0fd58cfb")
 	)
 	(junction
+		(at 186.69 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8045aa1-95a3-48fa-b9ca-70982855d708")
+	)
+	(junction
+		(at 186.69 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf9a9ee4-843f-4a41-8426-87ab9ea90967")
+	)
+	(junction
 		(at 95.25 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2385,6 +2397,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 58.42) (xy 187.96 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15aee329-daa8-4ffd-8cd5-2865f8f8896c")
+	)
+	(wire
+		(pts
 			(xy 78.74 77.47) (xy 76.2 77.47)
 		)
 		(stroke
@@ -2452,6 +2474,16 @@
 			(type default)
 		)
 		(uuid "30e7b461-d2de-431e-98b0-b8f452302315")
+	)
+	(wire
+		(pts
+			(xy 186.69 55.88) (xy 187.96 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34a2f15f-2dd7-416c-ba7c-012fcbd1c918")
 	)
 	(wire
 		(pts
@@ -2552,6 +2584,16 @@
 			(type default)
 		)
 		(uuid "584752fb-17c6-494d-ae0b-97a857dac42f")
+	)
+	(wire
+		(pts
+			(xy 180.34 55.88) (xy 186.69 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59c8bdb0-637d-4b3d-bf6c-3bdbd21d7584")
 	)
 	(wire
 		(pts
@@ -2705,6 +2747,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 60.96) (xy 186.69 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b248804-85ab-4f66-9f46-7ef2005cfdda")
+	)
+	(wire
+		(pts
 			(xy 93.98 101.6) (xy 95.25 101.6)
 		)
 		(stroke
@@ -2752,6 +2804,16 @@
 			(type default)
 		)
 		(uuid "9d7fac73-62a1-4b06-887c-1057bdf194ce")
+	)
+	(wire
+		(pts
+			(xy 187.96 60.96) (xy 186.69 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4acc3d8-b737-4532-bdb9-bd785e728ebd")
 	)
 	(wire
 		(pts
@@ -2942,6 +3004,16 @@
 			(type default)
 		)
 		(uuid "f9a4244b-7623-4ec6-b326-e70eb446d218")
+	)
+	(wire
+		(pts
+			(xy 186.69 58.42) (xy 186.69 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa1c2219-74e2-497a-8818-cf5d7241ddc6")
 	)
 	(wire
 		(pts
@@ -4168,7 +4240,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 177.8 58.42 0)
+		(at 180.34 58.42 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4179,7 +4251,7 @@
 		(dnp no)
 		(uuid "465379f6-81fc-42d6-81a6-c3df0d1f42c9")
 		(property "Reference" "C11"
-			(at 175.26 57.1499 0)
+			(at 177.8 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4190,7 +4262,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 175.26 59.6899 0)
+			(at 177.8 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4201,7 +4273,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C268011_C0603"
-			(at 177.8 58.42 0)
+			(at 180.34 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4212,7 +4284,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811011224_Taiyo-Yuden-HMK107B7104KAHT_C268011.pdf"
-			(at 177.8 58.42 0)
+			(at 180.34 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4223,7 +4295,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 177.8 68.58 0)
+			(at 180.34 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4234,7 +4306,7 @@
 			)
 		)
 		(property "LCSC" "C268011"
-			(at 177.8 58.42 0)
+			(at 180.34 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4245,7 +4317,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN(太诱)"
-			(at 177.8 58.42 0)
+			(at 180.34 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5719,7 +5791,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 166.37 58.42 0)
+		(at 168.91 58.42 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5730,7 +5802,7 @@
 		(dnp no)
 		(uuid "e2e2b566-65ed-4556-b629-e651ba725cf8")
 		(property "Reference" "C10"
-			(at 163.83 57.1499 0)
+			(at 166.37 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5741,7 +5813,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 163.83 59.6899 0)
+			(at 166.37 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5752,7 +5824,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C882506_C1206"
-			(at 166.37 58.42 0)
+			(at 168.91 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5763,7 +5835,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201242130_Murata-Electronics-GRM31CR71E106KA12K_C882506.pdf"
-			(at 166.37 58.42 0)
+			(at 168.91 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5774,7 +5846,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 166.37 68.58 0)
+			(at 168.91 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5785,7 +5857,7 @@
 			)
 		)
 		(property "LCSC" "C882506"
-			(at 166.37 58.42 0)
+			(at 168.91 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5796,7 +5868,7 @@
 			)
 		)
 		(property "Manufacturer" "muRata(村田)"
-			(at 166.37 58.42 0)
+			(at 168.91 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

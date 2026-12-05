@@ -3531,7 +3531,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 176.53) (xy 41.91 176.53)
+			(xy 25.4 176.53) (xy 26.67 176.53)
 		)
 		(stroke
 			(width 0)
@@ -3651,7 +3651,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 181.61) (xy 40.64 182.88)
+			(xy 25.4 181.61) (xy 25.4 182.88)
 		)
 		(stroke
 			(width 0)
@@ -3981,7 +3981,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 181.61) (xy 40.64 181.61)
+			(xy 26.67 181.61) (xy 25.4 181.61)
 		)
 		(stroke
 			(width 0)
@@ -4041,7 +4041,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 179.07) (xy 41.91 179.07)
+			(xy 25.4 179.07) (xy 26.67 179.07)
 		)
 		(stroke
 			(width 0)
@@ -4321,7 +4321,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 166.37) (xy 80.01 167.64)
+			(xy 60.96 184.15) (xy 60.96 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4640,7 +4640,7 @@
 		(uuid "3fbd626e-5de8-4c61-a0e0-02ffc6cbf0dc")
 	)
 	(label "CANH"
-		(at 40.64 176.53 180)
+		(at 25.4 176.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4700,7 +4700,7 @@
 		(uuid "8effc546-562f-476a-b750-9c3918e49e50")
 	)
 	(label "CANH"
-		(at 77.47 156.21 180)
+		(at 58.42 173.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4710,7 +4710,7 @@
 		(uuid "95589a79-58a0-4e80-9f69-e1c1447963c6")
 	)
 	(label "CANL"
-		(at 40.64 179.07 180)
+		(at 25.4 179.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4720,7 +4720,7 @@
 		(uuid "b4267c8f-598d-45b5-b23f-f03267f254c8")
 	)
 	(label "CANL"
-		(at 82.55 156.21 0)
+		(at 63.5 173.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5421,7 +5421,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 80.01 167.64 0)
+		(at 60.96 185.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5432,7 +5432,7 @@
 		(fields_autoplaced yes)
 		(uuid "1c5f7e8a-ed90-43a4-8790-d5030f8fdf04")
 		(property "Reference" "#PWR022"
-			(at 80.01 173.99 0)
+			(at 60.96 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5443,7 +5443,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 80.01 172.72 0)
+			(at 60.96 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5453,7 +5453,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 167.64 0)
+			(at 60.96 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5464,7 +5464,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 167.64 0)
+			(at 60.96 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5475,7 +5475,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 80.01 167.64 0)
+			(at 60.96 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8694,7 +8694,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:KF128-5_08-3P")
-		(at 46.99 179.07 0)
+		(at 31.75 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8705,7 +8705,7 @@
 		(fields_autoplaced yes)
 		(uuid "c7c2f855-dd85-443c-a480-dd28d4f577f1")
 		(property "Reference" "J1"
-			(at 50.8 177.7999 0)
+			(at 35.56 177.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8716,7 +8716,7 @@
 			)
 		)
 		(property "Value" "KF128-5.08-3P"
-			(at 50.8 180.3399 0)
+			(at 35.56 180.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8727,7 +8727,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C474953_CONN-TH_3P-P5_08_KF128-5_08-3P"
-			(at 46.99 189.23 0)
+			(at 31.75 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8738,7 +8738,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2408211511_Cixi-Kefa-Elec-KF128-5-08-3P-AA_C474953.pdf"
-			(at 44.704 178.943 0)
+			(at 29.464 178.943 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8749,7 +8749,7 @@
 			)
 		)
 		(property "Description" "KF128-5.08-3P"
-			(at 46.99 179.07 0)
+			(at 31.75 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8760,7 +8760,7 @@
 			)
 		)
 		(property "LCSC" "C474953"
-			(at 46.99 179.07 0)
+			(at 31.75 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8771,7 +8771,7 @@
 			)
 		)
 		(property "Manufacturer" "KEFA(科发)"
-			(at 46.99 179.07 0)
+			(at 31.75 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8879,7 +8879,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:NUP2105L")
-		(at 80.01 161.29 0)
+		(at 60.96 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8890,7 +8890,7 @@
 		(fields_autoplaced yes)
 		(uuid "cfb88a58-1743-494b-b550-e345307d3459")
 		(property "Reference" "U6"
-			(at 86.36 160.0199 0)
+			(at 67.31 177.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8901,7 +8901,7 @@
 			)
 		)
 		(property "Value" "PESD2CANFD24V-T-ES"
-			(at 86.36 162.5599 0)
+			(at 67.31 180.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8912,7 +8912,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 85.725 162.56 0)
+			(at 66.675 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8924,7 +8924,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 83.185 158.115 0)
+			(at 64.135 175.895 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8935,7 +8935,7 @@
 			)
 		)
 		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm"
-			(at 80.01 161.29 0)
+			(at 60.96 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8946,7 +8946,7 @@
 			)
 		)
 		(property "LCSC" "C5180309"
-			(at 80.01 161.29 0)
+			(at 60.96 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8957,7 +8957,7 @@
 			)
 		)
 		(property "Manufacturer" "ElecSuper(静芯)"
-			(at 80.01 161.29 0)
+			(at 60.96 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9145,7 +9145,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 40.64 182.88 0)
+		(at 25.4 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9156,7 +9156,7 @@
 		(fields_autoplaced yes)
 		(uuid "d91ceddc-7612-41df-8e10-d3d9b4e041ec")
 		(property "Reference" "#PWR023"
-			(at 40.64 189.23 0)
+			(at 25.4 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9167,7 +9167,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 40.64 187.96 0)
+			(at 25.4 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9177,7 +9177,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 40.64 182.88 0)
+			(at 25.4 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9188,7 +9188,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 182.88 0)
+			(at 25.4 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9199,7 +9199,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 40.64 182.88 0)
+			(at 25.4 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

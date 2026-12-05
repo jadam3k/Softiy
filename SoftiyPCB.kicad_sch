@@ -3071,7 +3071,7 @@
 	)
 	(text "IF U WANT U CAN USE THIS"
 		(exclude_from_sim no)
-		(at 96.52 141.224 0)
+		(at 89.916 141.986 0)
 		(effects
 			(font
 				(size 0.635 0.635)

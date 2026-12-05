@@ -3069,9 +3069,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "IF U WANT U CAN USE THIS"
+	(text "IF U WANT U CAN USE THIS FOR TERMINATION"
 		(exclude_from_sim no)
-		(at 89.916 141.986 0)
+		(at 90.678 140.716 0)
 		(effects
 			(font
 				(size 0.635 0.635)

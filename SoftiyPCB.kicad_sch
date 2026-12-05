@@ -3069,6 +3069,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "IF U WANT U CAN USE THIS"
+		(exclude_from_sim no)
+		(at 96.52 141.224 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+		)
+		(uuid "8de24196-c100-4b2e-a199-ca39682a1868")
+	)
 	(junction
 		(at 58.42 53.34)
 		(diameter 0)

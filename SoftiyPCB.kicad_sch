@@ -3631,7 +3631,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:TPS62132RGTR")
-		(at 220.98 58.42 0)
+		(at 205.74 58.42 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3642,7 +3642,7 @@
 		(fields_autoplaced yes)
 		(uuid "3911b842-3708-4e08-a0c5-3fb11edb19c5")
 		(property "Reference" "U4"
-			(at 245.11 49.8312 0)
+			(at 232.41 48.0803 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3652,7 +3652,7 @@
 			)
 		)
 		(property "Value" "TPS62132RGTR"
-			(at 245.11 52.3712 0)
+			(at 232.41 50.6203 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3662,7 +3662,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C81563_VQFN-16_L3_0-W3_0-P0_50-TL-EP"
-			(at 220.98 68.58 0)
+			(at 205.74 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3673,7 +3673,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121941_Texas-Instruments-TPS62132RGTR_C81563.pdf"
-			(at 218.694 58.293 0)
+			(at 208.026 58.547 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3684,7 +3684,7 @@
 			)
 		)
 		(property "Description" "TPS62132RGTR"
-			(at 220.98 58.42 0)
+			(at 205.74 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3695,7 +3695,7 @@
 			)
 		)
 		(property "LCSC" "C81563"
-			(at 220.98 58.42 0)
+			(at 205.74 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3706,7 +3706,7 @@
 			)
 		)
 		(property "Manufacturer" "TI(德州仪器)"
-			(at 220.98 58.42 0)
+			(at 205.74 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

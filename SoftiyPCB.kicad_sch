@@ -4540,17 +4540,17 @@
 		(uuid "8e713360-1ade-4b0c-844a-64a16b1bfeff")
 	)
 	(label "CANH"
-		(at 111.76 116.84 0)
+		(at 111.76 123.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "95589a79-58a0-4e80-9f69-e1c1447963c6")
 	)
 	(label "CANL"
-		(at 111.76 119.38 0)
+		(at 116.84 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8514,7 +8514,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:KF128-5_08-3P")
-		(at 77.47 154.94 0)
+		(at 99.06 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8525,7 +8525,7 @@
 		(fields_autoplaced yes)
 		(uuid "c7c2f855-dd85-443c-a480-dd28d4f577f1")
 		(property "Reference" "J1"
-			(at 81.28 153.6699 0)
+			(at 102.87 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8536,7 +8536,7 @@
 			)
 		)
 		(property "Value" "KF128-5.08-3P"
-			(at 81.28 156.2099 0)
+			(at 102.87 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8547,7 +8547,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C474953_CONN-TH_3P-P5_08_KF128-5_08-3P"
-			(at 77.47 165.1 0)
+			(at 99.06 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8558,7 +8558,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2408211511_Cixi-Kefa-Elec-KF128-5-08-3P-AA_C474953.pdf"
-			(at 75.184 154.813 0)
+			(at 96.774 152.273 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8569,7 +8569,7 @@
 			)
 		)
 		(property "Description" "KF128-5.08-3P"
-			(at 77.47 154.94 0)
+			(at 99.06 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8580,7 +8580,7 @@
 			)
 		)
 		(property "LCSC" "C474953"
-			(at 77.47 154.94 0)
+			(at 99.06 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8591,7 +8591,7 @@
 			)
 		)
 		(property "Manufacturer" "KEFA(科发)"
-			(at 77.47 154.94 0)
+			(at 99.06 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -2946,6 +2946,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 52.07) (xy 182.88 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63a43cb3-8410-4e39-95ff-91805eb98bf4")
+	)
+	(wire
+		(pts
 			(xy 25.4 85.09) (xy 25.4 83.82)
 		)
 		(stroke
@@ -3226,7 +3236,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 53.34) (xy 187.96 53.34)
+			(xy 181.61 52.07) (xy 182.88 52.07)
 		)
 		(stroke
 			(width 0)
@@ -5577,7 +5587,8 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 181.61 109.22 0)
+		(at 184.15 48.26 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5585,10 +5596,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "70611050-6aba-44d3-83c0-773425ccfd84")
 		(property "Reference" "C13"
-			(at 184.15 107.9499 0)
+			(at 181.61 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5599,7 +5609,7 @@
 			)
 		)
 		(property "Value" "3.3nF"
-			(at 184.15 110.4899 0)
+			(at 181.61 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5610,7 +5620,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C1613_C0603"
-			(at 181.61 109.22 0)
+			(at 184.15 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5621,7 +5631,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B332KB8NNNC_C1613.pdf"
-			(at 181.61 109.22 0)
+			(at 184.15 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5632,7 +5642,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 181.61 119.38 0)
+			(at 184.15 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5643,7 +5653,7 @@
 			)
 		)
 		(property "LCSC" "C1613"
-			(at 181.61 109.22 0)
+			(at 184.15 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5654,7 +5664,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 181.61 109.22 0)
+			(at 184.15 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6226,7 +6236,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 186.69 53.34 270)
+		(at 181.61 52.07 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6237,7 +6247,7 @@
 		(fields_autoplaced yes)
 		(uuid "a75179a4-a3d0-4965-9fc5-cf0ff866d293")
 		(property "Reference" "#PWR016"
-			(at 180.34 53.34 0)
+			(at 175.26 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6248,7 +6258,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 182.88 53.3399 90)
+			(at 177.8 52.0699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6259,7 +6269,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 53.34 0)
+			(at 181.61 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6270,7 +6280,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 53.34 0)
+			(at 181.61 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6281,7 +6291,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 186.69 53.34 0)
+			(at 181.61 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

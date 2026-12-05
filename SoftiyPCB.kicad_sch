@@ -7095,7 +7095,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RC1206FR-07120RL"
+		(property "Value" "120R"
 			(at 53.34 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -4757,7 +4757,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 186.69 113.03 0)
+		(at 149.86 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4768,7 +4768,7 @@
 		(fields_autoplaced yes)
 		(uuid "70611050-6aba-44d3-83c0-773425ccfd84")
 		(property "Reference" "C13"
-			(at 189.23 111.7599 0)
+			(at 152.4 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4778,8 +4778,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3nF (332) ±10% 50V"
-			(at 189.23 114.2999 0)
+		(property "Value" "3.3nF"
+			(at 152.4 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4790,7 +4790,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C1613_C0603"
-			(at 186.69 113.03 0)
+			(at 149.86 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4801,7 +4801,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B332KB8NNNC_C1613.pdf"
-			(at 186.69 113.03 0)
+			(at 149.86 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4812,7 +4812,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 186.69 123.19 0)
+			(at 149.86 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4823,7 +4823,7 @@
 			)
 		)
 		(property "LCSC" "C1613"
-			(at 186.69 113.03 0)
+			(at 149.86 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4834,7 +4834,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 186.69 113.03 0)
+			(at 149.86 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

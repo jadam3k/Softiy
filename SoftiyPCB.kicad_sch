@@ -3501,7 +3501,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 149.86) (xy 86.36 149.86)
+			(xy 74.93 144.78) (xy 76.2 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3621,7 +3621,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 154.94) (xy 85.09 156.21)
+			(xy 74.93 149.86) (xy 74.93 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3921,7 +3921,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 154.94) (xy 85.09 154.94)
+			(xy 76.2 149.86) (xy 74.93 149.86)
 		)
 		(stroke
 			(width 0)
@@ -3981,7 +3981,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 152.4) (xy 86.36 152.4)
+			(xy 74.93 147.32) (xy 76.2 147.32)
 		)
 		(stroke
 			(width 0)
@@ -4560,7 +4560,7 @@
 		(uuid "3fbd626e-5de8-4c61-a0e0-02ffc6cbf0dc")
 	)
 	(label "CANH"
-		(at 85.09 149.86 180)
+		(at 74.93 144.78 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4600,7 +4600,7 @@
 		(uuid "95589a79-58a0-4e80-9f69-e1c1447963c6")
 	)
 	(label "CANL"
-		(at 85.09 152.4 180)
+		(at 74.93 147.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8574,7 +8574,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:KF128-5_08-3P")
-		(at 91.44 152.4 0)
+		(at 81.28 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8585,7 +8585,7 @@
 		(fields_autoplaced yes)
 		(uuid "c7c2f855-dd85-443c-a480-dd28d4f577f1")
 		(property "Reference" "J1"
-			(at 95.25 151.1299 0)
+			(at 85.09 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8596,7 +8596,7 @@
 			)
 		)
 		(property "Value" "KF128-5.08-3P"
-			(at 95.25 153.6699 0)
+			(at 85.09 148.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8607,7 +8607,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C474953_CONN-TH_3P-P5_08_KF128-5_08-3P"
-			(at 91.44 162.56 0)
+			(at 81.28 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8618,7 +8618,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2408211511_Cixi-Kefa-Elec-KF128-5-08-3P-AA_C474953.pdf"
-			(at 89.154 152.273 0)
+			(at 78.994 147.193 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8629,7 +8629,7 @@
 			)
 		)
 		(property "Description" "KF128-5.08-3P"
-			(at 91.44 152.4 0)
+			(at 81.28 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8640,7 +8640,7 @@
 			)
 		)
 		(property "LCSC" "C474953"
-			(at 91.44 152.4 0)
+			(at 81.28 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8651,7 +8651,7 @@
 			)
 		)
 		(property "Manufacturer" "KEFA(科发)"
-			(at 91.44 152.4 0)
+			(at 81.28 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9025,7 +9025,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 85.09 156.21 0)
+		(at 74.93 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9036,7 +9036,7 @@
 		(fields_autoplaced yes)
 		(uuid "d91ceddc-7612-41df-8e10-d3d9b4e041ec")
 		(property "Reference" "#PWR023"
-			(at 85.09 162.56 0)
+			(at 74.93 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9047,7 +9047,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 85.09 161.29 0)
+			(at 74.93 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9057,7 +9057,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 156.21 0)
+			(at 74.93 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9068,7 +9068,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 156.21 0)
+			(at 74.93 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9079,7 +9079,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 85.09 156.21 0)
+			(at 74.93 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -2354,12 +2354,6 @@
 		(uuid "c8045aa1-95a3-48fa-b9ca-70982855d708")
 	)
 	(junction
-		(at 238.76 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ce70cd5d-36a7-4e50-9716-6f30ea3e5f54")
-	)
-	(junction
 		(at 186.69 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2492,16 +2486,6 @@
 			(type default)
 		)
 		(uuid "15aee329-daa8-4ffd-8cd5-2865f8f8896c")
-	)
-	(wire
-		(pts
-			(xy 205.74 83.82) (xy 238.76 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "189a3df8-87f9-406b-8aad-2272d87f771d")
 	)
 	(wire
 		(pts
@@ -2805,7 +2789,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 58.42) (xy 243.84 58.42)
+			(xy 236.22 58.42) (xy 243.84 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2895,16 +2879,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 83.82) (xy 238.76 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7964449e-f444-4ec5-b8b7-f87e86c425a3")
-	)
-	(wire
-		(pts
 			(xy 54.61 60.96) (xy 54.61 62.23)
 		)
 		(stroke
@@ -2922,16 +2896,6 @@
 			(type default)
 		)
 		(uuid "821049bc-d740-44be-8acb-8e1d7c1bb3ea")
-	)
-	(wire
-		(pts
-			(xy 205.74 73.66) (xy 205.74 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "869e9966-c07a-4227-a1ae-5c068d957d2d")
 	)
 	(wire
 		(pts
@@ -3195,16 +3159,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 58.42) (xy 236.22 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d30c1a7a-6baa-46d1-b59c-cd49c2c4cc5a")
-	)
-	(wire
-		(pts
 			(xy 226.06 60.96) (xy 227.33 60.96)
 		)
 		(stroke
@@ -3393,6 +3347,16 @@
 		)
 		(uuid "252c4b37-f114-47cb-bc0d-fe044da700c9")
 	)
+	(label "VOS"
+		(at 205.74 73.66 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3fbd626e-5de8-4c61-a0e0-02ffc6cbf0dc")
+	)
 	(label "VIN_PROT"
 		(at 25.4 83.82 180)
 		(effects
@@ -3402,6 +3366,16 @@
 			(justify right bottom)
 		)
 		(uuid "5d5a9618-efef-48e1-ab2c-379726578894")
+	)
+	(label "VOS"
+		(at 237.49 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e713360-1ade-4b0c-844a-64a16b1bfeff")
 	)
 	(symbol
 		(lib_id "power:GND")

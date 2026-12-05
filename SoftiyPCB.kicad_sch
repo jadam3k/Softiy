@@ -3551,6 +3551,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 120.65) (xy 97.79 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46d2daf0-e224-4155-b071-eef53a2eb65a")
+	)
+	(wire
+		(pts
 			(xy 48.26 53.34) (xy 48.26 54.61)
 		)
 		(stroke
@@ -3648,6 +3658,16 @@
 			(type default)
 		)
 		(uuid "5aba3904-3c80-48a3-88a9-9ecbf61d28a3")
+	)
+	(wire
+		(pts
+			(xy 90.17 118.11) (xy 97.79 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bdc0585-e0ee-4f60-af18-645d9f3896b4")
 	)
 	(wire
 		(pts
@@ -4479,6 +4499,16 @@
 		)
 		(uuid "252c4b37-f114-47cb-bc0d-fe044da700c9")
 	)
+	(label "CANL"
+		(at 97.79 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "307d04d0-baaf-46fd-a7fd-ab378f3674bc")
+	)
 	(label "VOS"
 		(at 193.04 55.88 270)
 		(effects
@@ -4508,6 +4538,36 @@
 			(justify left bottom)
 		)
 		(uuid "8e713360-1ade-4b0c-844a-64a16b1bfeff")
+	)
+	(label "CANH"
+		(at 111.76 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "95589a79-58a0-4e80-9f69-e1c1447963c6")
+	)
+	(label "CANL"
+		(at 111.76 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bbc0f7ed-5292-4487-a3a1-aa282cdd078d")
+	)
+	(label "CANH"
+		(at 97.79 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0bbc496-e14a-49eb-adb0-0c59c436e916")
 	)
 	(symbol
 		(lib_id "power:GND")

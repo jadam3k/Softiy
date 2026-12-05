@@ -3501,6 +3501,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 149.86) (xy 86.36 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ee6113f-71fc-476f-99a4-1f628f63868b")
+	)
+	(wire
+		(pts
 			(xy 214.63 38.1) (xy 214.63 40.64)
 		)
 		(stroke
@@ -3608,6 +3618,16 @@
 			(type default)
 		)
 		(uuid "4ffd93fb-0b8d-4a9d-a1d8-d6d6a8bd9fb6")
+	)
+	(wire
+		(pts
+			(xy 85.09 154.94) (xy 85.09 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54809f79-c470-43f0-a85f-dbd6ee011768")
 	)
 	(wire
 		(pts
@@ -3901,6 +3921,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 154.94) (xy 85.09 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83120146-f26f-4200-af61-6703d16c85b4")
+	)
+	(wire
+		(pts
 			(xy 156.21 38.1) (xy 167.64 38.1)
 		)
 		(stroke
@@ -3948,6 +3978,16 @@
 			(type default)
 		)
 		(uuid "96e94db1-001d-44f1-8aaf-97dec6d2c3f4")
+	)
+	(wire
+		(pts
+			(xy 85.09 152.4) (xy 86.36 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "980b53e3-60dd-40ba-8f0f-2bce798b1231")
 	)
 	(wire
 		(pts
@@ -4520,7 +4560,7 @@
 		(uuid "3fbd626e-5de8-4c61-a0e0-02ffc6cbf0dc")
 	)
 	(label "CANH"
-		(at 78.74 152.4 180)
+		(at 85.09 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4560,12 +4600,12 @@
 		(uuid "95589a79-58a0-4e80-9f69-e1c1447963c6")
 	)
 	(label "CANL"
-		(at 83.82 152.4 0)
+		(at 85.09 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "b4267c8f-598d-45b5-b23f-f03267f254c8")
 	)
@@ -8534,7 +8574,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:KF128-5_08-3P")
-		(at 99.06 152.4 0)
+		(at 91.44 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8545,7 +8585,7 @@
 		(fields_autoplaced yes)
 		(uuid "c7c2f855-dd85-443c-a480-dd28d4f577f1")
 		(property "Reference" "J1"
-			(at 102.87 151.1299 0)
+			(at 95.25 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8556,7 +8596,7 @@
 			)
 		)
 		(property "Value" "KF128-5.08-3P"
-			(at 102.87 153.6699 0)
+			(at 95.25 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8567,7 +8607,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C474953_CONN-TH_3P-P5_08_KF128-5_08-3P"
-			(at 99.06 162.56 0)
+			(at 91.44 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8578,7 +8618,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2408211511_Cixi-Kefa-Elec-KF128-5-08-3P-AA_C474953.pdf"
-			(at 96.774 152.273 0)
+			(at 89.154 152.273 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8589,7 +8629,7 @@
 			)
 		)
 		(property "Description" "KF128-5.08-3P"
-			(at 99.06 152.4 0)
+			(at 91.44 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8600,7 +8640,7 @@
 			)
 		)
 		(property "LCSC" "C474953"
-			(at 99.06 152.4 0)
+			(at 91.44 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8611,7 +8651,7 @@
 			)
 		)
 		(property "Manufacturer" "KEFA(科发)"
-			(at 99.06 152.4 0)
+			(at 91.44 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8985,7 +9025,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 92.71 156.21 0)
+		(at 85.09 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8996,7 +9036,7 @@
 		(fields_autoplaced yes)
 		(uuid "d91ceddc-7612-41df-8e10-d3d9b4e041ec")
 		(property "Reference" "#PWR023"
-			(at 92.71 162.56 0)
+			(at 85.09 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9007,7 +9047,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 92.71 161.29 0)
+			(at 85.09 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9017,7 +9057,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 156.21 0)
+			(at 85.09 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9028,7 +9068,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 156.21 0)
+			(at 85.09 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9039,7 +9079,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 92.71 156.21 0)
+			(at 85.09 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -3401,6 +3401,26 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 118.11) (xy 64.77 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e92d4f2-11ae-4ae4-9e6c-488235401502")
+	)
+	(wire
+		(pts
+			(xy 63.5 115.57) (xy 64.77 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "200c5001-dfa6-47a7-aa7e-3bc3acc288d8")
+	)
+	(wire
+		(pts
 			(xy 156.21 45.72) (xy 167.64 45.72)
 		)
 		(stroke
@@ -4569,6 +4589,16 @@
 		)
 		(uuid "4ead7ef4-9b84-4aca-962b-b6d2812d64df")
 	)
+	(label "CAN_TX"
+		(at 63.5 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "59e99464-35cb-4b43-b48e-e75ef1d78c76")
+	)
 	(label "VIN_PROT"
 		(at 27.94 53.34 180)
 		(effects
@@ -4628,6 +4658,16 @@
 			(justify left bottom)
 		)
 		(uuid "d0bbc496-e14a-49eb-adb0-0c59c436e916")
+	)
+	(label "CAN_RX"
+		(at 63.5 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fb7c8f74-7c86-4ea4-9438-dd2f6bc3788a")
 	)
 	(symbol
 		(lib_id "power:GND")

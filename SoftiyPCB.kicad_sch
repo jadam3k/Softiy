@@ -3881,7 +3881,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 110.49) (xy 113.03 111.76)
+			(xy 111.76 106.68) (xy 111.76 107.95)
 		)
 		(stroke
 			(width 0)
@@ -3891,7 +3891,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 119.38) (xy 113.03 116.84)
+			(xy 111.76 115.57) (xy 111.76 113.03)
 		)
 		(stroke
 			(width 0)
@@ -4161,7 +4161,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 119.38) (xy 113.03 119.38)
+			(xy 114.3 115.57) (xy 111.76 115.57)
 		)
 		(stroke
 			(width 0)
@@ -4381,7 +4381,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 110.49) (xy 113.03 110.49)
+			(xy 113.03 106.68) (xy 111.76 106.68)
 		)
 		(stroke
 			(width 0)
@@ -4640,7 +4640,7 @@
 		(uuid "4ead7ef4-9b84-4aca-962b-b6d2812d64df")
 	)
 	(label "CANL"
-		(at 115.57 119.38 0)
+		(at 114.3 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4680,7 +4680,7 @@
 		(uuid "8e713360-1ade-4b0c-844a-64a16b1bfeff")
 	)
 	(label "CANH"
-		(at 114.3 110.49 0)
+		(at 113.03 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7956,7 +7956,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 113.03 114.3 180)
+		(at 111.76 110.49 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7967,7 +7967,7 @@
 		(fields_autoplaced yes)
 		(uuid "9ecf5401-9762-4e99-bbed-a03173602bd3")
 		(property "Reference" "R4"
-			(at 115.57 113.0299 0)
+			(at 114.3 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7978,7 +7978,7 @@
 			)
 		)
 		(property "Value" "120R"
-			(at 115.57 115.5699 0)
+			(at 114.3 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7989,7 +7989,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C114928_R1206"
-			(at 113.03 114.3 0)
+			(at 111.76 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8000,7 +8000,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC1206FR-07120RL_C114928.pdf"
-			(at 113.03 114.3 0)
+			(at 111.76 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8011,7 +8011,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 113.03 114.3 0)
+			(at 111.76 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8022,7 +8022,7 @@
 			)
 		)
 		(property "LCSC" "C114928"
-			(at 113.03 114.3 0)
+			(at 111.76 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8033,7 +8033,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO(国巨)"
-			(at 113.03 114.3 0)
+			(at 111.76 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

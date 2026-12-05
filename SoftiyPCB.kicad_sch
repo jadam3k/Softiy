@@ -6885,7 +6885,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:TCAN1042HGVDRQ1")
-		(at 80.01 124.46 0)
+		(at 77.47 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6896,7 +6896,7 @@
 		(fields_autoplaced yes)
 		(uuid "8880a0fd-e288-4f1a-9d39-2e7949762bf9")
 		(property "Reference" "U5"
-			(at 80.01 113.03 0)
+			(at 77.47 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6906,7 +6906,7 @@
 			)
 		)
 		(property "Value" "TCAN1042HGVDRQ1"
-			(at 80.01 115.57 0)
+			(at 77.47 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6916,7 +6916,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C132550_SOIC-8_L4_9-W3_9-P1_27-LS6_0-BL"
-			(at 80.01 134.62 0)
+			(at 77.47 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6927,7 +6927,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810181624_Texas-Instruments-TCAN1042HGVDRQ1_C132550.pdf"
-			(at 77.724 124.333 0)
+			(at 75.184 119.253 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6938,7 +6938,7 @@
 			)
 		)
 		(property "Description" "TCAN1042HGVDRQ1"
-			(at 80.01 124.46 0)
+			(at 77.47 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6949,7 +6949,7 @@
 			)
 		)
 		(property "LCSC" "C132550"
-			(at 80.01 124.46 0)
+			(at 77.47 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6960,7 +6960,7 @@
 			)
 		)
 		(property "Manufacturer" "TI(德州仪器)"
-			(at 80.01 124.46 0)
+			(at 77.47 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8176,6 +8176,85 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 58.42 120.65 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d3fbcf77-574a-4314-bfec-63b9172577ab")
+		(property "Reference" "#PWR017"
+			(at 62.23 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 54.61 120.6499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 58.42 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "99ec2ebf-f41f-419a-ac2f-9e4ba8555963")
+		)
+		(instances
+			(project "SoftiyPCB"
+				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)

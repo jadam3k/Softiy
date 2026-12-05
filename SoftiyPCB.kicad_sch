@@ -5407,7 +5407,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 256.54 78.74 0)
+		(at 170.18 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5418,7 +5418,7 @@
 		(fields_autoplaced yes)
 		(uuid "e2e2b566-65ed-4556-b629-e651ba725cf8")
 		(property "Reference" "C10"
-			(at 259.08 77.4699 0)
+			(at 172.72 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5428,8 +5428,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "GRM31CR71E106KA12K"
-			(at 259.08 80.0099 0)
+		(property "Value" "10uF"
+			(at 172.72 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5440,7 +5440,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C882506_C1206"
-			(at 256.54 78.74 0)
+			(at 170.18 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5451,7 +5451,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201242130_Murata-Electronics-GRM31CR71E106KA12K_C882506.pdf"
-			(at 256.54 78.74 0)
+			(at 170.18 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5462,7 +5462,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 256.54 88.9 0)
+			(at 170.18 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5473,7 +5473,7 @@
 			)
 		)
 		(property "LCSC" "C882506"
-			(at 256.54 78.74 0)
+			(at 170.18 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5484,7 +5484,7 @@
 			)
 		)
 		(property "Manufacturer" "muRata(村田)"
-			(at 256.54 78.74 0)
+			(at 170.18 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

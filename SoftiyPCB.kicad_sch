@@ -3391,6 +3391,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 115.57) (xy 91.44 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d187ba7-d3f1-498f-929b-25bfe958e1f8")
+	)
+	(wire
+		(pts
 			(xy 156.21 45.72) (xy 167.64 45.72)
 		)
 		(stroke
@@ -7272,6 +7282,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 91.44 115.57 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7d262362-1fe1-44a3-ac35-424f6519c1fc")
+		(property "Reference" "#PWR021"
+			(at 97.79 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 95.25 115.5699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 91.44 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a19614a2-d386-41cb-ac1b-af4ef43a1cf1")
+		)
+		(instances
+			(project "SoftiyPCB"
+				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 156.21 36.83 0)
 		(unit 1)
@@ -7549,7 +7638,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 40.64 148.59 0)
+		(at 30.48 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7560,7 +7649,7 @@
 		(fields_autoplaced yes)
 		(uuid "9ecf5401-9762-4e99-bbed-a03173602bd3")
 		(property "Reference" "R4"
-			(at 43.18 147.3199 0)
+			(at 33.02 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7571,7 +7660,7 @@
 			)
 		)
 		(property "Value" "120R"
-			(at 43.18 149.8599 0)
+			(at 33.02 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7582,7 +7671,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C114928_R1206"
-			(at 40.64 148.59 0)
+			(at 30.48 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7593,7 +7682,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC1206FR-07120RL_C114928.pdf"
-			(at 40.64 148.59 0)
+			(at 30.48 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7604,7 +7693,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 40.64 148.59 0)
+			(at 30.48 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7615,7 +7704,7 @@
 			)
 		)
 		(property "LCSC" "C114928"
-			(at 40.64 148.59 0)
+			(at 30.48 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7626,7 +7715,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO(国巨)"
-			(at 40.64 148.59 0)
+			(at 30.48 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8277,7 +8366,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:KF128-5_08-3P")
-		(at 87.63 143.51 0)
+		(at 77.47 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8288,7 +8377,7 @@
 		(fields_autoplaced yes)
 		(uuid "c7c2f855-dd85-443c-a480-dd28d4f577f1")
 		(property "Reference" "J1"
-			(at 91.44 142.2399 0)
+			(at 81.28 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8299,7 +8388,7 @@
 			)
 		)
 		(property "Value" "KF128-5.08-3P"
-			(at 91.44 144.7799 0)
+			(at 81.28 156.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8310,7 +8399,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C474953_CONN-TH_3P-P5_08_KF128-5_08-3P"
-			(at 87.63 153.67 0)
+			(at 77.47 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8321,7 +8410,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2408211511_Cixi-Kefa-Elec-KF128-5-08-3P-AA_C474953.pdf"
-			(at 85.344 143.383 0)
+			(at 75.184 154.813 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8332,7 +8421,7 @@
 			)
 		)
 		(property "Description" "KF128-5.08-3P"
-			(at 87.63 143.51 0)
+			(at 77.47 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8343,7 +8432,7 @@
 			)
 		)
 		(property "LCSC" "C474953"
-			(at 87.63 143.51 0)
+			(at 77.47 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8354,7 +8443,7 @@
 			)
 		)
 		(property "Manufacturer" "KEFA(科发)"
-			(at 87.63 143.51 0)
+			(at 77.47 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8462,7 +8551,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:NUP2105L")
-		(at 39.37 137.16 0)
+		(at 113.03 119.38 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8473,29 +8562,27 @@
 		(fields_autoplaced yes)
 		(uuid "cfb88a58-1743-494b-b550-e345307d3459")
 		(property "Reference" "U6"
-			(at 45.72 135.8899 0)
+			(at 113.03 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "PESD2CANFD24V-T-ES"
-			(at 45.72 138.4299 0)
+			(at 113.03 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 45.085 138.43 0)
+			(at 114.3 113.665 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8507,7 +8594,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 42.545 133.985 0)
+			(at 109.855 116.205 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8518,7 +8605,7 @@
 			)
 		)
 		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm"
-			(at 39.37 137.16 0)
+			(at 113.03 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8529,7 +8616,7 @@
 			)
 		)
 		(property "LCSC" "C5180309"
-			(at 39.37 137.16 0)
+			(at 113.03 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8540,7 +8627,7 @@
 			)
 		)
 		(property "Manufacturer" "ElecSuper(静芯)"
-			(at 39.37 137.16 0)
+			(at 113.03 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

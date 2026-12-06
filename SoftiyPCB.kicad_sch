@@ -7912,6 +7912,16 @@
 		)
 		(uuid "29f65dd4-93e7-4f6e-a3bb-88d372663d96")
 	)
+	(label "SD_D0"
+		(at 153.67 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2ac4fbf7-59a8-4ad5-a55d-ea286e57e9e2")
+	)
 	(label "B"
 		(at 554.99 77.47 0)
 		(effects
@@ -8162,6 +8172,16 @@
 		)
 		(uuid "b00252b8-9ac4-4b6b-a4cf-72af2a632aed")
 	)
+	(label "SD_D1"
+		(at 153.67 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b0941324-75a4-4e51-8b32-2ed47b5cc376")
+	)
 	(label "CANL"
 		(at 518.16 196.85 180)
 		(effects
@@ -8191,6 +8211,16 @@
 			(justify left bottom)
 		)
 		(uuid "be4d233f-f435-4ce8-aa2c-660b9b8d1624")
+	)
+	(label "SD_CLK"
+		(at 153.67 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cb11e6a6-1753-4870-8e12-37ff7a2754c9")
 	)
 	(label "GND_ISO_DC"
 		(at 530.86 62.23 0)
@@ -8232,6 +8262,16 @@
 		)
 		(uuid "d88339c6-7b18-418e-adf0-57644fd09c99")
 	)
+	(label "SD_D3"
+		(at 153.67 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d937bab8-322c-4247-8fce-09b15a6eb4d7")
+	)
 	(label "Z"
 		(at 553.72 77.47 0)
 		(effects
@@ -8262,6 +8302,16 @@
 		)
 		(uuid "ea3e4239-a7e8-4455-a14c-a0015bf7e1d1")
 	)
+	(label "SD_D2"
+		(at 153.67 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f1bd223a-2d42-4a66-a14b-8039e7d8d00f")
+	)
 	(label "USART2_RX"
 		(at 494.03 54.61 180)
 		(effects
@@ -8281,6 +8331,16 @@
 			(justify right bottom)
 		)
 		(uuid "f34f1a8b-f5ee-4d13-bba6-b525d88270b2")
+	)
+	(label "SD_CMD"
+		(at 153.67 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f5e2f6d4-2106-4653-8d29-ee9efc9f33fe")
 	)
 	(label "B"
 		(at 458.47 66.04 0)
@@ -9010,7 +9070,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:DM3AT-SF-PEJM5")
-		(at 160.02 119.38 0)
+		(at 168.91 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9021,7 +9081,7 @@
 		(fields_autoplaced yes)
 		(uuid "0e8b15be-c7f1-4812-9143-9e8bd3e6e9e9")
 		(property "Reference" "Card1"
-			(at 160.02 104.14 0)
+			(at 168.91 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9031,7 +9091,7 @@
 			)
 		)
 		(property "Value" "DM3AT-SF-PEJM5"
-			(at 160.02 106.68 0)
+			(at 168.91 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9041,7 +9101,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C114218_SD-SMD_DM3AT-SF-PEJM5"
-			(at 160.02 129.54 0)
+			(at 168.91 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9052,7 +9112,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121938_HRS-Hirose-DM3AT-SF-PEJM5_C114218.pdf"
-			(at 157.734 119.253 0)
+			(at 166.624 119.253 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9063,7 +9123,7 @@
 			)
 		)
 		(property "Description" "DM3AT-SF-PEJM5"
-			(at 160.02 119.38 0)
+			(at 168.91 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9074,7 +9134,7 @@
 			)
 		)
 		(property "LCSC" "C114218"
-			(at 160.02 119.38 0)
+			(at 168.91 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9085,7 +9145,7 @@
 			)
 		)
 		(property "Manufacturer" "HRS(广濑)"
-			(at 160.02 119.38 0)
+			(at 168.91 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

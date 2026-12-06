@@ -6632,6 +6632,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 119.38) (xy 154.94 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bf47bc4-39ea-41f3-a431-ed45b4ce3be3")
+	)
+	(wire
+		(pts
 			(xy 516.89 177.8) (xy 516.89 179.07)
 		)
 		(stroke
@@ -7129,6 +7139,16 @@
 			(type default)
 		)
 		(uuid "b824f1c2-dce5-457f-9bf5-600482d9c95e")
+	)
+	(wire
+		(pts
+			(xy 153.67 118.11) (xy 153.67 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba221b92-40fb-4d81-ba6d-4fb60e023992")
 	)
 	(wire
 		(pts
@@ -12321,6 +12341,85 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 153.67 118.11 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "639ef331-8acd-4ac9-a172-6622968467b2")
+		(property "Reference" "#PWR041"
+			(at 157.48 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 149.86 118.1099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 153.67 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9b164b9-a1cc-444d-9b00-a52e5552c2de")
+		)
+		(instances
+			(project "SoftiyPCB"
+				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)

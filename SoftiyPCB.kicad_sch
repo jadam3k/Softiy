@@ -5756,6 +5756,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 101.6) (xy 241.3 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f512e0bf-82f3-4622-8d7c-6cd14ccf1b0e")
+	)
+	(wire
+		(pts
 			(xy 231.14 39.37) (xy 231.14 40.64)
 		)
 		(stroke
@@ -5873,6 +5883,16 @@
 			(type default)
 		)
 		(uuid "ffb61cf4-3abb-48b4-ac07-592963c08ba2")
+	)
+	(label "GND2"
+		(at 251.46 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "04d1aadb-9c6c-490f-8b8a-8ea73cab1f2f")
 	)
 	(label "VISOIN"
 		(at 264.16 144.78 0)

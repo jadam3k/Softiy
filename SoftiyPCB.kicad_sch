@@ -7142,7 +7142,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 170.18) (xy 177.8 170.18)
+			(xy 189.23 170.18) (xy 177.8 170.18)
 		)
 		(stroke
 			(width 0)
@@ -7252,7 +7252,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 168.91) (xy 186.69 170.18)
+			(xy 189.23 168.91) (xy 189.23 170.18)
 		)
 		(stroke
 			(width 0)
@@ -8749,6 +8749,16 @@
 			(type default)
 		)
 		(uuid "c7668d92-4ed8-4613-a851-399704c12613")
+	)
+	(wire
+		(pts
+			(xy 189.23 162.56) (xy 189.23 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c78b05e3-8784-451a-bcb9-457a91b57e29")
 	)
 	(wire
 		(pts
@@ -13109,7 +13119,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 186.69 163.83 0)
+		(at 189.23 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13120,7 +13130,7 @@
 		(fields_autoplaced yes)
 		(uuid "35195dac-6d30-4686-bb11-830531dad912")
 		(property "Reference" "#PWR054"
-			(at 186.69 167.64 0)
+			(at 189.23 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13131,7 +13141,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 186.69 158.75 0)
+			(at 189.23 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13141,7 +13151,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 163.83 0)
+			(at 189.23 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13152,7 +13162,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 163.83 0)
+			(at 189.23 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13163,7 +13173,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 186.69 163.83 0)
+			(at 189.23 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15417,7 +15427,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 186.69 166.37 0)
+		(at 189.23 166.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15428,7 +15438,7 @@
 		(fields_autoplaced yes)
 		(uuid "6558e9df-dac6-4343-bd47-287559c9047e")
 		(property "Reference" "R15"
-			(at 189.23 165.0999 0)
+			(at 191.77 165.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15439,7 +15449,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 189.23 167.6399 0)
+			(at 191.77 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15450,7 +15460,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C844918_R0603"
-			(at 186.69 166.37 0)
+			(at 189.23 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15461,7 +15471,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121919_Vishay-Intertech-CRCW060310K0FKEA_C844918.pdf"
-			(at 186.69 166.37 0)
+			(at 189.23 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15472,7 +15482,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 186.69 166.37 0)
+			(at 189.23 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15483,7 +15493,7 @@
 			)
 		)
 		(property "LCSC" "C844918"
-			(at 186.69 166.37 0)
+			(at 189.23 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15494,7 +15504,7 @@
 			)
 		)
 		(property "Manufacturer" "VISHAY(威世)"
-			(at 186.69 166.37 0)
+			(at 189.23 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

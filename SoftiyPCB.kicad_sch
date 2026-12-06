@@ -5216,6 +5216,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 153.67) (xy 219.71 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "add18593-a3ce-4e84-b3f6-ad2c93baee18")
+	)
+	(wire
+		(pts
 			(xy 208.28 90.17) (xy 208.28 88.9)
 		)
 		(stroke
@@ -5233,6 +5243,16 @@
 			(type default)
 		)
 		(uuid "adecfcab-7ffa-436c-963a-81fbce21ed3a")
+	)
+	(wire
+		(pts
+			(xy 224.79 153.67) (xy 227.33 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aee2c9f8-4660-4df6-ae3f-71765ec51029")
 	)
 	(wire
 		(pts
@@ -5844,6 +5864,16 @@
 		)
 		(uuid "ffb61cf4-3abb-48b4-ac07-592963c08ba2")
 	)
+	(label "VISOIN"
+		(at 227.33 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "12cb748c-b9d1-4365-85c5-2da5e642dea2")
+	)
 	(label "VIN_PROT"
 		(at 58.42 26.67 0)
 		(effects
@@ -5873,6 +5903,16 @@
 			(justify left bottom)
 		)
 		(uuid "307d04d0-baaf-46fd-a7fd-ab378f3674bc")
+	)
+	(label "VISOOUT"
+		(at 217.17 153.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3edcbaa3-69f6-4592-b7f4-62f036dd0b95")
 	)
 	(label "VOS"
 		(at 193.04 55.88 270)
@@ -7211,7 +7251,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
-		(at 247.65 144.78 90)
+		(at 222.25 153.67 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7222,7 +7262,7 @@
 		(fields_autoplaced yes)
 		(uuid "2595c90c-2ef5-4bf9-9d3c-9590f970efdf")
 		(property "Reference" "L3"
-			(at 247.6119 138.43 90)
+			(at 222.2119 147.32 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7232,7 +7272,7 @@
 			)
 		)
 		(property "Value" "2k ±25% @100MHz"
-			(at 247.6119 140.97 90)
+			(at 222.2119 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7242,7 +7282,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C76811_L0805"
-			(at 247.65 146.558 90)
+			(at 222.25 155.448 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7253,7 +7293,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TDK-MMZ2012Y202BT000_C76811.pdf"
-			(at 247.65 144.78 0)
+			(at 222.25 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7264,7 +7304,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead, small symbol"
-			(at 247.65 144.78 0)
+			(at 222.25 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7275,7 +7315,7 @@
 			)
 		)
 		(property "LCSC" "C76811"
-			(at 247.65 144.78 0)
+			(at 222.25 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7286,7 +7326,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 247.65 144.78 0)
+			(at 222.25 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

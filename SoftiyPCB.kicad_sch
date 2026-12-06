@@ -4045,12 +4045,6 @@
 		(uuid "46955b6f-2113-49bc-93a1-82fe4eaa2da8")
 	)
 	(junction
-		(at 176.53 156.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4c216fe2-8a2c-41de-8270-72429fff02ff")
-	)
-	(junction
 		(at 48.26 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5374,16 +5368,6 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 160.02) (xy 176.53 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3b81c01-6197-4384-b389-5dfa50442062")
-	)
-	(wire
-		(pts
 			(xy 175.26 43.18) (xy 173.99 43.18)
 		)
 		(stroke
@@ -5724,16 +5708,6 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 156.21) (xy 187.96 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7cb540e-bdbb-4808-a72c-754171f30593")
-	)
-	(wire
-		(pts
 			(xy 54.61 162.56) (xy 54.61 163.83)
 		)
 		(stroke
@@ -5924,7 +5898,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 156.21) (xy 176.53 156.21)
+			(xy 173.99 156.21) (xy 187.96 156.21)
 		)
 		(stroke
 			(width 0)
@@ -5941,16 +5915,6 @@
 			(type default)
 		)
 		(uuid "e8071ee2-0b4c-4f46-bde2-cc905cd8cd4e")
-	)
-	(wire
-		(pts
-			(xy 176.53 156.21) (xy 176.53 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e88a9383-9736-45f0-bcc0-94b44b4a2ece")
 	)
 	(wire
 		(pts
@@ -6551,26 +6515,6 @@
 			(justify right bottom)
 		)
 		(uuid "95589a79-58a0-4e80-9f69-e1c1447963c6")
-	)
-	(label "GND2"
-		(at 191.77 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a025d25c-a49e-444e-ba6a-3cdff1b521ed")
-	)
-	(label "GND_RS485_1"
-		(at 181.61 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a11b34d3-c476-4452-91c5-93e711c64791")
 	)
 	(label "B"
 		(at 251.46 109.22 0)

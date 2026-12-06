@@ -15199,7 +15199,7 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal")
-		(at 114.3 114.3 0)
+		(at 109.22 104.14 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15210,27 +15210,29 @@
 		(fields_autoplaced yes)
 		(uuid "ea0a40a3-d690-4bf6-b2f3-262f0adeee15")
 		(property "Reference" "X1"
-			(at 114.3 106.68 0)
+			(at 113.03 102.8699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "32.768KHz ±20ppm 12.5pF"
-			(at 114.3 109.22 0)
+			(at 113.03 105.4099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C32346_FC-135R_L3_2-W1_5"
-			(at 114.3 114.3 0)
+			(at 109.22 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15241,7 +15243,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2404180925_Seiko-Epson-Q13FC13500004_C32346.pdf"
-			(at 114.3 114.3 0)
+			(at 109.22 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15252,7 +15254,7 @@
 			)
 		)
 		(property "Description" "Two pin crystal"
-			(at 114.3 114.3 0)
+			(at 109.22 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15263,7 +15265,7 @@
 			)
 		)
 		(property "LCSC" "C32346"
-			(at 114.3 114.3 0)
+			(at 109.22 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15274,7 +15276,7 @@
 			)
 		)
 		(property "Manufacturer" "EPSON(爱普生)"
-			(at 114.3 114.3 0)
+			(at 109.22 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -6302,6 +6302,16 @@
 		)
 		(uuid "17bde21e-0282-4d53-a267-89c57ceca3e2")
 	)
+	(label "GND_RS485_1"
+		(at 227.33 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c52755d-782f-4b1e-9218-8c28036c27d4")
+	)
 	(label "VIN_PROT"
 		(at 58.42 26.67 0)
 		(effects
@@ -6462,15 +6472,15 @@
 		)
 		(uuid "5d5a9618-efef-48e1-ab2c-379726578894")
 	)
-	(label "GND2"
-		(at 227.33 113.03 0)
+	(label "GND_RS485_1"
+		(at 227.33 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "601de2a0-66a3-48c8-a2eb-6057b9b939ec")
+		(uuid "640764a1-f56a-4c7a-9baf-876844536f5c")
 	)
 	(label "USART2_TX"
 		(at 191.77 118.11 180)
@@ -6611,16 +6621,6 @@
 			(justify left bottom)
 		)
 		(uuid "be4d233f-f435-4ce8-aa2c-660b9b8d1624")
-	)
-	(label "GND2"
-		(at 227.33 102.87 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cd5a867f-978e-4146-ae2c-27cf2f17db96")
 	)
 	(label "GND_ISO_DC"
 		(at 228.6 118.11 0)

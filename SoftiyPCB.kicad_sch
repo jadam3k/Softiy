@@ -4926,6 +4926,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 124.46) (xy 241.3 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7be0183b-4641-4ea6-805c-e1ac4fb05910")
+	)
+	(wire
+		(pts
 			(xy 24.13 160.02) (xy 24.13 161.29)
 		)
 		(stroke
@@ -5874,6 +5884,16 @@
 		)
 		(uuid "12cb748c-b9d1-4365-85c5-2da5e642dea2")
 	)
+	(label "GND2"
+		(at 241.3 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1bc8495c-49e8-4da7-af62-e8154c7383c1")
+	)
 	(label "VIN_PROT"
 		(at 58.42 26.67 0)
 		(effects
@@ -6024,6 +6044,16 @@
 		)
 		(uuid "95589a79-58a0-4e80-9f69-e1c1447963c6")
 	)
+	(label "GND_RS485_1"
+		(at 261.62 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a11b34d3-c476-4452-91c5-93e711c64791")
+	)
 	(label "CANL"
 		(at 25.4 179.07 180)
 		(effects
@@ -6043,6 +6073,16 @@
 			(justify left bottom)
 		)
 		(uuid "bbc0f7ed-5292-4487-a3a1-aa282cdd078d")
+	)
+	(label "GND2"
+		(at 241.3 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd5a867f-978e-4146-ae2c-27cf2f17db96")
 	)
 	(label "CANH"
 		(at 60.96 151.13 0)

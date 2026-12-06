@@ -4926,16 +4926,6 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 83.82) (xy 143.51 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d30ea13-9c34-4ea4-91b5-b9733510cec3")
-	)
-	(wire
-		(pts
 			(xy 444.5 314.96) (xy 444.5 313.69)
 		)
 		(stroke
@@ -5353,16 +5343,6 @@
 			(type default)
 		)
 		(uuid "421988f5-30e4-46b0-b56d-d4cf50e0d41d")
-	)
-	(wire
-		(pts
-			(xy 154.94 83.82) (xy 161.29 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4294056c-da64-4b14-82a5-6967fac91f4b")
 	)
 	(wire
 		(pts
@@ -13322,7 +13302,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:BS-06-B4AA002")
-		(at 149.86 83.82 180)
+		(at 149.86 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13332,7 +13312,7 @@
 		(dnp no)
 		(uuid "a26ee242-f1fa-4073-af13-869ba7667be7")
 		(property "Reference" "BT1"
-			(at 149.86 78.994 0)
+			(at 149.86 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13342,7 +13322,7 @@
 			)
 		)
 		(property "Value" "BS-06-B4AA002"
-			(at 149.86 80.772 0)
+			(at 149.86 86.868 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13352,7 +13332,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C964756_BAT-SMD_BS-06-B4BK006-1"
-			(at 149.86 73.66 0)
+			(at 149.86 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13363,7 +13343,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2012181808_MYOUNG-BS-06-B4AA002_C964756.pdf"
-			(at 152.146 83.947 0)
+			(at 147.574 83.693 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

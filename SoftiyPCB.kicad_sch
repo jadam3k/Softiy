@@ -8158,6 +8158,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 114.3) (xy 123.19 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc155ced-e832-4cd6-adc0-733fd1494516")
+	)
+	(wire
+		(pts
 			(xy 487.68 294.64) (xy 487.68 295.91)
 		)
 		(stroke
@@ -8255,6 +8265,16 @@
 			(justify left bottom)
 		)
 		(uuid "0556fa53-0917-46c8-a6b9-6d0bb06cbf78")
+	)
+	(label "SD_D0"
+		(at 123.19 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "05f14406-22e9-4fc3-bd92-6c5b3157f8bf")
 	)
 	(label "SD_D2"
 		(at 90.17 85.09 180)

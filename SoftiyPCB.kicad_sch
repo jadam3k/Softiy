@@ -4670,6 +4670,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 116.84) (xy 209.55 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d26b7bb-0473-4acd-a748-66d8f44ec9ab")
+	)
+	(wire
+		(pts
 			(xy 123.19 62.23) (xy 123.19 63.5)
 		)
 		(stroke
@@ -5797,6 +5807,16 @@
 			(justify right bottom)
 		)
 		(uuid "5d5a9618-efef-48e1-ab2c-379726578894")
+	)
+	(label "USART2_TX"
+		(at 208.28 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "748f5aef-6ec8-4429-b4fe-ad018c9ffb5c")
 	)
 	(label "VOS"
 		(at 224.79 40.64 0)

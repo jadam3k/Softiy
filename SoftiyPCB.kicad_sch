@@ -5389,6 +5389,12 @@
 		(uuid "5222bc6a-93d7-459e-a66d-e1c43da91cd3")
 	)
 	(junction
+		(at 86.36 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a3db271-096a-47bd-a9cf-c440093d8114")
+	)
+	(junction
 		(at 532.13 314.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5561,6 +5567,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fc1d3883-f69e-4f98-ad75-6c4303358943")
+	)
+	(junction
+		(at 93.98 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd9bbbcd-3922-42e8-b249-72bdddf4d57a")
 	)
 	(no_connect
 		(at 182.88 127)
@@ -5834,6 +5846,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 78.74) (xy 86.36 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "207f1e85-be52-4a6e-a296-56fa3b2dd3d1")
+	)
+	(wire
+		(pts
 			(xy 487.68 303.53) (xy 499.11 303.53)
 		)
 		(stroke
@@ -5881,6 +5903,16 @@
 			(type default)
 		)
 		(uuid "246e6e0b-0db5-46aa-a0fe-cb3249066479")
+	)
+	(wire
+		(pts
+			(xy 93.98 81.28) (xy 93.98 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24ac3b91-9d44-4e20-bbd3-7e7ee6966259")
 	)
 	(wire
 		(pts
@@ -6554,6 +6586,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 81.28) (xy 101.6 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e89086d-47f7-4b25-9b87-9b774229b0b6")
+	)
+	(wire
+		(pts
 			(xy 468.63 90.17) (xy 468.63 92.71)
 		)
 		(stroke
@@ -6721,6 +6763,16 @@
 			(type default)
 		)
 		(uuid "80a83c9b-ee43-4ba2-92ce-f486d5a54216")
+	)
+	(wire
+		(pts
+			(xy 93.98 80.01) (xy 86.36 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80fb9b30-3f7f-48c8-bdf5-bb10d0b6652c")
 	)
 	(wire
 		(pts
@@ -7634,6 +7686,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 80.01) (xy 93.98 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e24544d7-d51c-4cd8-978a-fa8269f9cbb0")
+	)
+	(wire
+		(pts
 			(xy 547.37 173.99) (xy 548.64 173.99)
 		)
 		(stroke
@@ -7881,6 +7943,16 @@
 			(type default)
 		)
 		(uuid "f8d3269d-3bc5-49fa-808e-3b47760e89da")
+	)
+	(wire
+		(pts
+			(xy 86.36 80.01) (xy 86.36 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f920dc77-29e4-4f67-8809-5d948c3f80b6")
 	)
 	(wire
 		(pts
@@ -18339,6 +18411,84 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 86.36 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3f2fc46-bdac-499f-951c-9352044b0bb3")
+		(property "Reference" "#PWR045"
+			(at 86.36 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 86.36 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 86.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "00c721a4-88e1-4779-b78d-2fadffa79306")
+		)
+		(instances
+			(project "SoftiyPCB"
+				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)

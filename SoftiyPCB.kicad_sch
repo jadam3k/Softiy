@@ -5266,6 +5266,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 121.92) (xy 241.3 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2b322e8-df8e-40cd-8852-fd0953db5431")
+	)
+	(wire
+		(pts
 			(xy 96.52 52.07) (xy 95.25 52.07)
 		)
 		(stroke
@@ -5863,6 +5873,16 @@
 			(justify right bottom)
 		)
 		(uuid "3fbd626e-5de8-4c61-a0e0-02ffc6cbf0dc")
+	)
+	(label "VISOOUT"
+		(at 241.3 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "47514b0f-e437-4c6b-8a8d-de015be92019")
 	)
 	(label "CANH"
 		(at 25.4 176.53 180)

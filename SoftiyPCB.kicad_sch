@@ -8584,7 +8584,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "GRM31CR71E106KA12K"
+		(property "Value" "10uF"
 			(at 143.51 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)

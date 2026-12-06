@@ -5591,8 +5591,24 @@
 		(uuid "3daf97ab-67a5-40be-8bda-c2d84f297928")
 	)
 	(no_connect
+		(at 104.14 111.76)
+		(uuid "460f8204-7307-4036-b014-ac1316593b2e")
+	)
+	(no_connect
+		(at 104.14 124.46)
+		(uuid "4e513437-0e35-4847-b5d9-d700d90c0708")
+	)
+	(no_connect
 		(at 544.83 293.37)
 		(uuid "5a138f1f-0291-4c3c-a4e6-cf5461ceeca8")
+	)
+	(no_connect
+		(at 104.14 116.84)
+		(uuid "6bfad002-7f0d-45ac-a2c8-7c3779f11713")
+	)
+	(no_connect
+		(at 104.14 121.92)
+		(uuid "73681ede-c607-46f2-af81-73a4ae4d203f")
 	)
 	(no_connect
 		(at 360.68 57.15)
@@ -5605,6 +5621,10 @@
 	(no_connect
 		(at 426.72 317.5)
 		(uuid "bda137a5-bda8-40d8-b27f-94321e0c0302")
+	)
+	(no_connect
+		(at 104.14 109.22)
+		(uuid "cecdae0f-1027-489e-92d2-f99991c42e08")
 	)
 	(wire
 		(pts
@@ -5805,6 +5825,16 @@
 			(type default)
 		)
 		(uuid "1a29732f-4850-414c-8ecd-b2a2a562f264")
+	)
+	(wire
+		(pts
+			(xy 100.33 119.38) (xy 104.14 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a5d92c7-3284-4918-bc2c-e3d86ebacafd")
 	)
 	(wire
 		(pts
@@ -17165,7 +17195,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 101.6 119.38 0)
+		(at 100.33 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17176,7 +17206,7 @@
 		(fields_autoplaced yes)
 		(uuid "cf1d2a18-5125-4621-a0a6-213eccabe021")
 		(property "Reference" "#PWR047"
-			(at 101.6 125.73 0)
+			(at 100.33 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17187,7 +17217,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 101.6 124.46 0)
+			(at 100.33 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17197,7 +17227,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 119.38 0)
+			(at 100.33 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17208,7 +17238,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 119.38 0)
+			(at 100.33 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17219,7 +17249,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 101.6 119.38 0)
+			(at 100.33 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

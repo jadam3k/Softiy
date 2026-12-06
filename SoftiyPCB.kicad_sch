@@ -5282,7 +5282,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 142.24) (xy 265.43 142.24)
+			(xy 262.89 142.24) (xy 274.32 142.24)
 		)
 		(stroke
 			(width 0)
@@ -5951,7 +5951,7 @@
 		(uuid "04d1aadb-9c6c-490f-8b8a-8ea73cab1f2f")
 	)
 	(label "VISOIN"
-		(at 265.43 142.24 0)
+		(at 274.32 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)

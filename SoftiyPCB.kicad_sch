@@ -7256,6 +7256,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 157.48) (xy 218.44 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3df637bb-78f7-478a-af8e-dffce19d28cf")
+	)
+	(wire
+		(pts
 			(xy 518.16 194.31) (xy 519.43 194.31)
 		)
 		(stroke
@@ -7943,6 +7953,16 @@
 			(type default)
 		)
 		(uuid "73d38d33-c300-4e63-80e9-b209b09c99f8")
+	)
+	(wire
+		(pts
+			(xy 218.44 160.02) (xy 214.63 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "754d57d4-a3d0-4e15-9fad-70420baad0fd")
 	)
 	(wire
 		(pts
@@ -9203,6 +9223,16 @@
 			(type default)
 		)
 		(uuid "e495d2cf-1b1f-4972-8beb-9c1538a2762e")
+	)
+	(wire
+		(pts
+			(xy 218.44 144.78) (xy 218.44 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5930200-b59c-4a86-9fba-3c875f920bdd")
 	)
 	(wire
 		(pts
@@ -10537,6 +10567,84 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 218.44 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "035dcdb9-f4df-4fb2-9d74-c2a6492a1674")
+		(property "Reference" "#PWR055"
+			(at 218.44 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 218.44 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 218.44 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0201e2fe-83ab-4e7d-8185-af1c96ec6ca5")
+		)
+		(instances
+			(project "SoftiyPCB"
+				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -17993,6 +18101,85 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 214.63 160.02 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9eb9b6c7-9d47-4c16-80f3-7f2f44220ab7")
+		(property "Reference" "#PWR056"
+			(at 218.44 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 210.82 160.0199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 214.63 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb19a782-111c-4bcb-9a2d-23e58ff7f78b")
+		)
+		(instances
+			(project "SoftiyPCB"
+				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)

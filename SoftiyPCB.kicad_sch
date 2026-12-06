@@ -5014,7 +5014,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 118.11) (xy 227.33 118.11)
+			(xy 226.06 118.11) (xy 228.6 118.11)
 		)
 		(stroke
 			(width 0)
@@ -5124,7 +5124,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 125.73) (xy 227.33 125.73)
+			(xy 226.06 125.73) (xy 228.6 125.73)
 		)
 		(stroke
 			(width 0)
@@ -6302,16 +6302,6 @@
 		)
 		(uuid "17bde21e-0282-4d53-a267-89c57ceca3e2")
 	)
-	(label "GND2"
-		(at 227.33 125.73 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1bc8495c-49e8-4da7-af62-e8154c7383c1")
-	)
 	(label "VIN_PROT"
 		(at 58.42 26.67 0)
 		(effects
@@ -6512,6 +6502,16 @@
 		)
 		(uuid "835a6406-2bd2-4f1f-986f-4426f76ce3e3")
 	)
+	(label "GND_ISO_DC"
+		(at 228.6 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8ae3b7e4-6f43-4a23-957d-1b782e9dfa4f")
+	)
 	(label "VOS"
 		(at 224.79 40.64 0)
 		(effects
@@ -6613,16 +6613,6 @@
 		(uuid "be4d233f-f435-4ce8-aa2c-660b9b8d1624")
 	)
 	(label "GND2"
-		(at 227.33 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c93e6733-f39c-4321-bea4-b559a6ef9dfd")
-	)
-	(label "GND2"
 		(at 227.33 102.87 0)
 		(effects
 			(font
@@ -6631,6 +6621,16 @@
 			(justify left bottom)
 		)
 		(uuid "cd5a867f-978e-4146-ae2c-27cf2f17db96")
+	)
+	(label "GND_ISO_DC"
+		(at 228.6 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd7d6573-d023-4a06-a870-11c7b5268f99")
 	)
 	(label "CANH"
 		(at 60.96 151.13 0)

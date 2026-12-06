@@ -5312,6 +5312,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 83.82) (xy 161.29 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4294056c-da64-4b14-82a5-6967fac91f4b")
+	)
+	(wire
+		(pts
 			(xy 521.97 314.96) (xy 505.46 314.96)
 		)
 		(stroke
@@ -5539,6 +5549,16 @@
 			(type default)
 		)
 		(uuid "619b8481-8bae-4e93-858a-36cae9aef683")
+	)
+	(wire
+		(pts
+			(xy 161.29 85.09) (xy 161.29 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62921d0c-f6e8-44e3-b658-db7d30540910")
 	)
 	(wire
 		(pts
@@ -8210,6 +8230,84 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 161.29 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10b92d59-46f0-4482-8f8a-a2b1ef087e16")
+		(property "Reference" "#PWR038"
+			(at 161.29 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 161.29 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 161.29 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0ebb57eb-8344-4f90-ae63-e557d4d8cc2e")
+		)
+		(instances
+			(project "SoftiyPCB"
+				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -14571,10 +14669,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "dee41d65-6b24-4daa-86fc-5f87a40cfe96")
 		(property "Reference" "U8"
-			(at 157.48 90.0998 0)
+			(at 155.956 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14584,7 +14681,7 @@
 			)
 		)
 		(property "Value" "PCF8523T"
-			(at 157.48 92.6398 0)
+			(at 155.956 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

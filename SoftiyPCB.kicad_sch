@@ -6930,7 +6930,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 160.02 128.27 0)
+		(at 264.16 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6941,7 +6941,7 @@
 		(fields_autoplaced yes)
 		(uuid "0f055f08-fb93-4a62-8fa2-74600f69fb44")
 		(property "Reference" "R5"
-			(at 162.56 126.9999 0)
+			(at 266.7 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6952,7 +6952,7 @@
 			)
 		)
 		(property "Value" "120R"
-			(at 162.56 129.5399 0)
+			(at 266.7 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6963,7 +6963,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C114928_R1206"
-			(at 160.02 128.27 0)
+			(at 264.16 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6974,7 +6974,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC1206FR-07120RL_C114928.pdf"
-			(at 160.02 128.27 0)
+			(at 264.16 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6985,7 +6985,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 160.02 128.27 0)
+			(at 264.16 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6996,7 +6996,7 @@
 			)
 		)
 		(property "LCSC" "C114928"
-			(at 160.02 128.27 0)
+			(at 264.16 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7007,7 +7007,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO(国巨)"
-			(at 160.02 128.27 0)
+			(at 264.16 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13305,7 +13305,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:KF128-5_08-3P")
-		(at 162.56 107.95 0)
+		(at 265.43 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13316,7 +13316,7 @@
 		(fields_autoplaced yes)
 		(uuid "e11fe94d-c00f-4e3d-a847-b391824603bb")
 		(property "Reference" "J2"
-			(at 166.37 106.6799 0)
+			(at 269.24 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13327,7 +13327,7 @@
 			)
 		)
 		(property "Value" "KF128-5.08-3P"
-			(at 166.37 109.2199 0)
+			(at 269.24 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13338,7 +13338,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C474953_CONN-TH_3P-P5_08_KF128-5_08-3P"
-			(at 162.56 118.11 0)
+			(at 265.43 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13349,7 +13349,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2408211511_Cixi-Kefa-Elec-KF128-5-08-3P-AA_C474953.pdf"
-			(at 160.274 107.823 0)
+			(at 263.144 112.903 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13360,7 +13360,7 @@
 			)
 		)
 		(property "Description" "KF128-5.08-3P"
-			(at 162.56 107.95 0)
+			(at 265.43 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13371,7 +13371,7 @@
 			)
 		)
 		(property "LCSC" "C474953"
-			(at 162.56 107.95 0)
+			(at 265.43 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13382,7 +13382,7 @@
 			)
 		)
 		(property "Manufacturer" "KEFA(科发)"
-			(at 162.56 107.95 0)
+			(at 265.43 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

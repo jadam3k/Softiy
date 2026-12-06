@@ -4093,6 +4093,12 @@
 		(uuid "a3d17128-3117-422e-ae08-eff19ea0f74e")
 	)
 	(junction
+		(at 264.16 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a54f8d0b-f9be-463f-bb2e-7ca744800998")
+	)
+	(junction
 		(at 123.19 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4483,6 +4489,16 @@
 			(type default)
 		)
 		(uuid "37f17036-52c6-43b2-982a-0249af9bce3a")
+	)
+	(wire
+		(pts
+			(xy 255.27 153.67) (xy 257.81 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3945db05-cff6-46d9-9fef-ddc96d49ce72")
 	)
 	(wire
 		(pts
@@ -5156,6 +5172,16 @@
 	)
 	(wire
 		(pts
+			(xy 266.7 158.75) (xy 264.16 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3b81c01-6197-4384-b389-5dfa50442062")
+	)
+	(wire
+		(pts
 			(xy 175.26 43.18) (xy 173.99 43.18)
 		)
 		(stroke
@@ -5226,7 +5252,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 144.78) (xy 256.54 144.78)
+			(xy 255.27 142.24) (xy 257.81 142.24)
 		)
 		(stroke
 			(width 0)
@@ -5256,7 +5282,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 144.78) (xy 264.16 144.78)
+			(xy 262.89 142.24) (xy 265.43 142.24)
 		)
 		(stroke
 			(width 0)
@@ -5616,6 +5642,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 153.67) (xy 264.16 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6d6eba2-cc71-4f76-b6a1-a846572076e2")
+	)
+	(wire
+		(pts
 			(xy 195.58 21.59) (xy 195.58 22.86)
 		)
 		(stroke
@@ -5623,6 +5659,16 @@
 			(type default)
 		)
 		(uuid "e8071ee2-0b4c-4f46-bde2-cc905cd8cd4e")
+	)
+	(wire
+		(pts
+			(xy 264.16 153.67) (xy 264.16 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e88a9383-9736-45f0-bcc0-94b44b4a2ece")
 	)
 	(wire
 		(pts
@@ -5673,6 +5719,16 @@
 			(type default)
 		)
 		(uuid "ec83c0c5-31c0-4fb7-8a0e-a2501eb8ecbf")
+	)
+	(wire
+		(pts
+			(xy 264.16 153.67) (xy 265.43 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed1c7e4a-07dc-4c41-a0d3-1faa6c1471f4")
 	)
 	(wire
 		(pts
@@ -5885,7 +5941,7 @@
 		(uuid "ffb61cf4-3abb-48b4-ac07-592963c08ba2")
 	)
 	(label "GND2"
-		(at 251.46 152.4 180)
+		(at 255.27 153.67 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5895,7 +5951,7 @@
 		(uuid "04d1aadb-9c6c-490f-8b8a-8ea73cab1f2f")
 	)
 	(label "VISOIN"
-		(at 264.16 144.78 0)
+		(at 265.43 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5945,7 +6001,7 @@
 		(uuid "307d04d0-baaf-46fd-a7fd-ab378f3674bc")
 	)
 	(label "VISOOUT"
-		(at 254 144.78 180)
+		(at 255.27 142.24 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6065,7 +6121,7 @@
 		(uuid "95589a79-58a0-4e80-9f69-e1c1447963c6")
 	)
 	(label "GND2"
-		(at 269.24 152.4 0)
+		(at 265.43 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6075,7 +6131,7 @@
 		(uuid "a025d25c-a49e-444e-ba6a-3cdff1b521ed")
 	)
 	(label "GND_RS485_1"
-		(at 261.62 154.94 0)
+		(at 266.7 158.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7321,7 +7377,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
-		(at 259.08 144.78 90)
+		(at 260.35 142.24 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7332,7 +7388,7 @@
 		(fields_autoplaced yes)
 		(uuid "2595c90c-2ef5-4bf9-9d3c-9590f970efdf")
 		(property "Reference" "L3"
-			(at 259.0419 138.43 90)
+			(at 260.3119 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7342,7 +7398,7 @@
 			)
 		)
 		(property "Value" "2k ±25% @100MHz"
-			(at 259.0419 140.97 90)
+			(at 260.3119 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7352,7 +7408,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C76811_L0805"
-			(at 259.08 146.558 90)
+			(at 260.35 144.018 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7363,7 +7419,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TDK-MMZ2012Y202BT000_C76811.pdf"
-			(at 259.08 144.78 0)
+			(at 260.35 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7374,7 +7430,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead, small symbol"
-			(at 259.08 144.78 0)
+			(at 260.35 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7385,7 +7441,7 @@
 			)
 		)
 		(property "LCSC" "C76811"
-			(at 259.08 144.78 0)
+			(at 260.35 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7396,7 +7452,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 259.08 144.78 0)
+			(at 260.35 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8556,7 +8612,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
-		(at 260.35 152.4 90)
+		(at 260.35 153.67 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8567,7 +8623,7 @@
 		(fields_autoplaced yes)
 		(uuid "4ddc2e7b-fdfe-4748-a60f-cf413ac4d641")
 		(property "Reference" "L4"
-			(at 260.3119 146.05 90)
+			(at 260.3119 147.32 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8577,7 +8633,7 @@
 			)
 		)
 		(property "Value" "2k ±25% @100MHz"
-			(at 260.3119 148.59 90)
+			(at 260.3119 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8587,7 +8643,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C76811_L0805"
-			(at 260.35 154.178 90)
+			(at 260.35 155.448 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8598,7 +8654,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TDK-MMZ2012Y202BT000_C76811.pdf"
-			(at 260.35 152.4 0)
+			(at 260.35 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8609,7 +8665,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead, small symbol"
-			(at 260.35 152.4 0)
+			(at 260.35 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8620,7 +8676,7 @@
 			)
 		)
 		(property "LCSC" "C76811"
-			(at 260.35 152.4 0)
+			(at 260.35 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8631,7 +8687,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 260.35 152.4 0)
+			(at 260.35 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

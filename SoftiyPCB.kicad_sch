@@ -9014,6 +9014,16 @@
 		)
 		(uuid "e6277ca1-8788-445a-89a4-2fcf24753024")
 	)
+	(label "SD_CLK_MCU"
+		(at 148.59 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8711f1a-1d5c-4612-b409-bd4b68b55798")
+	)
 	(label "SCL"
 		(at 300.99 43.18 180)
 		(effects

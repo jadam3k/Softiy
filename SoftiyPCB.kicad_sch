@@ -7098,6 +7098,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 109.22) (xy 123.19 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2d8e631-78fe-47ac-be72-26ff24ace9c7")
+	)
+	(wire
+		(pts
 			(xy 506.73 300.99) (xy 505.46 300.99)
 		)
 		(stroke
@@ -8645,6 +8655,16 @@
 			(justify right bottom)
 		)
 		(uuid "b0941324-75a4-4e51-8b32-2ed47b5cc376")
+	)
+	(label "SD_CLK"
+		(at 123.19 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b40cfad7-8f61-4ff0-951a-8063b151d359")
 	)
 	(label "CANL"
 		(at 518.16 196.85 180)

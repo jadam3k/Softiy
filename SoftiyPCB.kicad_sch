@@ -5546,6 +5546,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 104.14) (xy 241.3 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfb4266c-84c7-4d09-84c6-c05e291c6b67")
+	)
+	(wire
+		(pts
 			(xy 208.28 83.82) (xy 208.28 82.55)
 		)
 		(stroke
@@ -5933,6 +5943,16 @@
 			(justify right bottom)
 		)
 		(uuid "748f5aef-6ec8-4429-b4fe-ad018c9ffb5c")
+	)
+	(label "VISOIN"
+		(at 241.3 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7aa8725d-b368-4106-acae-3071287cb331")
 	)
 	(label "VOS"
 		(at 224.79 40.64 0)
@@ -7191,7 +7211,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
-		(at 143.51 147.32 90)
+		(at 247.65 144.78 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7202,7 +7222,7 @@
 		(fields_autoplaced yes)
 		(uuid "2595c90c-2ef5-4bf9-9d3c-9590f970efdf")
 		(property "Reference" "L3"
-			(at 143.4719 140.97 90)
+			(at 247.6119 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7212,7 +7232,7 @@
 			)
 		)
 		(property "Value" "2k ±25% @100MHz"
-			(at 143.4719 143.51 90)
+			(at 247.6119 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7222,7 +7242,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C76811_L0805"
-			(at 143.51 149.098 90)
+			(at 247.65 146.558 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7233,7 +7253,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TDK-MMZ2012Y202BT000_C76811.pdf"
-			(at 143.51 147.32 0)
+			(at 247.65 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7244,7 +7264,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead, small symbol"
-			(at 143.51 147.32 0)
+			(at 247.65 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7255,7 +7275,7 @@
 			)
 		)
 		(property "LCSC" "C76811"
-			(at 143.51 147.32 0)
+			(at 247.65 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7266,7 +7286,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 143.51 147.32 0)
+			(at 247.65 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

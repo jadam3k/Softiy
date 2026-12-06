@@ -5389,7 +5389,7 @@
 		(uuid "5222bc6a-93d7-459e-a66d-e1c43da91cd3")
 	)
 	(junction
-		(at 86.36 80.01)
+		(at 91.44 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a3db271-096a-47bd-a9cf-c440093d8114")
@@ -5515,7 +5515,7 @@
 		(uuid "c8045aa1-95a3-48fa-b9ca-70982855d708")
 	)
 	(junction
-		(at 109.22 80.01)
+		(at 114.3 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cbb1d2f5-893d-4410-99ef-b45c6f20fbe5")
@@ -5569,7 +5569,7 @@
 		(uuid "f8d556e6-1fef-4950-9f6c-b0df1b1c5b7f")
 	)
 	(junction
-		(at 101.6 80.01)
+		(at 106.68 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f8e65039-6050-4136-b590-af7d3043514a")
@@ -5581,7 +5581,7 @@
 		(uuid "fc1d3883-f69e-4f98-ad75-6c4303358943")
 	)
 	(junction
-		(at 93.98 80.01)
+		(at 99.06 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd9bbbcd-3922-42e8-b249-72bdddf4d57a")
@@ -5645,6 +5645,16 @@
 			(type default)
 		)
 		(uuid "06bf249f-12a7-429b-802d-c2a5e8949c31")
+	)
+	(wire
+		(pts
+			(xy 90.17 92.71) (xy 114.3 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "070e0e11-8f11-4d02-b0a4-e953da401a31")
 	)
 	(wire
 		(pts
@@ -5858,7 +5868,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 78.74) (xy 86.36 80.01)
+			(xy 91.44 76.2) (xy 91.44 77.47)
 		)
 		(stroke
 			(width 0)
@@ -5918,7 +5928,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 81.28) (xy 93.98 80.01)
+			(xy 99.06 78.74) (xy 99.06 77.47)
 		)
 		(stroke
 			(width 0)
@@ -6168,7 +6178,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 80.01) (xy 116.84 80.01)
+			(xy 114.3 77.47) (xy 121.92 77.47)
 		)
 		(stroke
 			(width 0)
@@ -6328,7 +6338,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 81.28) (xy 116.84 80.01)
+			(xy 121.92 78.74) (xy 121.92 77.47)
 		)
 		(stroke
 			(width 0)
@@ -6418,6 +6428,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 92.71) (xy 114.3 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fc6e9bf-e7bf-491f-854d-1fe7f95cebbb")
+	)
+	(wire
+		(pts
 			(xy 166.37 88.9) (xy 166.37 87.63)
 		)
 		(stroke
@@ -6495,6 +6515,16 @@
 			(type default)
 		)
 		(uuid "641d6e04-cbd4-4ecf-80cb-e33c95306218")
+	)
+	(wire
+		(pts
+			(xy 91.44 90.17) (xy 106.68 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65703e71-f464-49ed-8053-310d52eb0076")
 	)
 	(wire
 		(pts
@@ -6618,7 +6648,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 81.28) (xy 101.6 80.01)
+			(xy 106.68 78.74) (xy 106.68 77.47)
 		)
 		(stroke
 			(width 0)
@@ -6698,7 +6728,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 80.01) (xy 101.6 80.01)
+			(xy 114.3 77.47) (xy 106.68 77.47)
 		)
 		(stroke
 			(width 0)
@@ -6808,7 +6838,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 80.01) (xy 86.36 80.01)
+			(xy 99.06 77.47) (xy 91.44 77.47)
 		)
 		(stroke
 			(width 0)
@@ -6868,7 +6898,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 86.36) (xy 86.36 87.63)
+			(xy 91.44 83.82) (xy 91.44 85.09)
 		)
 		(stroke
 			(width 0)
@@ -6915,6 +6945,16 @@
 			(type default)
 		)
 		(uuid "8b6904a6-ef66-45d9-b0dd-83698b255196")
+	)
+	(wire
+		(pts
+			(xy 99.06 83.82) (xy 99.06 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bf3d2de-5779-4bf2-b441-743ad4eadd23")
 	)
 	(wire
 		(pts
@@ -7298,7 +7338,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 81.28) (xy 109.22 80.01)
+			(xy 114.3 78.74) (xy 114.3 77.47)
 		)
 		(stroke
 			(width 0)
@@ -7365,6 +7405,16 @@
 			(type default)
 		)
 		(uuid "bb741648-e173-4862-827a-5fca35ab7525")
+	)
+	(wire
+		(pts
+			(xy 99.06 87.63) (xy 90.17 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc4d3230-6ee3-4043-badb-72224065156c")
 	)
 	(wire
 		(pts
@@ -7438,6 +7488,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 95.25) (xy 121.92 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1837e88-2f84-4b05-a621-2b06a38d03c1")
+	)
+	(wire
+		(pts
 			(xy 350.52 44.45) (xy 350.52 46.99)
 		)
 		(stroke
@@ -7498,7 +7558,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 87.63) (xy 86.36 87.63)
+			(xy 90.17 85.09) (xy 91.44 85.09)
 		)
 		(stroke
 			(width 0)
@@ -7758,7 +7818,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 80.01) (xy 93.98 80.01)
+			(xy 106.68 77.47) (xy 99.06 77.47)
 		)
 		(stroke
 			(width 0)
@@ -7928,6 +7988,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 90.17) (xy 106.68 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f16723d9-74bc-4eac-bf96-4ec34ad98e25")
+	)
+	(wire
+		(pts
 			(xy 334.01 52.07) (xy 335.28 52.07)
 		)
 		(stroke
@@ -8018,7 +8088,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 80.01) (xy 86.36 81.28)
+			(xy 91.44 77.47) (xy 91.44 78.74)
 		)
 		(stroke
 			(width 0)
@@ -8055,6 +8125,16 @@
 			(type default)
 		)
 		(uuid "faec2dea-d1eb-4db5-b44e-2313276bed37")
+	)
+	(wire
+		(pts
+			(xy 90.17 95.25) (xy 121.92 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb8e6486-b172-4975-bd80-5d19bd8a02a4")
 	)
 	(wire
 		(pts
@@ -8167,7 +8247,7 @@
 		(uuid "0556fa53-0917-46c8-a6b9-6d0bb06cbf78")
 	)
 	(label "SD_D2"
-		(at 85.09 87.63 180)
+		(at 90.17 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8347,7 +8427,7 @@
 		(uuid "47514b0f-e437-4c6b-8a8d-de015be92019")
 	)
 	(label "SD_CMD"
-		(at 133.35 83.82 180)
+		(at 91.44 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8507,7 +8587,7 @@
 		(uuid "8effc546-562f-476a-b750-9c3918e49e50")
 	)
 	(label "SD_D1"
-		(at 133.35 96.52 180)
+		(at 90.17 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8517,7 +8597,7 @@
 		(uuid "929154de-fd9d-4976-b141-283a4d5eec95")
 	)
 	(label "SD_D3"
-		(at 133.35 81.28 180)
+		(at 90.17 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8707,7 +8787,7 @@
 		(uuid "f1c1e451-5c76-47f1-9cef-eebd937bb6b0")
 	)
 	(label "SD_D0"
-		(at 133.35 93.98 180)
+		(at 90.17 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9016,7 +9096,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 101.6 83.82 0)
+		(at 106.68 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9027,7 +9107,7 @@
 		(fields_autoplaced yes)
 		(uuid "045dbab1-656c-48e7-87aa-15d3ee706e6b")
 		(property "Reference" "R12"
-			(at 104.14 82.5499 0)
+			(at 109.22 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9038,7 +9118,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 104.14 85.0899 0)
+			(at 109.22 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9049,7 +9129,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C844918_R0603"
-			(at 101.6 83.82 0)
+			(at 106.68 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9060,7 +9140,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121919_Vishay-Intertech-CRCW060310K0FKEA_C844918.pdf"
-			(at 101.6 83.82 0)
+			(at 106.68 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9071,7 +9151,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 101.6 83.82 0)
+			(at 106.68 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9082,7 +9162,7 @@
 			)
 		)
 		(property "LCSC" "C844918"
-			(at 101.6 83.82 0)
+			(at 106.68 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9093,7 +9173,7 @@
 			)
 		)
 		(property "Manufacturer" "VISHAY(威世)"
-			(at 101.6 83.82 0)
+			(at 106.68 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10616,7 +10696,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 86.36 83.82 0)
+		(at 91.44 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10627,7 +10707,7 @@
 		(fields_autoplaced yes)
 		(uuid "185e3a08-89e3-4684-a240-36451fc76366")
 		(property "Reference" "R14"
-			(at 88.9 82.5499 0)
+			(at 93.98 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10638,7 +10718,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 88.9 85.0899 0)
+			(at 93.98 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10649,7 +10729,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C844918_R0603"
-			(at 86.36 83.82 0)
+			(at 91.44 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10660,7 +10740,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121919_Vishay-Intertech-CRCW060310K0FKEA_C844918.pdf"
-			(at 86.36 83.82 0)
+			(at 91.44 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10671,7 +10751,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 86.36 83.82 0)
+			(at 91.44 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10682,7 +10762,7 @@
 			)
 		)
 		(property "LCSC" "C844918"
-			(at 86.36 83.82 0)
+			(at 91.44 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10693,7 +10773,7 @@
 			)
 		)
 		(property "Manufacturer" "VISHAY(威世)"
-			(at 86.36 83.82 0)
+			(at 91.44 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10798,7 +10878,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 116.84 83.82 0)
+		(at 121.92 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10809,7 +10889,7 @@
 		(fields_autoplaced yes)
 		(uuid "1b028c7b-efdd-4239-b828-66c347d8cc66")
 		(property "Reference" "R10"
-			(at 119.38 82.5499 0)
+			(at 124.46 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10820,7 +10900,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 119.38 85.0899 0)
+			(at 124.46 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10831,7 +10911,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C844918_R0603"
-			(at 116.84 83.82 0)
+			(at 121.92 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10842,7 +10922,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121919_Vishay-Intertech-CRCW060310K0FKEA_C844918.pdf"
-			(at 116.84 83.82 0)
+			(at 121.92 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10853,7 +10933,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 116.84 83.82 0)
+			(at 121.92 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10864,7 +10944,7 @@
 			)
 		)
 		(property "LCSC" "C844918"
-			(at 116.84 83.82 0)
+			(at 121.92 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10875,7 +10955,7 @@
 			)
 		)
 		(property "Manufacturer" "VISHAY(威世)"
-			(at 116.84 83.82 0)
+			(at 121.92 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12576,7 +12656,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 109.22 83.82 0)
+		(at 114.3 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12587,7 +12667,7 @@
 		(fields_autoplaced yes)
 		(uuid "47d1bda6-4043-4258-873a-dad47e3232b8")
 		(property "Reference" "R11"
-			(at 111.76 82.5499 0)
+			(at 116.84 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12598,7 +12678,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 111.76 85.0899 0)
+			(at 116.84 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12609,7 +12689,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C844918_R0603"
-			(at 109.22 83.82 0)
+			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12620,7 +12700,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121919_Vishay-Intertech-CRCW060310K0FKEA_C844918.pdf"
-			(at 109.22 83.82 0)
+			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12631,7 +12711,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 109.22 83.82 0)
+			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12642,7 +12722,7 @@
 			)
 		)
 		(property "LCSC" "C844918"
-			(at 109.22 83.82 0)
+			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12653,7 +12733,7 @@
 			)
 		)
 		(property "Manufacturer" "VISHAY(威世)"
-			(at 109.22 83.82 0)
+			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18540,7 +18620,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 86.36 78.74 0)
+		(at 91.44 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18551,7 +18631,7 @@
 		(fields_autoplaced yes)
 		(uuid "f3f2fc46-bdac-499f-951c-9352044b0bb3")
 		(property "Reference" "#PWR045"
-			(at 86.36 82.55 0)
+			(at 91.44 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18562,7 +18642,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 86.36 73.66 0)
+			(at 91.44 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18572,7 +18652,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 78.74 0)
+			(at 91.44 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18583,7 +18663,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 78.74 0)
+			(at 91.44 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18594,7 +18674,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 86.36 78.74 0)
+			(at 91.44 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18618,7 +18698,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 93.98 83.82 0)
+		(at 99.06 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18629,7 +18709,7 @@
 		(fields_autoplaced yes)
 		(uuid "f6ae5793-d14a-4660-9b41-15017597195e")
 		(property "Reference" "R13"
-			(at 96.52 82.5499 0)
+			(at 101.6 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18640,7 +18720,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 96.52 85.0899 0)
+			(at 101.6 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18651,7 +18731,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C844918_R0603"
-			(at 93.98 83.82 0)
+			(at 99.06 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18662,7 +18742,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121919_Vishay-Intertech-CRCW060310K0FKEA_C844918.pdf"
-			(at 93.98 83.82 0)
+			(at 99.06 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18673,7 +18753,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 93.98 83.82 0)
+			(at 99.06 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18684,7 +18764,7 @@
 			)
 		)
 		(property "LCSC" "C844918"
-			(at 93.98 83.82 0)
+			(at 99.06 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18695,7 +18775,7 @@
 			)
 		)
 		(property "Manufacturer" "VISHAY(威世)"
-			(at 93.98 83.82 0)
+			(at 99.06 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

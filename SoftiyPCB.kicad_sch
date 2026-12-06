@@ -4492,7 +4492,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 153.67) (xy 257.81 153.67)
+			(xy 248.92 153.67) (xy 257.81 153.67)
 		)
 		(stroke
 			(width 0)
@@ -5252,7 +5252,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 142.24) (xy 257.81 142.24)
+			(xy 250.19 142.24) (xy 257.81 142.24)
 		)
 		(stroke
 			(width 0)
@@ -5722,7 +5722,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 153.67) (xy 265.43 153.67)
+			(xy 264.16 153.67) (xy 274.32 153.67)
 		)
 		(stroke
 			(width 0)
@@ -5941,7 +5941,7 @@
 		(uuid "ffb61cf4-3abb-48b4-ac07-592963c08ba2")
 	)
 	(label "GND2"
-		(at 255.27 153.67 180)
+		(at 248.92 153.67 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6001,7 +6001,7 @@
 		(uuid "307d04d0-baaf-46fd-a7fd-ab378f3674bc")
 	)
 	(label "VISOOUT"
-		(at 255.27 142.24 180)
+		(at 250.19 142.24 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6121,7 +6121,7 @@
 		(uuid "95589a79-58a0-4e80-9f69-e1c1447963c6")
 	)
 	(label "GND2"
-		(at 265.43 153.67 0)
+		(at 274.32 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8620,10 +8620,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4ddc2e7b-fdfe-4748-a60f-cf413ac4d641")
 		(property "Reference" "L4"
-			(at 260.3119 147.32 90)
+			(at 254 155.448 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8633,7 +8632,7 @@
 			)
 		)
 		(property "Value" "2k ±25% @100MHz"
-			(at 260.3119 149.86 90)
+			(at 254 157.988 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

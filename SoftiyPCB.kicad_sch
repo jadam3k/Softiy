@@ -5142,6 +5142,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 95.25) (xy 115.57 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25b10f08-ff7d-465f-876d-e1433b3a747c")
+	)
+	(wire
+		(pts
 			(xy 379.73 311.15) (xy 389.89 311.15)
 		)
 		(stroke
@@ -5442,6 +5452,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 101.6) (xy 121.92 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "553bb2f1-26e4-42e1-a346-313d808b5a4c")
+	)
+	(wire
+		(pts
 			(xy 389.89 317.5) (xy 389.89 318.77)
 		)
 		(stroke
@@ -5659,6 +5679,16 @@
 			(type default)
 		)
 		(uuid "69d43937-17a1-43d4-bcbf-12a09f4f786d")
+	)
+	(wire
+		(pts
+			(xy 121.92 105.41) (xy 115.57 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ac80cbb-5c4c-4368-96ca-857e78e2780f")
 	)
 	(wire
 		(pts
@@ -6382,6 +6412,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 101.6) (xy 121.92 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c308872e-45b2-4044-9913-e7eabbbc2014")
+	)
+	(wire
+		(pts
 			(xy 369.57 311.15) (xy 369.57 312.42)
 		)
 		(stroke
@@ -6449,6 +6489,16 @@
 			(type default)
 		)
 		(uuid "ca309f30-4b74-477d-9eea-18af0badc988")
+	)
+	(wire
+		(pts
+			(xy 115.57 95.25) (xy 115.57 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cefb3a2b-ac22-4e2d-aa28-47cb34880b4a")
 	)
 	(wire
 		(pts
@@ -6842,6 +6892,26 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 99.06) (xy 121.92 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa0fbf05-eee3-42fb-80ac-ec945d3c128e")
+	)
+	(wire
+		(pts
+			(xy 115.57 105.41) (xy 115.57 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faec2dea-d1eb-4db5-b44e-2313276bed37")
+	)
+	(wire
+		(pts
 			(xy 458.47 90.17) (xy 458.47 92.71)
 		)
 		(stroke
@@ -6889,6 +6959,16 @@
 			(type default)
 		)
 		(uuid "fdf487f2-f5f8-4e45-8edf-e81f024ee180")
+	)
+	(wire
+		(pts
+			(xy 121.92 99.06) (xy 121.92 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fec0b532-7184-409d-8a73-3f2de92b01cb")
 	)
 	(wire
 		(pts
@@ -15199,7 +15279,8 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal")
-		(at 109.22 104.14 90)
+		(at 115.57 100.33 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15207,10 +15288,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ea0a40a3-d690-4bf6-b2f3-262f0adeee15")
 		(property "Reference" "X1"
-			(at 113.03 102.8699 90)
+			(at 111.76 99.0599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15220,8 +15300,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "32.768KHz ±20ppm 12.5pF"
-			(at 113.03 105.4099 90)
+		(property "Value" "32.768KHz"
+			(at 111.76 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15232,7 +15312,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C32346_FC-135R_L3_2-W1_5"
-			(at 109.22 104.14 0)
+			(at 115.57 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15243,7 +15323,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2404180925_Seiko-Epson-Q13FC13500004_C32346.pdf"
-			(at 109.22 104.14 0)
+			(at 115.57 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15254,7 +15334,7 @@
 			)
 		)
 		(property "Description" "Two pin crystal"
-			(at 109.22 104.14 0)
+			(at 115.57 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15265,7 +15345,7 @@
 			)
 		)
 		(property "LCSC" "C32346"
-			(at 109.22 104.14 0)
+			(at 115.57 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15276,7 +15356,7 @@
 			)
 		)
 		(property "Manufacturer" "EPSON(爱普生)"
-			(at 109.22 104.14 0)
+			(at 115.57 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

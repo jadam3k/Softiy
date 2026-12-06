@@ -4334,7 +4334,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 109.22) (xy 251.46 109.22)
+			(xy 250.19 109.22) (xy 256.54 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4864,7 +4864,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 111.76) (xy 251.46 111.76)
+			(xy 255.27 111.76) (xy 256.54 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5704,7 +5704,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 106.68) (xy 251.46 106.68)
+			(xy 251.46 106.68) (xy 256.54 106.68)
 		)
 		(stroke
 			(width 0)
@@ -6233,7 +6233,7 @@
 		(uuid "ffb61cf4-3abb-48b4-ac07-592963c08ba2")
 	)
 	(label "Y"
-		(at 246.38 106.68 180)
+		(at 251.46 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6293,7 +6293,7 @@
 		(uuid "17b9ae48-e413-4cf9-9855-baaddff51714")
 	)
 	(label "GND_RS485_1"
-		(at 250.19 111.76 180)
+		(at 255.27 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6573,7 +6573,7 @@
 		(uuid "a11b34d3-c476-4452-91c5-93e711c64791")
 	)
 	(label "B"
-		(at 246.38 109.22 0)
+		(at 251.46 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6613,7 +6613,7 @@
 		(uuid "bbc0f7ed-5292-4487-a3a1-aa282cdd078d")
 	)
 	(label "Z"
-		(at 245.11 109.22 0)
+		(at 250.19 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6663,7 +6663,7 @@
 		(uuid "e1d79ac3-d42b-47c4-b84d-08f4340bc7be")
 	)
 	(label "A"
-		(at 247.65 106.68 180)
+		(at 252.73 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13465,7 +13465,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:KF128-5_08-3P")
-		(at 256.54 109.22 0)
+		(at 261.62 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13476,7 +13476,7 @@
 		(fields_autoplaced yes)
 		(uuid "e11fe94d-c00f-4e3d-a847-b391824603bb")
 		(property "Reference" "J2"
-			(at 260.35 107.9499 0)
+			(at 265.43 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13487,7 +13487,7 @@
 			)
 		)
 		(property "Value" "KF128-5.08-3P"
-			(at 260.35 110.4899 0)
+			(at 265.43 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13498,7 +13498,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C474953_CONN-TH_3P-P5_08_KF128-5_08-3P"
-			(at 256.54 119.38 0)
+			(at 261.62 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13509,7 +13509,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2408211511_Cixi-Kefa-Elec-KF128-5-08-3P-AA_C474953.pdf"
-			(at 254.254 109.093 0)
+			(at 259.334 109.093 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13520,7 +13520,7 @@
 			)
 		)
 		(property "Description" "KF128-5.08-3P"
-			(at 256.54 109.22 0)
+			(at 261.62 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13531,7 +13531,7 @@
 			)
 		)
 		(property "LCSC" "C474953"
-			(at 256.54 109.22 0)
+			(at 261.62 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13542,7 +13542,7 @@
 			)
 		)
 		(property "Manufacturer" "KEFA(科发)"
-			(at 256.54 109.22 0)
+			(at 261.62 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

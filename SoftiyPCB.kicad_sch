@@ -7254,16 +7254,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 121.92) (xy 154.94 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4743637-8bd9-4a04-8f13-7f193aace298")
-	)
-	(wire
-		(pts
 			(xy 494.03 54.61) (xy 497.84 54.61)
 		)
 		(stroke
@@ -7331,6 +7321,26 @@
 			(type default)
 		)
 		(uuid "ca309f30-4b74-477d-9eea-18af0badc988")
+	)
+	(wire
+		(pts
+			(xy 153.67 121.92) (xy 154.94 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca94c184-5df0-4ec2-9646-0410f9e1972a")
+	)
+	(wire
+		(pts
+			(xy 147.32 121.92) (xy 148.59 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb09861e-55dc-4775-a735-1a224a2e5d7e")
 	)
 	(wire
 		(pts
@@ -10437,7 +10447,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 149.86 139.7 90)
+		(at 151.13 121.92 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10445,10 +10455,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1ea34d16-24af-4d7c-b4ee-abbac1fae50e")
 		(property "Reference" "R9"
-			(at 149.86 134.62 90)
+			(at 152.908 120.142 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10458,7 +10467,7 @@
 			)
 		)
 		(property "Value" "33R"
-			(at 149.86 137.16 90)
+			(at 149.86 120.142 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10468,7 +10477,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C108661_R0603"
-			(at 149.86 139.7 0)
+			(at 151.13 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10479,7 +10488,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0603FR-0733RL_C108661.pdf"
-			(at 149.86 139.7 0)
+			(at 151.13 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10490,7 +10499,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 149.86 139.7 0)
+			(at 151.13 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10501,7 +10510,7 @@
 			)
 		)
 		(property "LCSC" "C108661"
-			(at 149.86 139.7 0)
+			(at 151.13 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10512,7 +10521,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO(国巨)"
-			(at 149.86 139.7 0)
+			(at 151.13 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

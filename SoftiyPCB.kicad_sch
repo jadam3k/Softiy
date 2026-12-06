@@ -10586,7 +10586,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CRCW060310K0FKEA"
+		(property "Value" "10k"
 			(at 182.88 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)

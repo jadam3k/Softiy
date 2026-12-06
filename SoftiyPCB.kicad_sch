@@ -4912,7 +4912,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 77.47) (xy 143.51 77.47)
+			(xy 144.78 83.82) (xy 143.51 83.82)
 		)
 		(stroke
 			(width 0)
@@ -6342,7 +6342,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 77.47) (xy 143.51 86.36)
+			(xy 143.51 83.82) (xy 143.51 86.36)
 		)
 		(stroke
 			(width 0)
@@ -12760,7 +12760,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:BS-06-B4AA002")
-		(at 152.4 77.47 180)
+		(at 149.86 83.82 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12770,7 +12770,7 @@
 		(dnp no)
 		(uuid "a26ee242-f1fa-4073-af13-869ba7667be7")
 		(property "Reference" "BT1"
-			(at 152.4 72.644 0)
+			(at 149.86 78.994 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12780,7 +12780,7 @@
 			)
 		)
 		(property "Value" "BS-06-B4AA002"
-			(at 152.4 70.104 0)
+			(at 149.86 80.772 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12790,7 +12790,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C964756_BAT-SMD_BS-06-B4BK006-1"
-			(at 152.4 67.31 0)
+			(at 149.86 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12801,7 +12801,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2012181808_MYOUNG-BS-06-B4AA002_C964756.pdf"
-			(at 154.686 77.597 0)
+			(at 152.146 83.947 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12812,7 +12812,7 @@
 			)
 		)
 		(property "Description" "BS-06-B4AA002"
-			(at 152.4 77.47 0)
+			(at 149.86 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12823,7 +12823,7 @@
 			)
 		)
 		(property "LCSC" "C964756"
-			(at 152.4 77.47 0)
+			(at 149.86 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12834,7 +12834,7 @@
 			)
 		)
 		(property "Manufacturer" "MYOUNG(美阳)"
-			(at 152.4 77.47 0)
+			(at 149.86 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

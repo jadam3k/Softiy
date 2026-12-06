@@ -6012,18 +6012,18 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 205.74 144.78 0)
+		(at 207.01 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "0f055f08-fb93-4a62-8fa2-74600f69fb44")
 		(property "Reference" "R5"
-			(at 208.28 143.5099 0)
+			(at 209.55 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6034,7 +6034,7 @@
 			)
 		)
 		(property "Value" "120R"
-			(at 208.28 146.0499 0)
+			(at 209.55 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6045,7 +6045,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C114928_R1206"
-			(at 205.74 144.78 0)
+			(at 207.01 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6056,7 +6056,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC1206FR-07120RL_C114928.pdf"
-			(at 205.74 144.78 0)
+			(at 207.01 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6067,7 +6067,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 205.74 144.78 0)
+			(at 207.01 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6078,7 +6078,7 @@
 			)
 		)
 		(property "LCSC" "C114928"
-			(at 205.74 144.78 0)
+			(at 207.01 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6089,7 +6089,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO(国巨)"
-			(at 205.74 144.78 0)
+			(at 207.01 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -6242,7 +6242,7 @@
 				)
 			)
 		)
-		(property "Value" "2kΩ ±25% @100MHz"
+		(property "Value" "2k ±25% @100MHz"
 			(at 143.4719 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)

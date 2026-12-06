@@ -6098,6 +6098,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 116.84) (xy 123.19 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b2f8581-ee61-4ec7-854b-7d360e40c921")
+	)
+	(wire
+		(pts
 			(xy 147.32 111.76) (xy 154.94 111.76)
 		)
 		(stroke
@@ -6145,6 +6155,16 @@
 			(type default)
 		)
 		(uuid "3fec5982-a435-4173-be51-c7ea29e454ca")
+	)
+	(wire
+		(pts
+			(xy 121.92 111.76) (xy 123.19 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "410bbfaf-2228-4e3f-92f6-eefc5e5d5e92")
 	)
 	(wire
 		(pts
@@ -8316,6 +8336,16 @@
 		)
 		(uuid "12cb748c-b9d1-4365-85c5-2da5e642dea2")
 	)
+	(label "SD_D1"
+		(at 123.19 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "14d8c400-488d-4ac2-95c7-4c02b176b393")
+	)
 	(label "Y"
 		(at 551.18 68.58 180)
 		(effects
@@ -8715,6 +8745,16 @@
 			(justify right bottom)
 		)
 		(uuid "b4267c8f-598d-45b5-b23f-f03267f254c8")
+	)
+	(label "SD_CMD"
+		(at 123.19 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8ffd9f8-7b1b-4211-8965-eda320e29c2b")
 	)
 	(label "CANL"
 		(at 556.26 191.77 0)

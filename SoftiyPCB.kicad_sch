@@ -5186,6 +5186,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 93.98) (xy 128.27 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bcf6a64-56ee-41dd-b163-9f6f6ea0e007")
+	)
+	(wire
+		(pts
 			(xy 455.93 66.04) (xy 458.47 66.04)
 		)
 		(stroke
@@ -6816,6 +6826,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 91.44) (xy 128.27 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f19173f7-9bf7-49e0-bca8-8ae9b32f8c53")
+	)
+	(wire
+		(pts
 			(xy 375.92 284.48) (xy 375.92 285.75)
 		)
 		(stroke
@@ -7214,6 +7234,16 @@
 		)
 		(uuid "5297d08d-7885-487f-9395-aee9f58e8358")
 	)
+	(label "SCL"
+		(at 127 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "57c14961-f9c2-4a3f-9db0-67dd1cb9cd11")
+	)
 	(label "Z"
 		(at 457.2 66.04 0)
 		(effects
@@ -7443,6 +7473,16 @@
 			(justify right bottom)
 		)
 		(uuid "f1c1e451-5c76-47f1-9cef-eebd937bb6b0")
+	)
+	(label "SDA"
+		(at 127 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f34f1a8b-f5ee-4d13-bba6-b525d88270b2")
 	)
 	(label "B"
 		(at 458.47 66.04 0)
@@ -8217,7 +8257,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 134.62 130.81 0)
+		(at 97.79 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8228,7 +8268,7 @@
 		(fields_autoplaced yes)
 		(uuid "0f8b7f03-e5ac-4b5c-832a-77b4f6c61dbc")
 		(property "Reference" "R7"
-			(at 137.16 129.5399 0)
+			(at 100.33 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8239,7 +8279,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 137.16 132.0799 0)
+			(at 100.33 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8250,7 +8290,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C99782_R0603"
-			(at 134.62 130.81 0)
+			(at 97.79 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8261,7 +8301,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0603FR-074K7L_C99782.pdf"
-			(at 134.62 130.81 0)
+			(at 97.79 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8272,7 +8312,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 134.62 130.81 0)
+			(at 97.79 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8283,7 +8323,7 @@
 			)
 		)
 		(property "LCSC" "C99782"
-			(at 134.62 130.81 0)
+			(at 97.79 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8294,7 +8334,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO(国巨)"
-			(at 134.62 130.81 0)
+			(at 97.79 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

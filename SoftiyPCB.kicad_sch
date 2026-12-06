@@ -6868,6 +6868,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 86.36) (xy 86.36 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "894e5f1c-a84f-4046-a52f-8631a3963fa4")
+	)
+	(wire
+		(pts
 			(xy 474.98 35.56) (xy 474.98 34.29)
 		)
 		(stroke
@@ -7485,6 +7495,16 @@
 			(type default)
 		)
 		(uuid "c58fc3bb-09b9-473e-b1e5-31f9269f5d2e")
+	)
+	(wire
+		(pts
+			(xy 85.09 87.63) (xy 86.36 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c70bc130-1a6a-44bd-b3c6-85d38d176c0c")
 	)
 	(wire
 		(pts
@@ -8146,6 +8166,16 @@
 		)
 		(uuid "0556fa53-0917-46c8-a6b9-6d0bb06cbf78")
 	)
+	(label "SD_D2"
+		(at 85.09 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0a5be13d-7bfb-4526-93f3-8f2c0d000f86")
+	)
 	(label "GND_RS485_1"
 		(at 494.03 100.33 0)
 		(effects
@@ -8316,6 +8346,16 @@
 		)
 		(uuid "47514b0f-e437-4c6b-8a8d-de015be92019")
 	)
+	(label "SD_CMD"
+		(at 133.35 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4c8b005f-3abe-4352-b7a6-9b0bc1fa7c9e")
+	)
 	(label "CANH"
 		(at 518.16 194.31 180)
 		(effects
@@ -8465,6 +8505,26 @@
 			(justify left bottom)
 		)
 		(uuid "8effc546-562f-476a-b750-9c3918e49e50")
+	)
+	(label "SD_D1"
+		(at 133.35 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "929154de-fd9d-4976-b141-283a4d5eec95")
+	)
+	(label "SD_D3"
+		(at 133.35 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9468865b-b768-444a-8d0c-6fd8f1d7cf09")
 	)
 	(label "CANH"
 		(at 551.18 191.77 180)
@@ -8645,6 +8705,16 @@
 			(justify right bottom)
 		)
 		(uuid "f1c1e451-5c76-47f1-9cef-eebd937bb6b0")
+	)
+	(label "SD_D0"
+		(at 133.35 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f1d83951-cb92-4b3f-a4db-9a85c40fd15f")
 	)
 	(label "SDA"
 		(at 334.01 54.61 180)

@@ -6206,16 +6206,6 @@
 		)
 		(uuid "03ae263a-a02a-4a25-b3a1-2dd5107b49e8")
 	)
-	(label "GND2"
-		(at 151.13 156.21 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "04d1aadb-9c6c-490f-8b8a-8ea73cab1f2f")
-	)
 	(label "A"
 		(at 226.06 107.95 0)
 		(effects
@@ -6225,6 +6215,16 @@
 			(justify left bottom)
 		)
 		(uuid "0556fa53-0917-46c8-a6b9-6d0bb06cbf78")
+	)
+	(label "GND_RS485_1"
+		(at 191.77 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d0c5c3d-b127-465e-a311-35df7bd9a792")
 	)
 	(label "VISOIN"
 		(at 190.5 146.05 0)

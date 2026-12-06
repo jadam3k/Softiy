@@ -4244,6 +4244,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 125.73) (xy 144.78 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04adc858-c2e4-4d89-bf81-02ac18ce079e")
+	)
+	(wire
+		(pts
 			(xy 67.31 55.88) (xy 63.5 55.88)
 		)
 		(stroke
@@ -4821,6 +4831,16 @@
 			(type default)
 		)
 		(uuid "5f868c2b-0131-44c1-ae42-9a3fed2fe1ad")
+	)
+	(wire
+		(pts
+			(xy 250.19 111.76) (xy 251.46 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "617f174b-c9a2-494e-ba06-cf31762c1be5")
 	)
 	(wire
 		(pts
@@ -6242,6 +6262,16 @@
 		)
 		(uuid "17b9ae48-e413-4cf9-9855-baaddff51714")
 	)
+	(label "GND_RS485_1"
+		(at 250.19 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "17bde21e-0282-4d53-a267-89c57ceca3e2")
+	)
 	(label "GND2"
 		(at 227.33 125.73 0)
 		(effects
@@ -6301,6 +6331,16 @@
 			(justify left bottom)
 		)
 		(uuid "38a8fba5-bf88-4cde-a996-6b36386f122b")
+	)
+	(label "GND_RS485_1"
+		(at 144.78 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3a50e5eb-4fe8-45ee-b2d3-3584bd93dc6c")
 	)
 	(label "VISOOUT"
 		(at 152.4 146.05 180)

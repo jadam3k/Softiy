@@ -10457,7 +10457,7 @@
 		(dnp no)
 		(uuid "1ea34d16-24af-4d7c-b4ee-abbac1fae50e")
 		(property "Reference" "R9"
-			(at 152.908 120.142 90)
+			(at 152.908 120.396 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10467,7 +10467,7 @@
 			)
 		)
 		(property "Value" "33R"
-			(at 149.86 120.142 90)
+			(at 149.352 120.396 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

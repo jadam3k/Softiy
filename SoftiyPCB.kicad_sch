@@ -5340,6 +5340,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 109.22) (xy 209.55 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4d65aa4-830f-4040-b0d4-055ec3bb7cb8")
+	)
+	(wire
+		(pts
 			(xy 133.35 62.23) (xy 133.35 63.5)
 		)
 		(stroke
@@ -5877,6 +5887,16 @@
 			(justify left bottom)
 		)
 		(uuid "d0bbc496-e14a-49eb-adb0-0c59c436e916")
+	)
+	(label "USART2_RX"
+		(at 205.74 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f1c1e451-5c76-47f1-9cef-eebd937bb6b0")
 	)
 	(label "CAN_RX"
 		(at 26.67 151.13 180)
@@ -10570,7 +10590,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9f5c89f1-676f-449b-91e9-7b6c1a44654e")
 		(property "Reference" "#PWR026"
 			(at 201.93 106.68 0)
@@ -10584,7 +10603,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 204.47 106.6799 90)
+			(at 204.724 106.426 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

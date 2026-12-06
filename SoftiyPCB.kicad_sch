@@ -9052,7 +9052,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CC0603KRX7R9BB103"
+		(property "Value" "10nF"
 			(at 130.81 171.4499 0)
 			(show_name no)
 			(do_not_autoplace no)

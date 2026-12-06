@@ -4534,6 +4534,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 121.92) (xy 156.21 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bdc0096-5fdf-4cc7-8b71-e2181f2fa828")
+	)
+	(wire
+		(pts
 			(xy 104.14 49.53) (xy 104.14 55.88)
 		)
 		(stroke
@@ -6402,6 +6412,16 @@
 		)
 		(uuid "5297d08d-7885-487f-9395-aee9f58e8358")
 	)
+	(label "Z"
+		(at 154.94 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "59911852-123c-43a1-a318-82275d9b25a8")
+	)
 	(label "CAN_TX"
 		(at 26.67 148.59 180)
 		(effects
@@ -6621,6 +6641,16 @@
 			(justify right bottom)
 		)
 		(uuid "f1c1e451-5c76-47f1-9cef-eebd937bb6b0")
+	)
+	(label "B"
+		(at 156.21 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f73ff25b-6d97-4ecb-9b53-10eb3ece0476")
 	)
 	(label "CAN_RX"
 		(at 26.67 151.13 180)

@@ -4336,6 +4336,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 132.08) (xy 205.74 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e165559-6303-4190-b709-5c08bba0f09d")
+	)
+	(wire
+		(pts
 			(xy 26.67 151.13) (xy 27.94 151.13)
 		)
 		(stroke
@@ -5013,6 +5023,16 @@
 			(type default)
 		)
 		(uuid "8a2578d0-4f88-448b-8816-2207c7037ecc")
+	)
+	(wire
+		(pts
+			(xy 204.47 132.08) (xy 205.74 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ac3b8f2-7743-458d-86c3-f8a29aa231fb")
 	)
 	(wire
 		(pts
@@ -5803,6 +5823,16 @@
 			(justify left bottom)
 		)
 		(uuid "252c4b37-f114-47cb-bc0d-fe044da700c9")
+	)
+	(label "USART2_DE"
+		(at 204.47 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "26c4a038-1396-4e79-a592-16160c5ce6b4")
 	)
 	(label "CANL"
 		(at 60.96 153.67 0)
@@ -12132,7 +12162,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 180.34 153.67 0)
+		(at 205.74 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12143,7 +12173,7 @@
 		(fields_autoplaced yes)
 		(uuid "df4ad85e-1251-42bd-a217-a998f5836653")
 		(property "Reference" "R6"
-			(at 182.88 152.3999 0)
+			(at 208.28 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12154,7 +12184,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 182.88 154.9399 0)
+			(at 208.28 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12165,7 +12195,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C844918_R0603"
-			(at 180.34 153.67 0)
+			(at 205.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12176,7 +12206,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121919_Vishay-Intertech-CRCW060310K0FKEA_C844918.pdf"
-			(at 180.34 153.67 0)
+			(at 205.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12187,7 +12217,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 180.34 153.67 0)
+			(at 205.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12198,7 +12228,7 @@
 			)
 		)
 		(property "LCSC" "C844918"
-			(at 180.34 153.67 0)
+			(at 205.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12209,7 +12239,7 @@
 			)
 		)
 		(property "Manufacturer" "VISHAY(威世)"
-			(at 180.34 153.67 0)
+			(at 205.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

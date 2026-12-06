@@ -6462,6 +6462,16 @@
 		)
 		(uuid "a11b34d3-c476-4452-91c5-93e711c64791")
 	)
+	(label "B"
+		(at 243.84 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9d4b2e2-8a88-44f1-9031-15c4d5225e8b")
+	)
 	(label "A"
 		(at 250.19 124.46 180)
 		(effects
@@ -6491,6 +6501,16 @@
 			(justify left bottom)
 		)
 		(uuid "bbc0f7ed-5292-4487-a3a1-aa282cdd078d")
+	)
+	(label "Z"
+		(at 242.57 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "be4d233f-f435-4ce8-aa2c-660b9b8d1624")
 	)
 	(label "GND2"
 		(at 227.33 118.11 0)

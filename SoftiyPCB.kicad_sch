@@ -9014,8 +9014,8 @@
 		)
 		(uuid "e6277ca1-8788-445a-89a4-2fcf24753024")
 	)
-	(label "SD_CLK_MCU"
-		(at 148.59 121.92 0)
+	(label "SD_CLK"
+		(at 147.32 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)

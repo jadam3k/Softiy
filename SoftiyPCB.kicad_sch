@@ -3973,6 +3973,12 @@
 		(uuid "0931fca6-8af4-4986-98be-8950a38c35ec")
 	)
 	(junction
+		(at 232.41 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0c313755-d41b-4dfc-b389-c1cf77246b3b")
+	)
+	(junction
 		(at 195.58 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4211,6 +4217,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ee938549-13de-4d36-bf75-90aa8f48b8bf")
+	)
+	(junction
+		(at 232.41 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f8d556e6-1fef-4950-9f6c-b0df1b1c5b7f")
 	)
 	(junction
 		(at 133.35 63.5)
@@ -4558,7 +4570,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 156.21) (xy 245.11 156.21)
+			(xy 227.33 156.21) (xy 232.41 156.21)
 		)
 		(stroke
 			(width 0)
@@ -5178,6 +5190,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 146.05) (xy 245.11 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9369966e-22fe-4e66-b9e1-81275d9215a5")
+	)
+	(wire
+		(pts
 			(xy 96.52 71.12) (xy 97.79 71.12)
 		)
 		(stroke
@@ -5358,7 +5380,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 146.05) (xy 245.11 146.05)
+			(xy 228.6 146.05) (xy 232.41 146.05)
 		)
 		(stroke
 			(width 0)
@@ -5628,6 +5650,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 153.67) (xy 232.41 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca309f30-4b74-477d-9eea-18af0badc988")
+	)
+	(wire
+		(pts
 			(xy 208.28 124.46) (xy 209.55 124.46)
 		)
 		(stroke
@@ -5695,6 +5727,16 @@
 			(type default)
 		)
 		(uuid "d7eb737d-e8f0-49d7-bdcf-5480844ae71d")
+	)
+	(wire
+		(pts
+			(xy 232.41 156.21) (xy 245.11 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9af66c7-1584-4021-bcb1-9136f0a13e36")
 	)
 	(wire
 		(pts
@@ -6008,6 +6050,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 146.05) (xy 232.41 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb96a369-a7c4-4f36-8d39-b51542398975")
+	)
+	(wire
+		(pts
 			(xy 156.21 36.83) (xy 156.21 38.1)
 		)
 		(stroke
@@ -6077,7 +6129,7 @@
 		(uuid "ffb61cf4-3abb-48b4-ac07-592963c08ba2")
 	)
 	(label "GND2"
-		(at 236.22 156.21 180)
+		(at 227.33 156.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6137,7 +6189,7 @@
 		(uuid "307d04d0-baaf-46fd-a7fd-ab378f3674bc")
 	)
 	(label "VISOOUT"
-		(at 237.49 146.05 180)
+		(at 228.6 146.05 180)
 		(effects
 			(font
 				(size 1.27 1.27)

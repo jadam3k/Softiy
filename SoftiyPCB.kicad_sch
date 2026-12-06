@@ -4336,7 +4336,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 133.35) (xy 193.04 134.62)
+			(xy 223.52 130.81) (xy 223.52 132.08)
 		)
 		(stroke
 			(width 0)
@@ -5026,7 +5026,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 133.35) (xy 193.04 133.35)
+			(xy 222.25 130.81) (xy 223.52 130.81)
 		)
 		(stroke
 			(width 0)
@@ -5656,7 +5656,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 139.7) (xy 193.04 140.97)
+			(xy 223.52 137.16) (xy 223.52 138.43)
 		)
 		(stroke
 			(width 0)
@@ -5835,7 +5835,7 @@
 		(uuid "252c4b37-f114-47cb-bc0d-fe044da700c9")
 	)
 	(label "USART2_DE"
-		(at 191.77 133.35 180)
+		(at 222.25 130.81 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10756,7 +10756,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 193.04 140.97 0)
+		(at 223.52 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10767,7 +10767,7 @@
 		(fields_autoplaced yes)
 		(uuid "a48aa314-5527-44ec-9219-ea0b06e3c2ff")
 		(property "Reference" "#PWR034"
-			(at 193.04 147.32 0)
+			(at 223.52 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10778,7 +10778,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 193.04 146.05 0)
+			(at 223.52 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10788,7 +10788,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 140.97 0)
+			(at 223.52 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10799,7 +10799,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 140.97 0)
+			(at 223.52 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10810,7 +10810,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 193.04 140.97 0)
+			(at 223.52 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12250,7 +12250,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 193.04 137.16 0)
+		(at 223.52 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12261,7 +12261,7 @@
 		(fields_autoplaced yes)
 		(uuid "df4ad85e-1251-42bd-a217-a998f5836653")
 		(property "Reference" "R6"
-			(at 195.58 135.8899 0)
+			(at 226.06 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12272,7 +12272,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 195.58 138.4299 0)
+			(at 226.06 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12283,7 +12283,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C844918_R0603"
-			(at 193.04 137.16 0)
+			(at 223.52 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12294,7 +12294,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121919_Vishay-Intertech-CRCW060310K0FKEA_C844918.pdf"
-			(at 193.04 137.16 0)
+			(at 223.52 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12305,7 +12305,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 193.04 137.16 0)
+			(at 223.52 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12316,7 +12316,7 @@
 			)
 		)
 		(property "LCSC" "C844918"
-			(at 193.04 137.16 0)
+			(at 223.52 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12327,7 +12327,7 @@
 			)
 		)
 		(property "Manufacturer" "VISHAY(威世)"
-			(at 193.04 137.16 0)
+			(at 223.52 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

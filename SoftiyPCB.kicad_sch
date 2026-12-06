@@ -6596,6 +6596,16 @@
 		)
 		(uuid "d4ce8d9d-1d71-47bb-b733-ced962702c24")
 	)
+	(label "GND_ISO_DC"
+		(at 151.13 156.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d88339c6-7b18-418e-adf0-57644fd09c99")
+	)
 	(label "Z"
 		(at 251.46 133.35 0)
 		(effects

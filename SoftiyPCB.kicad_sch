@@ -7097,110 +7097,6 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 187.96 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "11771eba-bfbe-4366-9c06-97bd60dc42c9")
-		(property "Reference" "C24"
-			(at 190.5 149.8599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 190.5 152.3999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C882506_C1206"
-			(at 187.96 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201242130_Murata-Electronics-GRM31CR71E106KA12K_C882506.pdf"
-			(at 187.96 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 187.96 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C882506"
-			(at 187.96 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "muRata(村田)"
-			(at 187.96 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "15206419-a92d-4d52-bfab-87f39a9ebbb2")
-		)
-		(pin "2"
-			(uuid "d91c8413-ee41-4d8d-adb6-a7f6ef58b1dd")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
 		(at 166.37 151.13 0)
 		(mirror y)
 		(unit 1)
@@ -10660,7 +10556,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 308.61 146.05 0)
+		(at 187.96 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10671,7 +10567,7 @@
 		(fields_autoplaced yes)
 		(uuid "82a54f7a-5740-4e16-ac63-e29c84e3d933")
 		(property "Reference" "C17"
-			(at 311.15 144.7799 0)
+			(at 190.5 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10682,7 +10578,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 311.15 147.3199 0)
+			(at 190.5 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10693,7 +10589,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C100042_C0603"
-			(at 308.61 146.05 0)
+			(at 187.96 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10704,7 +10600,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0603KRX7R9BB103_C100042.pdf"
-			(at 308.61 146.05 0)
+			(at 187.96 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10715,7 +10611,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 308.61 156.21 0)
+			(at 187.96 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10726,7 +10622,7 @@
 			)
 		)
 		(property "LCSC" "C100042"
-			(at 308.61 146.05 0)
+			(at 187.96 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10737,7 +10633,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO(国巨)"
-			(at 308.61 146.05 0)
+			(at 187.96 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -6436,6 +6436,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 83.82) (xy 144.78 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c16c45f9-5b0f-4811-8607-b8f3ad009393")
+	)
+	(wire
+		(pts
 			(xy 143.51 83.82) (xy 143.51 86.36)
 		)
 		(stroke
@@ -6523,6 +6533,16 @@
 			(type default)
 		)
 		(uuid "c8eee25c-fbdd-4c16-9b01-fc8162a24869")
+	)
+	(wire
+		(pts
+			(xy 154.94 83.82) (xy 161.29 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9705542-5882-4d8a-a8c0-88d441b425f9")
 	)
 	(wire
 		(pts
@@ -13312,7 +13332,7 @@
 		(dnp no)
 		(uuid "a26ee242-f1fa-4073-af13-869ba7667be7")
 		(property "Reference" "BT1"
-			(at 149.86 88.646 0)
+			(at 149.606 80.264 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13322,7 +13342,7 @@
 			)
 		)
 		(property "Value" "BS-06-B4AA002"
-			(at 149.86 86.868 0)
+			(at 149.606 78.486 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

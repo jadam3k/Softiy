@@ -10437,7 +10437,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 149.86 139.7 0)
+		(at 149.86 139.7 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10448,25 +10448,23 @@
 		(fields_autoplaced yes)
 		(uuid "1ea34d16-24af-4d7c-b4ee-abbac1fae50e")
 		(property "Reference" "R9"
-			(at 152.4 138.4299 0)
+			(at 149.86 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "RC0603FR-0733RL"
-			(at 152.4 140.9699 0)
+		(property "Value" "33R"
+			(at 149.86 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C108661_R0603"

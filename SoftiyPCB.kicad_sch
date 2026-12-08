@@ -32619,7 +32619,7 @@
 		(dnp no)
 		(uuid "6792a7ca-f81a-44ef-9d5f-df8e26a16254")
 		(property "Reference" "R26"
-			(at 172.72 533.527 90)
+			(at 172.974 532.638 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -9561,9 +9561,9 @@
 	(footprint "lcsc_footprints:C114928_R1206"
 		(layer "F.Cu")
 		(uuid "560be676-fcc9-44c6-be91-4f78966f1bd5")
-		(at 467.305 148.045)
+		(at 453.92 181.13 90)
 		(property "Reference" "R32"
-			(at 0 -4 0)
+			(at 0 -4 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "a0ea9dee-e885-4d99-abef-cc5330bddb1a")
@@ -9575,7 +9575,7 @@
 			)
 		)
 		(property "Value" "120R"
-			(at 0 4 0)
+			(at 0 4 90)
 			(layer "F.Fab")
 			(uuid "826c0f8e-03ff-4247-a42f-a108bcca8022")
 			(effects
@@ -9586,7 +9586,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC1206FR-07120RL_C114928.pdf"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8944cd32-9c49-4fed-919c-1a2a6bd25af8")
@@ -9597,7 +9597,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "36758b2f-be4f-483e-b5d7-0f197558c251")
@@ -9608,7 +9608,7 @@
 			)
 		)
 		(property "LCSC" "C114928"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9621,7 +9621,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO(国巨)"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9646,6 +9646,16 @@
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
+			(start 2.31 -1.08)
+			(end 0.95 -1.08)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6ef18054-60dc-452c-9430-3eb138262bec")
+		)
+		(fp_line
 			(start -2.31 -1.08)
 			(end -0.95 -1.08)
 			(stroke
@@ -9656,24 +9666,14 @@
 			(uuid "dc305c38-3a08-4e12-85a2-ebd93dcd20d1")
 		)
 		(fp_line
-			(start -2.31 1.08)
-			(end -2.31 -1.08)
+			(start 2.31 1.08)
+			(end 2.31 -1.08)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "d3dfa301-863d-4d33-8a37-11b8938388ce")
-		)
-		(fp_line
-			(start -0.95 1.08)
-			(end -2.31 1.08)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "3d601411-485d-4548-9e6e-82747449e9ef")
+			(uuid "1e983224-4714-4d1c-b95e-46a836bae303")
 		)
 		(fp_line
 			(start 0.95 1.08)
@@ -9686,24 +9686,24 @@
 			(uuid "f644e7d9-ca40-47f1-933a-ba43b0e6bcde")
 		)
 		(fp_line
-			(start 2.31 -1.08)
-			(end 0.95 -1.08)
+			(start -0.95 1.08)
+			(end -2.31 1.08)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "6ef18054-60dc-452c-9430-3eb138262bec")
+			(uuid "3d601411-485d-4548-9e6e-82747449e9ef")
 		)
 		(fp_line
-			(start 2.31 1.08)
-			(end 2.31 -1.08)
+			(start -2.31 1.08)
+			(end -2.31 -1.08)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "1e983224-4714-4d1c-b95e-46a836bae303")
+			(uuid "d3dfa301-863d-4d33-8a37-11b8938388ce")
 		)
 		(fp_circle
 			(center -1.55 0.79)
@@ -9717,26 +9717,6 @@
 			(uuid "00454b0a-e820-498e-b155-889b6d3f1fb7")
 		)
 		(fp_line
-			(start -1.55 -0.79)
-			(end 1.55 -0.79)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "c53dfca4-2f34-442b-9525-460e49759c77")
-		)
-		(fp_line
-			(start -1.55 0.79)
-			(end -1.55 -0.79)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "b166f780-e03f-4000-b109-d584331fcf51")
-		)
-		(fp_line
 			(start 1.55 -0.79)
 			(end 1.55 0.79)
 			(stroke
@@ -9745,6 +9725,16 @@
 			)
 			(layer "F.CrtYd")
 			(uuid "fbdacf53-f0fb-400d-ae8e-b71defbdee45")
+		)
+		(fp_line
+			(start -1.55 -0.79)
+			(end 1.55 -0.79)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c53dfca4-2f34-442b-9525-460e49759c77")
 		)
 		(fp_line
 			(start 1.55 0.79)
@@ -9756,8 +9746,18 @@
 			(layer "F.CrtYd")
 			(uuid "abe126be-fb80-4f5c-b475-f2ad81eeca76")
 		)
+		(fp_line
+			(start -1.55 0.79)
+			(end -1.55 -0.79)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "b166f780-e03f-4000-b109-d584331fcf51")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "e5eb36b6-96d4-4902-a156-00ba3e6db2db")
 			(effects
@@ -9768,7 +9768,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -1.48 0)
+			(at -1.48 0 90)
 			(size 1.208 1.701)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/A")
@@ -9776,7 +9776,7 @@
 			(uuid "662846ea-95d9-4c22-a8ed-e2c1674ffa0b")
 		)
 		(pad "2" smd rect
-			(at 1.48 0)
+			(at 1.48 0 90)
 			(size 1.208 1.701)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/B")
@@ -9799,7 +9799,7 @@
 	(footprint "lcsc_footprints:C100042_C0603"
 		(layer "F.Cu")
 		(uuid "560da3e9-8304-4fa9-99fc-597bb94dbf84")
-		(at 452.85 185.1 -90)
+		(at 452.89 185.47 -90)
 		(property "Reference" "C56"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -13439,7 +13439,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "67912da1-1efa-4b90-b2a3-fd6356d0d78e")
-		(at 453.4225 181.72 180)
+		(at 445.3 180.74 180)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D5"
@@ -31509,7 +31509,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "eb43dc0f-1033-43ce-a068-303214f01db0")
-		(at 454.71 185.1 -90)
+		(at 454.75 185.47 -90)
 		(property "Reference" "C52"
 			(at 0 -4 90)
 			(layer "F.SilkS")

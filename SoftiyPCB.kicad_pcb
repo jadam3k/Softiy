@@ -14555,6 +14555,7 @@
 		(property "Reference" "R30"
 			(at 0 -4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "37bd39b0-680e-4128-817b-041762fa69d3")
 			(effects
 				(font
@@ -20150,10 +20151,11 @@
 	(footprint "lcsc_footprints:C14675_R0603"
 		(layer "F.Cu")
 		(uuid "9ab6cb4f-5313-4e46-892a-f2919fee5e20")
-		(at 323.16 69.51)
+		(at 376.77 85.42)
 		(property "Reference" "R29"
 			(at 0 -4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "d39b6b9f-da39-4aa3-9ddc-df64f05f0347")
 			(effects
 				(font

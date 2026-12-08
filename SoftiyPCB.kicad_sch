@@ -15252,7 +15252,7 @@
 		(uuid "38be6c9d-761b-4f6c-a56b-7557375187de")
 	)
 	(junction
-		(at 120.65 482.6)
+		(at 120.65 480.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3d7d6ad1-12c6-4e71-9ec7-77c02d9420a2")
@@ -16709,7 +16709,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 468.63) (xy 120.65 468.63)
+			(xy 113.03 468.63) (xy 120.65 468.63)
 		)
 		(stroke
 			(width 0)
@@ -16919,7 +16919,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 472.44) (xy 107.95 468.63)
+			(xy 113.03 472.44) (xy 113.03 468.63)
 		)
 		(stroke
 			(width 0)
@@ -16969,7 +16969,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 492.76) (xy 127 495.3)
+			(xy 127 492.76) (xy 127 494.03)
 		)
 		(stroke
 			(width 0)
@@ -18849,7 +18849,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 482.6) (xy 120.65 482.6)
+			(xy 113.03 480.06) (xy 120.65 480.06)
 		)
 		(stroke
 			(width 0)
@@ -19279,7 +19279,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 482.6) (xy 120.65 477.52)
+			(xy 120.65 477.52) (xy 120.65 481.33)
 		)
 		(stroke
 			(width 0)
@@ -20499,16 +20499,6 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 482.6) (xy 120.65 485.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d45593cf-e1a1-4359-8202-c4c4fda18f23")
-	)
-	(wire
-		(pts
 			(xy 165.1 474.98) (xy 176.53 474.98)
 		)
 		(stroke
@@ -21299,7 +21289,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 477.52) (xy 107.95 482.6)
+			(xy 113.03 477.52) (xy 113.03 480.06)
 		)
 		(stroke
 			(width 0)
@@ -28557,7 +28547,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 120.65 485.14 0)
+		(at 120.65 481.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28567,7 +28557,7 @@
 		(dnp no)
 		(uuid "3605cdd3-0ab6-4291-bd0c-f9168bc08baa")
 		(property "Reference" "#PWR406"
-			(at 120.65 491.49 0)
+			(at 120.65 487.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28578,7 +28568,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 488.95 0)
+			(at 120.65 485.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28588,7 +28578,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 485.14 0)
+			(at 120.65 481.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28599,7 +28589,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 485.14 0)
+			(at 120.65 481.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28610,7 +28600,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 120.65 485.14 0)
+			(at 120.65 481.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40537,7 +40527,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 107.95 474.98 0)
+		(at 113.03 474.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40547,7 +40537,7 @@
 		(dnp no)
 		(uuid "c035039e-3364-4bad-bb1e-b6b5a74a49db")
 		(property "Reference" "C59"
-			(at 108.204 473.202 0)
+			(at 113.284 473.202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40558,7 +40548,7 @@
 			)
 		)
 		(property "Value" "470pF"
-			(at 108.204 477.012 0)
+			(at 113.284 477.012 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40569,7 +40559,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 107.95 474.98 0)
+			(at 113.03 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40580,7 +40570,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C27694"
-			(at 107.95 474.98 0)
+			(at 113.03 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40591,7 +40581,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 107.95 474.98 0)
+			(at 113.03 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40602,7 +40592,7 @@
 			)
 		)
 		(property "LCSC" "C27694"
-			(at 107.95 474.98 0)
+			(at 113.03 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40613,7 +40603,7 @@
 			)
 		)
 		(property "MPN" "CL10C471JB8NNNC"
-			(at 107.95 474.98 0)
+			(at 113.03 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43918,7 +43908,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 127 495.3 0)
+		(at 127 494.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -43928,7 +43918,7 @@
 		(dnp no)
 		(uuid "e1f28581-71a5-4e3a-928f-320ea6df6502")
 		(property "Reference" "#PWR407"
-			(at 127 501.65 0)
+			(at 127 500.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43939,7 +43929,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 127 499.11 0)
+			(at 127 497.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43949,7 +43939,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 495.3 0)
+			(at 127 494.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43960,7 +43950,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 495.3 0)
+			(at 127 494.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43971,7 +43961,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 127 495.3 0)
+			(at 127 494.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

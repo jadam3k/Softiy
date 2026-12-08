@@ -12317,7 +12317,7 @@
 		(uuid "40be498e-4936-4799-8552-a26c7c66a103")
 	)
 	(junction
-		(at 364.49 115.57)
+		(at 355.6 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "423479f8-08a5-4ed5-8a61-0aef89966616")
@@ -13684,16 +13684,6 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 115.57) (xy 364.49 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45da3c16-df60-4855-a35a-5fbdc1e097e1")
-	)
-	(wire
-		(pts
 			(xy 389.89 290.83) (xy 389.89 292.1)
 		)
 		(stroke
@@ -14581,6 +14571,16 @@
 			(type default)
 		)
 		(uuid "764db3ef-e5ff-4a4f-8509-b1b9c5024f00")
+	)
+	(wire
+		(pts
+			(xy 355.6 115.57) (xy 373.38 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7707e223-fe5c-4e24-a3b6-a27201306a65")
 	)
 	(wire
 		(pts
@@ -16574,16 +16574,6 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 115.57) (xy 364.49 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da901fec-ec24-4327-8194-e194c1787565")
-	)
-	(wire
-		(pts
 			(xy 496.57 59.69) (xy 497.84 59.69)
 		)
 		(stroke
@@ -16781,16 +16771,6 @@
 			(type default)
 		)
 		(uuid "e8071ee2-0b4c-4f46-bde2-cc905cd8cd4e")
-	)
-	(wire
-		(pts
-			(xy 364.49 115.57) (xy 373.38 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8943777-449c-48e6-9e68-4719036b30e1")
 	)
 	(wire
 		(pts
@@ -25840,7 +25820,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 364.49 113.03 0)
+		(at 355.6 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25850,7 +25830,7 @@
 		(dnp no)
 		(uuid "5ed80638-8b88-4969-844e-f18a8a1600cc")
 		(property "Reference" "#PWR085"
-			(at 364.49 107.95 0)
+			(at 355.6 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25861,7 +25841,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 364.49 104.18 0)
+			(at 355.6 106.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25871,7 +25851,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 364.49 113.03 0)
+			(at 355.6 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25882,7 +25862,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 364.49 113.03 0)
+			(at 355.6 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25893,7 +25873,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 364.49 113.03 0)
+			(at 355.6 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

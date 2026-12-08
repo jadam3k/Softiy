@@ -6180,7 +6180,7 @@
 	(footprint "lcsc_footprints:C962978_USON-14_L3_5-W1_4-P0_5-BL"
 		(layer "F.Cu")
 		(uuid "2b9012cd-7b30-43c9-9d66-a02746149acd")
-		(at 223.8325 53.46125 180)
+		(at 223.84 55.58 180)
 		(property "Reference" "D1"
 			(at 0 -4.608 0)
 			(layer "F.SilkS")

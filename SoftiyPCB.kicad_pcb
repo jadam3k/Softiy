@@ -9563,7 +9563,7 @@
 	(footprint "lcsc_footprints:C114928_R1206"
 		(layer "F.Cu")
 		(uuid "560be676-fcc9-44c6-be91-4f78966f1bd5")
-		(at 240.95 151.28 90)
+		(at 235.38 151.89 90)
 		(property "Reference" "R32"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -25859,7 +25859,7 @@
 	(footprint "lcsc_footprints:C404012_SOT-23_L2_9-W1_3-P1_90-LS2_4-BR"
 		(layer "F.Cu")
 		(uuid "c791d742-8e85-40c6-8c91-6fe55f9ae55b")
-		(at 237.67 151.16)
+		(at 240.5 151.47)
 		(property "Reference" "D6"
 			(at 0 -4.95 0)
 			(layer "F.SilkS")

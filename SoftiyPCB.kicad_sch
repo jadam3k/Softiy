@@ -27771,7 +27771,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 248.92 140.97 0)
+		(at 236.22 142.24 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27781,7 +27781,7 @@
 		(dnp no)
 		(uuid "7610c0c3-4fe8-4369-bcca-f3fa5a965bc1")
 		(property "Reference" "C52"
-			(at 249.174 139.192 0)
+			(at 234.442 141.986 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27792,7 +27792,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 249.174 143.002 0)
+			(at 239.268 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27803,7 +27803,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 248.92 140.97 0)
+			(at 236.22 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27814,7 +27814,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C14663.html"
-			(at 248.92 140.97 0)
+			(at 236.22 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27825,7 +27825,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 248.92 140.97 0)
+			(at 236.22 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27836,7 +27836,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 248.92 140.97 0)
+			(at 236.22 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

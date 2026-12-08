@@ -12185,7 +12185,7 @@
 		(uuid "09f5c79e-579d-4758-8690-9389ce26a26d")
 	)
 	(junction
-		(at 364.49 229.87)
+		(at 355.6 229.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0a79b8ca-0650-427d-a04d-90946dffeab0")
@@ -12203,7 +12203,7 @@
 		(uuid "0c313755-d41b-4dfc-b389-c1cf77246b3b")
 	)
 	(junction
-		(at 373.38 245.11)
+		(at 364.49 245.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0d71e659-b0bb-462f-870b-69292993586b")
@@ -13068,16 +13068,6 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 229.87) (xy 364.49 229.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16d5244a-0b67-447b-a151-102543c75cbc")
-	)
-	(wire
-		(pts
 			(xy 485.14 35.56) (xy 485.14 36.83)
 		)
 		(stroke
@@ -13508,7 +13498,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 245.11) (xy 373.38 245.11)
+			(xy 355.6 245.11) (xy 391.16 245.11)
 		)
 		(stroke
 			(width 0)
@@ -14908,6 +14898,16 @@
 	)
 	(wire
 		(pts
+			(xy 355.6 229.87) (xy 364.49 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "863bd91a-e7b0-48b4-b82b-ed2f6b777719")
+	)
+	(wire
+		(pts
 			(xy 326.39 90.17) (xy 359.41 90.17)
 		)
 		(stroke
@@ -15098,16 +15098,6 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 245.11) (xy 391.16 245.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "919f7361-7678-4e10-a047-8f2e71e5a1c5")
-	)
-	(wire
-		(pts
 			(xy 177.8 172.72) (xy 187.96 172.72)
 		)
 		(stroke
@@ -15255,16 +15245,6 @@
 			(type default)
 		)
 		(uuid "9b0b6583-791e-4078-9b42-0a528574743d")
-	)
-	(wire
-		(pts
-			(xy 364.49 229.87) (xy 373.38 229.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b13016d-a2af-4544-ae87-3c79dc462012")
 	)
 	(wire
 		(pts
@@ -16368,7 +16348,7 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 240.03) (xy 373.38 245.11)
+			(xy 364.49 240.03) (xy 364.49 245.11)
 		)
 		(stroke
 			(width 0)
@@ -16578,7 +16558,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 229.87) (xy 364.49 227.33)
+			(xy 355.6 229.87) (xy 355.6 228.6)
 		)
 		(stroke
 			(width 0)
@@ -17158,7 +17138,7 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 234.95) (xy 373.38 229.87)
+			(xy 364.49 234.95) (xy 364.49 229.87)
 		)
 		(stroke
 			(width 0)
@@ -32280,7 +32260,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 373.38 237.49 0)
+		(at 364.49 237.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32290,7 +32270,7 @@
 		(dnp no)
 		(uuid "b5e975f9-9e52-4b21-90a6-49d118d727fa")
 		(property "Reference" "C47"
-			(at 373.634 235.712 0)
+			(at 364.744 235.712 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32301,7 +32281,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 373.634 239.522 0)
+			(at 364.744 239.522 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32312,7 +32292,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 373.38 237.49 0)
+			(at 364.49 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32323,7 +32303,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C15849.html"
-			(at 373.38 237.49 0)
+			(at 364.49 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32334,7 +32314,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 373.38 237.49 0)
+			(at 364.49 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32345,7 +32325,7 @@
 			)
 		)
 		(property "LCSC" "C15849"
-			(at 373.38 237.49 0)
+			(at 364.49 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35641,7 +35621,7 @@
 	)
 	(symbol
 		(lib_id "power:VDDA")
-		(at 364.49 227.33 0)
+		(at 355.6 228.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35651,7 +35631,7 @@
 		(dnp no)
 		(uuid "e9e322a9-60bd-419c-b264-f32d16e436f9")
 		(property "Reference" "#PWR111"
-			(at 364.49 222.25 0)
+			(at 355.6 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35662,7 +35642,7 @@
 			)
 		)
 		(property "Value" "VDDA"
-			(at 364.49 222.504 0)
+			(at 355.6 223.774 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35672,7 +35652,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 364.49 227.33 0)
+			(at 355.6 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35683,7 +35663,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 364.49 227.33 0)
+			(at 355.6 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35694,7 +35674,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 364.49 227.33 0)
+			(at 355.6 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -12173,10 +12173,34 @@
 		(uuid "0931fca6-8af4-4986-98be-8950a38c35ec")
 	)
 	(junction
+		(at 391.16 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09f5c79e-579d-4758-8690-9389ce26a26d")
+	)
+	(junction
+		(at 364.49 229.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0a79b8ca-0650-427d-a04d-90946dffeab0")
+	)
+	(junction
+		(at 373.38 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0acadaae-9b74-45bb-859f-3b46a9169523")
+	)
+	(junction
 		(at 458.47 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0c313755-d41b-4dfc-b389-c1cf77246b3b")
+	)
+	(junction
+		(at 373.38 245.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d71e659-b0bb-462f-870b-69292993586b")
 	)
 	(junction
 		(at 527.05 279.4)
@@ -12233,10 +12257,34 @@
 		(uuid "24967ba5-a2b9-4ca3-a74c-2bfa526ae4e4")
 	)
 	(junction
+		(at 355.6 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "260cc4f0-b3c5-4759-be30-f2c674be3e29")
+	)
+	(junction
+		(at 364.49 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26dbd6d9-0e5a-4089-834d-01323da85c43")
+	)
+	(junction
 		(at 435.61 313.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c3374f4-014b-4aaa-ad6a-eec42e0236ed")
+	)
+	(junction
+		(at 355.6 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c9e44ea-7de6-4c59-b344-40c36306422c")
+	)
+	(junction
+		(at 373.38 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e96dc46-cd5f-4eff-8821-c6a2cd574ced")
 	)
 	(junction
 		(at 529.59 314.96)
@@ -12251,10 +12299,22 @@
 		(uuid "38be6c9d-761b-4f6c-a56b-7557375187de")
 	)
 	(junction
+		(at 364.49 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b867a69-d98d-4763-a327-aa4b749095d8")
+	)
+	(junction
 		(at 562.61 298.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "40be498e-4936-4799-8552-a26c7c66a103")
+	)
+	(junction
+		(at 364.49 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "423479f8-08a5-4ed5-8a61-0aef89966616")
 	)
 	(junction
 		(at 444.5 313.69)
@@ -12287,10 +12347,22 @@
 		(uuid "5222bc6a-93d7-459e-a66d-e1c43da91cd3")
 	)
 	(junction
+		(at 391.16 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "530828be-e540-493f-924a-d98bc1cc6e31")
+	)
+	(junction
 		(at 38.1 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a3db271-096a-47bd-a9cf-c440093d8114")
+	)
+	(junction
+		(at 408.94 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e838291-bc2f-4b2f-a6ac-4a7ec25bfa8b")
 	)
 	(junction
 		(at 532.13 314.96)
@@ -12305,6 +12377,18 @@
 		(uuid "6004fff4-bb6b-4ea2-8097-49b46986e370")
 	)
 	(junction
+		(at 364.49 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60d6bab3-0511-4d00-b9a3-27aa55c656e8")
+	)
+	(junction
+		(at 355.6 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "690416b5-bf04-45f8-bd85-8fbf3e9a5e04")
+	)
+	(junction
 		(at 505.46 300.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12317,10 +12401,22 @@
 		(uuid "6d2231bb-49c1-46d1-9e3c-d2cd9ff1ff7a")
 	)
 	(junction
+		(at 391.16 245.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e960931-1a10-4ce1-8d97-d16d1f68c971")
+	)
+	(junction
 		(at 487.68 295.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "70705fed-1e60-4a1c-93dd-a236ad3fe4e3")
+	)
+	(junction
+		(at 408.94 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7450730d-e35a-45fc-aa96-1212b6e66758")
 	)
 	(junction
 		(at 379.73 311.15)
@@ -12329,10 +12425,22 @@
 		(uuid "78163e8d-6b88-452a-bebd-80ced92cc6b1")
 	)
 	(junction
+		(at 373.38 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f5bae08-0c9a-4289-bc42-78dea17ec6ec")
+	)
+	(junction
 		(at 394.97 311.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "80cb4af9-57e1-4710-9980-83c9e8dbf6fb")
+	)
+	(junction
+		(at 391.16 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8538eafa-f920-43e9-88f8-eba5cabe4e5a")
 	)
 	(junction
 		(at 485.14 35.56)
@@ -12371,6 +12479,18 @@
 		(uuid "a3d17128-3117-422e-ae08-eff19ea0f74e")
 	)
 	(junction
+		(at 373.38 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6661f74-ecd7-413e-bc0c-1315065a7480")
+	)
+	(junction
+		(at 373.38 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa2ccebb-ebbe-4e1e-8c4b-50f7e88c4559")
+	)
+	(junction
 		(at 454.66 321.31)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12389,10 +12509,22 @@
 		(uuid "bbbfab1b-e39a-4bc7-9443-85d6ffbe2f6e")
 	)
 	(junction
+		(at 408.94 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bbc61859-b503-4bed-bbc8-a2856cae9a04")
+	)
+	(junction
 		(at 454.66 313.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "be19a78a-bc84-41bf-9dfd-334a0fd58cfb")
+	)
+	(junction
+		(at 355.6 245.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf50f688-4254-4310-a9cc-8ae6b3f595d5")
 	)
 	(junction
 		(at 499.11 303.53)
@@ -12417,6 +12549,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c8045aa1-95a3-48fa-b9ca-70982855d708")
+	)
+	(junction
+		(at 391.16 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c9ac0753-c09b-43f2-b0e3-0b7664a7a517")
 	)
 	(junction
 		(at 60.96 25.4)
@@ -12455,10 +12593,28 @@
 		(uuid "df6f8909-cce4-41ef-8c94-bae5637ef4e6")
 	)
 	(junction
+		(at 391.16 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7d3fd90-b543-43f1-9286-78e7412fa604")
+	)
+	(junction
+		(at 408.94 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8084b8a-5fda-43f0-a5c0-eac38aaaf138")
+	)
+	(junction
 		(at 369.57 311.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec45ebf8-16e6-43e0-9396-ad205dc053cc")
+	)
+	(junction
+		(at 391.16 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ecfcb214-4094-48b0-a4ca-95dc9440dec8")
 	)
 	(junction
 		(at 468.63 90.17)
@@ -12471,6 +12627,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f79f61d8-7551-4b88-879d-863629777ad3")
+	)
+	(junction
+		(at 373.38 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f86e5898-ab0b-4f01-8af7-2283d8e644f4")
 	)
 	(junction
 		(at 458.47 90.17)
@@ -12746,6 +12908,16 @@
 	)
 	(wire
 		(pts
+			(xy 391.16 83.82) (xy 408.94 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0eb0e197-728e-4b9c-b3d9-6e63f1d9647c")
+	)
+	(wire
+		(pts
 			(xy 133.35 72.39) (xy 133.35 74.93)
 		)
 		(stroke
@@ -12753,6 +12925,16 @@
 			(type default)
 		)
 		(uuid "0ed80877-1e4a-4ff1-bb56-bb16af4ac4cd")
+	)
+	(wire
+		(pts
+			(xy 355.6 128.27) (xy 355.6 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0edcede6-7c65-414f-b9dd-309eb7cb5c26")
 	)
 	(wire
 		(pts
@@ -12816,6 +12998,16 @@
 	)
 	(wire
 		(pts
+			(xy 355.6 99.06) (xy 373.38 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "138a0abd-fdb9-4a7e-bee3-342895e642ba")
+	)
+	(wire
+		(pts
 			(xy 215.9 171.45) (xy 210.82 171.45)
 		)
 		(stroke
@@ -12836,6 +13028,16 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 160.02) (xy 391.16 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15276c9e-4ee6-4cff-8d1b-ce635c77e182")
+	)
+	(wire
+		(pts
 			(xy 505.46 298.45) (xy 506.73 298.45)
 		)
 		(stroke
@@ -12846,13 +13048,23 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 271.78) (xy 172.72 266.7)
+			(xy 177.8 264.16) (xy 177.8 259.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "164d7e56-2b10-4621-8644-22a79a5e76e4")
+	)
+	(wire
+		(pts
+			(xy 355.6 229.87) (xy 364.49 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16d5244a-0b67-447b-a151-102543c75cbc")
 	)
 	(wire
 		(pts
@@ -13196,6 +13408,26 @@
 	)
 	(wire
 		(pts
+			(xy 391.16 160.02) (xy 408.94 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f4be26a-8251-41e4-8fb4-1541bbfccba7")
+	)
+	(wire
+		(pts
+			(xy 355.6 146.05) (xy 364.49 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fc20aee-c731-4613-b7e8-d0f63b9933e3")
+	)
+	(wire
+		(pts
 			(xy 394.97 322.58) (xy 394.97 316.23)
 		)
 		(stroke
@@ -13213,6 +13445,16 @@
 			(type default)
 		)
 		(uuid "322c279b-30d0-4372-b019-302da6d42338")
+	)
+	(wire
+		(pts
+			(xy 355.6 245.11) (xy 373.38 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "324dab93-8d91-4749-8a81-7932c55a00f4")
 	)
 	(wire
 		(pts
@@ -13336,6 +13578,16 @@
 	)
 	(wire
 		(pts
+			(xy 364.49 195.58) (xy 364.49 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e64b7cd-cf1d-4b48-8afd-672be2d6e138")
+	)
+	(wire
+		(pts
 			(xy 518.16 194.31) (xy 519.43 194.31)
 		)
 		(stroke
@@ -13396,6 +13648,16 @@
 	)
 	(wire
 		(pts
+			(xy 355.6 160.02) (xy 355.6 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42f093de-58fe-41ee-bf46-9dbba007f247")
+	)
+	(wire
+		(pts
 			(xy 325.12 269.24) (xy 330.2 269.24)
 		)
 		(stroke
@@ -13413,6 +13675,16 @@
 			(type default)
 		)
 		(uuid "45384c0d-4e87-4b67-936f-489c0b6368f3")
+	)
+	(wire
+		(pts
+			(xy 364.49 115.57) (xy 364.49 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45da3c16-df60-4855-a35a-5fbdc1e097e1")
 	)
 	(wire
 		(pts
@@ -13516,7 +13788,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 276.86) (xy 172.72 281.94)
+			(xy 177.8 269.24) (xy 177.8 274.32)
 		)
 		(stroke
 			(width 0)
@@ -13553,6 +13825,16 @@
 			(type default)
 		)
 		(uuid "4bdc255b-8a1c-4c48-b720-8c392f7aebf4")
+	)
+	(wire
+		(pts
+			(xy 355.6 180.34) (xy 373.38 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bf84346-3bfc-4443-ac06-e7b5c4cde50b")
 	)
 	(wire
 		(pts
@@ -13943,6 +14225,16 @@
 			(type default)
 		)
 		(uuid "641d6e04-cbd4-4ecf-80cb-e33c95306218")
+	)
+	(wire
+		(pts
+			(xy 391.16 99.06) (xy 408.94 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "642376a7-e812-47ff-ba90-cd492bbaa04e")
 	)
 	(wire
 		(pts
@@ -14386,6 +14678,16 @@
 	)
 	(wire
 		(pts
+			(xy 355.6 99.06) (xy 355.6 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c1257a8-2ef5-49b1-b60e-5db60f34719a")
+	)
+	(wire
+		(pts
 			(xy 516.89 177.8) (xy 516.89 179.07)
 		)
 		(stroke
@@ -14443,6 +14745,16 @@
 			(type default)
 		)
 		(uuid "802213bd-16ee-4ee7-a594-96b1bb6d4a58")
+	)
+	(wire
+		(pts
+			(xy 355.6 83.82) (xy 364.49 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "804e2bf5-722c-4fcf-89c8-be3fc6c123f0")
 	)
 	(wire
 		(pts
@@ -14536,6 +14848,16 @@
 	)
 	(wire
 		(pts
+			(xy 391.16 245.11) (xy 408.94 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86ab3d29-33ab-4c44-95ff-be699321ee7d")
+	)
+	(wire
+		(pts
 			(xy 426.72 88.9) (xy 426.72 83.82)
 		)
 		(stroke
@@ -14553,6 +14875,16 @@
 			(type default)
 		)
 		(uuid "880934d3-e52a-4e3a-a162-09eb843448b7")
+	)
+	(wire
+		(pts
+			(xy 373.38 115.57) (xy 391.16 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "888824f1-160f-47a7-8478-121040deece1")
 	)
 	(wire
 		(pts
@@ -14586,6 +14918,16 @@
 	)
 	(wire
 		(pts
+			(xy 355.6 195.58) (xy 364.49 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a45ec6c-18ba-420f-99e4-cae03abad609")
+	)
+	(wire
+		(pts
 			(xy 510.54 76.2) (xy 511.81 76.2)
 		)
 		(stroke
@@ -14616,6 +14958,16 @@
 	)
 	(wire
 		(pts
+			(xy 391.16 229.87) (xy 408.94 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b82b3ff-04f6-4239-8bae-32fa0a69f893")
+	)
+	(wire
+		(pts
 			(xy 45.72 31.75) (xy 45.72 35.56)
 		)
 		(stroke
@@ -14623,6 +14975,16 @@
 			(type default)
 		)
 		(uuid "8bf3d2de-5779-4bf2-b441-743ad4eadd23")
+	)
+	(wire
+		(pts
+			(xy 408.94 83.82) (xy 426.72 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c505ae0-0a19-442b-8cf2-9dbbf2365b01")
 	)
 	(wire
 		(pts
@@ -14686,6 +15048,26 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 245.11) (xy 391.16 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "919f7361-7678-4e10-a047-8f2e71e5a1c5")
+	)
+	(wire
+		(pts
+			(xy 355.6 160.02) (xy 373.38 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91fa5686-4079-4d06-95b1-155fd602a22b")
+	)
+	(wire
+		(pts
 			(xy 177.8 172.72) (xy 187.96 172.72)
 		)
 		(stroke
@@ -14743,6 +15125,16 @@
 			(type default)
 		)
 		(uuid "94522f8e-90bf-4262-80b3-aaec23328767")
+	)
+	(wire
+		(pts
+			(xy 355.6 245.11) (xy 355.6 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9676d389-b86c-494b-a4cf-4848a93c9d71")
 	)
 	(wire
 		(pts
@@ -14816,6 +15208,26 @@
 	)
 	(wire
 		(pts
+			(xy 364.49 83.82) (xy 364.49 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99281411-6bb0-43b0-aae5-6c90f1b5ecde")
+	)
+	(wire
+		(pts
+			(xy 364.49 83.82) (xy 373.38 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99f1b0f2-d9f5-40fa-922e-1eb70c27f5e3")
+	)
+	(wire
+		(pts
 			(xy 93.98 62.23) (xy 101.6 62.23)
 		)
 		(stroke
@@ -14833,6 +15245,16 @@
 			(type default)
 		)
 		(uuid "9b0b6583-791e-4078-9b42-0a528574743d")
+	)
+	(wire
+		(pts
+			(xy 364.49 229.87) (xy 373.38 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b13016d-a2af-4544-ae87-3c79dc462012")
 	)
 	(wire
 		(pts
@@ -14863,6 +15285,16 @@
 			(type default)
 		)
 		(uuid "9e2862a5-1b5d-400f-8252-207f886410fc")
+	)
+	(wire
+		(pts
+			(xy 408.94 128.27) (xy 426.72 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9eec964d-f371-4500-a66f-89185d1b8270")
 	)
 	(wire
 		(pts
@@ -14923,6 +15355,16 @@
 			(type default)
 		)
 		(uuid "a2c955ef-b5fb-44e1-b10a-267a4d7a9708")
+	)
+	(wire
+		(pts
+			(xy 364.49 146.05) (xy 364.49 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a32ae5a0-56ce-41b7-b868-19d4eb1b2c2c")
 	)
 	(wire
 		(pts
@@ -15023,6 +15465,16 @@
 			(type default)
 		)
 		(uuid "a9fa7e48-5a42-47ed-a12e-f1c11bc81d8b")
+	)
+	(wire
+		(pts
+			(xy 364.49 195.58) (xy 373.38 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aabcb8a2-4941-4f93-9897-84aebdf7190d")
 	)
 	(wire
 		(pts
@@ -15163,6 +15615,16 @@
 			(type default)
 		)
 		(uuid "afc6c013-768f-4105-8cfa-583a95828609")
+	)
+	(wire
+		(pts
+			(xy 373.38 99.06) (xy 391.16 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afcba0a2-b538-43a2-8ef7-33b93361e029")
 	)
 	(wire
 		(pts
@@ -15336,6 +15798,16 @@
 	)
 	(wire
 		(pts
+			(xy 364.49 146.05) (xy 373.38 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b70ca910-8f01-422a-ad8b-f3edc575156e")
+	)
+	(wire
+		(pts
 			(xy 408.94 240.03) (xy 408.94 245.11)
 		)
 		(stroke
@@ -15373,6 +15845,16 @@
 			(type default)
 		)
 		(uuid "b860bc87-5fba-48e6-adc5-40f094766d16")
+	)
+	(wire
+		(pts
+			(xy 355.6 128.27) (xy 373.38 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b87f6204-d272-4043-93cf-0a0cd9d8e4ff")
 	)
 	(wire
 		(pts
@@ -15486,6 +15968,16 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 146.05) (xy 391.16 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcb39ac1-ff86-4954-a09e-19b71fe2a3b2")
+	)
+	(wire
+		(pts
 			(xy 299.72 149.86) (xy 299.72 144.78)
 		)
 		(stroke
@@ -15493,6 +15985,26 @@
 			(type default)
 		)
 		(uuid "bcc82871-dc33-44d2-aa55-f7ad5754a1e0")
+	)
+	(wire
+		(pts
+			(xy 391.16 128.27) (xy 408.94 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd8dd72d-0f0b-4f3c-87ed-b8caf5b57fb3")
+	)
+	(wire
+		(pts
+			(xy 391.16 146.05) (xy 408.94 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd932a57-522a-4ee2-a667-5d0d083f3aeb")
 	)
 	(wire
 		(pts
@@ -15686,6 +16198,16 @@
 	)
 	(wire
 		(pts
+			(xy 391.16 115.57) (xy 408.94 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c442cf98-d6e9-4077-b49e-323f37df77ca")
+	)
+	(wire
+		(pts
 			(xy 494.03 54.61) (xy 497.84 54.61)
 		)
 		(stroke
@@ -15713,6 +16235,16 @@
 			(type default)
 		)
 		(uuid "c58fc3bb-09b9-473e-b1e5-31f9269f5d2e")
+	)
+	(wire
+		(pts
+			(xy 373.38 128.27) (xy 391.16 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c594a9b4-0164-4851-bcdd-9a2ba54efa4d")
 	)
 	(wire
 		(pts
@@ -15806,6 +16338,16 @@
 	)
 	(wire
 		(pts
+			(xy 408.94 99.06) (xy 426.72 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca8ce238-4575-412b-a3d3-9c32e4dcdabe")
+	)
+	(wire
+		(pts
 			(xy 92.71 69.85) (xy 101.6 69.85)
 		)
 		(stroke
@@ -15843,6 +16385,16 @@
 			(type default)
 		)
 		(uuid "cefb3a2b-ac22-4e2d-aa28-47cb34880b4a")
+	)
+	(wire
+		(pts
+			(xy 373.38 83.82) (xy 391.16 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf7442d6-b9d7-4ddc-ada9-93f75982a2eb")
 	)
 	(wire
 		(pts
@@ -15966,6 +16518,16 @@
 	)
 	(wire
 		(pts
+			(xy 408.94 115.57) (xy 426.72 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d90e59a6-408d-4e2a-aed0-90d90c2efef1")
+	)
+	(wire
+		(pts
 			(xy 355.6 119.38) (xy 355.6 115.57)
 		)
 		(stroke
@@ -16003,6 +16565,16 @@
 			(type default)
 		)
 		(uuid "da13faaf-dd9a-4929-8242-02cf19f9cc3f")
+	)
+	(wire
+		(pts
+			(xy 355.6 115.57) (xy 364.49 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da901fec-ec24-4327-8194-e194c1787565")
 	)
 	(wire
 		(pts
@@ -16136,6 +16708,16 @@
 	)
 	(wire
 		(pts
+			(xy 364.49 229.87) (xy 364.49 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e484d326-00be-4b05-8692-82f1b31ecacd")
+	)
+	(wire
+		(pts
 			(xy 561.34 177.8) (xy 560.07 177.8)
 		)
 		(stroke
@@ -16193,6 +16775,16 @@
 			(type default)
 		)
 		(uuid "e8071ee2-0b4c-4f46-bde2-cc905cd8cd4e")
+	)
+	(wire
+		(pts
+			(xy 364.49 115.57) (xy 373.38 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8943777-449c-48e6-9e68-4719036b30e1")
 	)
 	(wire
 		(pts
@@ -16994,16 +17586,6 @@
 		)
 		(uuid "38b17045-e930-42bf-9a88-8779507624ce")
 	)
-	(label "VCAP"
-		(at 373.38 180.34 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "394d3a0e-cebb-442e-b3a6-15fd77890ecf")
-	)
 	(label "GND_RS485_1"
 		(at 447.04 71.12 0)
 		(effects
@@ -17465,7 +18047,7 @@
 		(uuid "a57c549a-4046-4a56-b600-aef9a1ae6835")
 	)
 	(label "VREF_3V3"
-		(at 391.16 229.87 90)
+		(at 400.05 229.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17604,26 +18186,6 @@
 		)
 		(uuid "bf8d0464-476a-4d41-bb52-a7760d2b6034")
 	)
-	(label "OSC_IN"
-		(at 172.72 266.7 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c0281171-9b87-4c45-bb3c-1e0a3c899cd0")
-	)
-	(label "VREF_3V3"
-		(at 408.94 229.87 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c8494a23-20b8-4463-a2bf-24d1ada32a70")
-	)
 	(label "SD_CLK_MCU"
 		(at 85.09 69.85 180)
 		(effects
@@ -17673,16 +18235,6 @@
 			(justify right bottom)
 		)
 		(uuid "d4ce8d9d-1d71-47bb-b733-ced962702c24")
-	)
-	(label "OSC_OUT"
-		(at 201.93 266.7 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d504caae-d4e1-4273-a072-a558dc4ed2fe")
 	)
 	(label "VREF_3V3"
 		(at 393.7 223.52 270)
@@ -17925,7 +18477,7 @@
 		(uuid "fb7c8f74-7c86-4ea4-9438-dd2f6bc3788a")
 	)
 	(label "VCAP"
-		(at 355.6 180.34 90)
+		(at 355.6 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20249,7 +20801,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 355.6 160.02 0)
+		(at 355.6 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20259,7 +20811,7 @@
 		(dnp no)
 		(uuid "152de010-7c12-45aa-85de-2f573243d71f")
 		(property "Reference" "#PWR096"
-			(at 355.6 154.94 0)
+			(at 355.6 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20270,7 +20822,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 355.6 165.33 90)
+			(at 355.6 167.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20280,7 +20832,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 160.02 0)
+			(at 355.6 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20291,7 +20843,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 160.02 0)
+			(at 355.6 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20302,7 +20854,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355.6 160.02 0)
+			(at 355.6 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20421,83 +20973,6 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "L1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 373.38 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "17bec663-9e73-4f51-8789-669ed887fe26")
-		(property "Reference" "#PWR047"
-			(at 373.38 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 373.38 77.51 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 373.38 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 373.38 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3422ee01-5061-4bd3-b9f1-db6c6107250b")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -20706,83 +21181,6 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 426.72 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "18b8497b-f706-4c18-9918-990d838d2250")
-		(property "Reference" "#PWR083"
-			(at 426.72 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 426.72 77.51 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 426.72 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 426.72 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 426.72 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8577d279-f33f-41e1-af1e-4bf4cb026bf6")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -21521,160 +21919,6 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 408.94 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1f637e90-0439-44be-b565-c7f1294e73a6")
-		(property "Reference" "#PWR081"
-			(at 408.94 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 408.94 77.51 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 408.94 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 408.94 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 408.94 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea443c17-808a-46c0-abcd-0843ed47aa29")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR081")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 391.16 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "24264186-2b3d-45d7-8425-b20c23db6c8e")
-		(property "Reference" "#PWR080"
-			(at 391.16 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 391.16 104.37 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 391.16 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "910f73df-65fe-4b9c-8a8a-df64bfd55232")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR080")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
 		(at 485.14 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -22009,83 +22253,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 426.72 115.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2781ebe8-daf2-4020-99f9-d111497a5102")
-		(property "Reference" "#PWR093"
-			(at 426.72 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 426.72 109.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 426.72 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 426.72 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 426.72 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b76761c4-29ec-4ed0-a1cf-4fa122b1172c")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR093")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 464.82 322.58 0)
 		(unit 1)
@@ -22334,84 +22501,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 373.38 245.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2db28916-8f70-47cf-b320-145b0e706c26")
-		(property "Reference" "#PWR114"
-			(at 373.38 240.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 373.38 250.42 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 373.38 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 373.38 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "05923f93-8686-4f7c-8055-7c31f5253515")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR114")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 355.6 195.58 0)
+		(at 364.49 198.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22421,7 +22511,7 @@
 		(dnp no)
 		(uuid "2e73fb1f-934a-48d6-ad88-79293b5be480")
 		(property "Reference" "#PWR106"
-			(at 355.6 190.5 0)
+			(at 364.49 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22432,7 +22522,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 355.6 200.89 90)
+			(at 364.49 203.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22442,7 +22532,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 195.58 0)
+			(at 364.49 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22453,7 +22543,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 195.58 0)
+			(at 364.49 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22464,7 +22554,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355.6 195.58 0)
+			(at 364.49 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22579,85 +22669,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 373.38 115.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "30394e6e-40a4-43e6-af88-51273f9edf40")
-		(property "Reference" "#PWR087"
-			(at 373.38 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 373.38 109.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 373.38 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 373.38 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5a8f0d80-a8f2-4145-982e-f1d4df718fe5")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR087")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
-		(at 172.72 274.32 0)
+		(at 177.8 266.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22667,7 +22680,7 @@
 		(dnp no)
 		(uuid "31697c07-85b7-46c8-9591-d7975e94a2ae")
 		(property "Reference" "C50"
-			(at 172.974 272.542 0)
+			(at 178.054 264.922 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22678,7 +22691,7 @@
 			)
 		)
 		(property "Value" "18pF"
-			(at 172.974 276.352 0)
+			(at 178.054 268.732 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22689,7 +22702,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 172.72 274.32 0)
+			(at 177.8 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22700,7 +22713,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C107040.html"
-			(at 172.72 274.32 0)
+			(at 177.8 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22711,7 +22724,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.72 274.32 0)
+			(at 177.8 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22722,7 +22735,7 @@
 			)
 		)
 		(property "LCSC" "C107040"
-			(at 172.72 274.32 0)
+			(at 177.8 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24168,83 +24181,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 408.94 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "478be977-e646-4100-8b1d-5b1852c8c126")
-		(property "Reference" "#PWR082"
-			(at 408.94 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 408.94 104.37 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 408.94 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 408.94 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 408.94 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cca08cd3-3517-4fa5-812e-3940e5b8b273")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR082")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 60.96 29.21 0)
 		(unit 1)
@@ -24499,83 +24435,6 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 408.94 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4c315975-daaa-48a6-9c0b-0b842b4f525f")
-		(property "Reference" "#PWR092"
-			(at 408.94 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 408.94 133.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 408.94 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 408.94 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 408.94 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "48c7802c-1780-42d1-acec-abb1acedd9cb")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -25079,83 +24938,6 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "C27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 373.38 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4f6efc59-ced7-4d20-9b0e-8d19744357ce")
-		(property "Reference" "#PWR098"
-			(at 373.38 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 373.38 165.33 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 373.38 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 373.38 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f90b56f0-8027-43dd-a9ac-941e60b7c784")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -25809,83 +25591,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 391.16 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5cf467a4-6274-490c-9786-b009e5b5a49b")
-		(property "Reference" "#PWR079"
-			(at 391.16 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 391.16 77.51 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 391.16 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8844a66b-9037-40e5-9836-a9232ae2ff62")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR079")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 292.1 342.9 0)
 		(unit 1)
@@ -26041,7 +25746,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 355.6 115.57 0)
+		(at 364.49 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26051,7 +25756,7 @@
 		(dnp no)
 		(uuid "5ed80638-8b88-4969-844e-f18a8a1600cc")
 		(property "Reference" "#PWR085"
-			(at 355.6 110.49 0)
+			(at 364.49 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26062,7 +25767,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 355.6 109.26 90)
+			(at 364.49 106.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26072,7 +25777,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 115.57 0)
+			(at 364.49 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26083,7 +25788,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 115.57 0)
+			(at 364.49 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26094,7 +25799,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355.6 115.57 0)
+			(at 364.49 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27057,160 +26762,6 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 373.38 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6b992a22-3d17-4398-a7ec-6e9b4b1629f8")
-		(property "Reference" "#PWR097"
-			(at 373.38 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 373.38 139.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 373.38 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 373.38 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "78b193fe-9151-4fba-9d6c-ef61970c6f8d")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR097")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 391.16 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6cc2a0f1-2069-4330-adda-ca7870b4dbb1")
-		(property "Reference" "#PWR090"
-			(at 391.16 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 391.16 133.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 391.16 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1a695869-0c01-4154-9552-57531d7ac865")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR090")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
 		(at 299.72 144.78 0)
 		(unit 1)
 		(body_style 1)
@@ -28019,7 +27570,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 355.6 128.27 0)
+		(at 355.6 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28029,7 +27580,7 @@
 		(dnp no)
 		(uuid "75cb0070-f1fe-4f7d-b34f-a96b2dc12c4b")
 		(property "Reference" "#PWR086"
-			(at 355.6 123.19 0)
+			(at 355.6 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28040,7 +27591,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 355.6 133.58 90)
+			(at 355.6 136.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28050,7 +27601,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 128.27 0)
+			(at 355.6 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28061,7 +27612,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 128.27 0)
+			(at 355.6 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28072,7 +27623,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355.6 128.27 0)
+			(at 355.6 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29472,7 +29023,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 355.6 83.82 0)
+		(at 364.49 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29482,7 +29033,7 @@
 		(dnp no)
 		(uuid "85ede967-1ac2-40a5-8cb6-70608a67e4d0")
 		(property "Reference" "#PWR002"
-			(at 355.6 78.74 0)
+			(at 364.49 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29493,7 +29044,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 355.6 77.51 90)
+			(at 364.49 74.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29503,7 +29054,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 83.82 0)
+			(at 364.49 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29514,7 +29065,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 83.82 0)
+			(at 364.49 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29525,7 +29076,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355.6 83.82 0)
+			(at 364.49 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29641,7 +29192,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 355.6 245.11 0)
+		(at 355.6 247.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29651,7 +29202,7 @@
 		(dnp no)
 		(uuid "88404083-c3db-4393-9e67-87dacc96c9f2")
 		(property "Reference" "#PWR112"
-			(at 355.6 240.03 0)
+			(at 355.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29662,7 +29213,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 355.6 250.42 90)
+			(at 355.6 252.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29672,7 +29223,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 245.11 0)
+			(at 355.6 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29683,7 +29234,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 245.11 0)
+			(at 355.6 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29694,7 +29245,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355.6 245.11 0)
+			(at 355.6 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29998,83 +29549,6 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "R18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 408.94 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8a8280f0-fca3-46c2-84d7-9417fb39afb7")
-		(property "Reference" "#PWR101"
-			(at 408.94 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 408.94 139.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 408.94 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 408.94 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 408.94 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0771dddb-e506-4e65-afe7-e8262db5aa0e")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR101")
 					(unit 1)
 				)
 			)
@@ -30785,83 +30259,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 391.16 245.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "97ff78b1-f540-4bd5-ada7-59cf6e137554")
-		(property "Reference" "#PWR115"
-			(at 391.16 240.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 391.16 250.42 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 391.16 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f20e8902-0186-4a07-af6e-f1b390634cc6")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR115")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "MCU_ST_STM32H7:STM32H753ZITx")
 		(at 292.1 243.84 0)
 		(unit 1)
@@ -31381,160 +30778,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 373.38 195.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "996c1720-fc46-4aac-8c72-bc7681dea7b6")
-		(property "Reference" "#PWR107"
-			(at 373.38 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 373.38 200.89 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 373.38 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 373.38 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c0dc03ac-e38c-4592-beb6-319f1da78206")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR107")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 391.16 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9bd02fcb-990d-46b6-ae53-c08e22960db8")
-		(property "Reference" "#PWR100"
-			(at 391.16 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 391.16 165.33 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 391.16 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "87ee5cbd-91de-4b39-a2b0-809762bad965")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR100")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 463.55 36.83 0)
 		(unit 1)
 		(body_style 1)
@@ -31613,7 +30856,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 172.72 281.94 0)
+		(at 177.8 274.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31623,7 +30866,7 @@
 		(dnp no)
 		(uuid "9e9a5502-df3b-4249-9fad-5e3346122ace")
 		(property "Reference" "#PWR119"
-			(at 172.72 276.86 0)
+			(at 177.8 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31634,7 +30877,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 172.72 287.25 90)
+			(at 177.8 279.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31644,7 +30887,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.72 281.94 0)
+			(at 177.8 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31655,7 +30898,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 281.94 0)
+			(at 177.8 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31666,7 +30909,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.72 281.94 0)
+			(at 177.8 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33034,83 +32277,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 391.16 115.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "acd2b6a5-2784-4700-a76c-3fe36f4a7d7f")
-		(property "Reference" "#PWR089"
-			(at 391.16 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 391.16 109.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 391.16 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0f1d1333-3563-440b-a142-846e7d2b5ff3")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR089")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 410.21 306.07 270)
 		(unit 1)
@@ -33184,83 +32350,6 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "#PWR04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 426.72 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ae20e6ef-857b-4b78-9504-8bc6da47626c")
-		(property "Reference" "#PWR094"
-			(at 426.72 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 426.72 133.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 426.72 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 426.72 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 426.72 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cc202eb4-e748-4f17-8ba8-2d69561025d8")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -33464,7 +32553,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 355.6 99.06 0)
+		(at 355.6 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33474,7 +32563,7 @@
 		(dnp no)
 		(uuid "b4714fc5-295e-4f77-85a8-c7dc517a2825")
 		(property "Reference" "#PWR046"
-			(at 355.6 93.98 0)
+			(at 355.6 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33485,7 +32574,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 355.6 104.37 90)
+			(at 355.6 106.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33495,7 +32584,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 99.06 0)
+			(at 355.6 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33506,7 +32595,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 99.06 0)
+			(at 355.6 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33517,7 +32606,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355.6 99.06 0)
+			(at 355.6 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33541,7 +32630,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 355.6 146.05 0)
+		(at 364.49 143.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33551,7 +32640,7 @@
 		(dnp no)
 		(uuid "b47cdfb1-af59-4911-942f-e456189eb3d4")
 		(property "Reference" "#PWR095"
-			(at 355.6 140.97 0)
+			(at 364.49 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33562,7 +32651,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 355.6 139.74 90)
+			(at 364.49 137.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33572,7 +32661,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 146.05 0)
+			(at 364.49 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33583,7 +32672,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 146.05 0)
+			(at 364.49 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33594,7 +32683,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355.6 146.05 0)
+			(at 364.49 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33859,83 +32948,6 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 408.94 115.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bf50ff14-8f84-467c-92ec-26273604a336")
-		(property "Reference" "#PWR091"
-			(at 408.94 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 408.94 109.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 408.94 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 408.94 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 408.94 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e622a69a-77e4-424b-b5cd-0edb58caa342")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -34925,83 +33937,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 373.38 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ce31b778-c9d2-4d01-b906-9a8398b70b53")
-		(property "Reference" "#PWR088"
-			(at 373.38 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 373.38 133.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 373.38 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 373.38 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0e108edf-611b-4185-874e-9f31ec2bb84a")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR088")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Crystal_GND24")
 		(at 186.69 259.08 0)
 		(unit 1)
@@ -35729,83 +34664,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 408.94 245.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d61927f8-7e84-4b4b-a92f-f42f911f7152")
-		(property "Reference" "#PWR116"
-			(at 408.94 240.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 408.94 250.42 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 408.94 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 408.94 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 408.94 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bb32e6fd-9b7d-4ca5-a5e6-00588c3ba31f")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR116")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 355.6 187.96 0)
 		(unit 1)
@@ -36454,83 +35312,6 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 391.16 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "df8bee2e-585e-4736-bf1a-c985882165ee")
-		(property "Reference" "#PWR099"
-			(at 391.16 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 391.16 139.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 391.16 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "11eac0b6-1231-431c-8897-c0bb629332d2")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -37287,7 +36068,7 @@
 	)
 	(symbol
 		(lib_id "power:VDDA")
-		(at 355.6 229.87 0)
+		(at 364.49 227.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37297,7 +36078,7 @@
 		(dnp no)
 		(uuid "e9e322a9-60bd-419c-b264-f32d16e436f9")
 		(property "Reference" "#PWR111"
-			(at 355.6 224.79 0)
+			(at 364.49 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37308,7 +36089,7 @@
 			)
 		)
 		(property "Value" "VDDA"
-			(at 355.6 224.06 90)
+			(at 364.49 221.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37318,7 +36099,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 229.87 0)
+			(at 364.49 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37329,7 +36110,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 229.87 0)
+			(at 364.49 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37340,7 +36121,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355.6 229.87 0)
+			(at 364.49 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37461,83 +36242,6 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "X1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VDDA")
-		(at 373.38 229.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ea9666e4-a876-418e-aa41-98d47da84261")
-		(property "Reference" "#PWR113"
-			(at 373.38 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDDA"
-			(at 373.38 224.06 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 373.38 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 373.38 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "50cbaefa-514e-4485-9147-f09127606e4f")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR113")
 					(unit 1)
 				)
 			)
@@ -38335,83 +37039,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 426.72 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f9130f01-2032-495a-ae50-21e7288d285c")
-		(property "Reference" "#PWR084"
-			(at 426.72 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 426.72 104.37 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 426.72 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 426.72 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 426.72 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f5e2918a-a6be-48b7-a24c-ca0b717a4e39")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR084")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 292.1 144.78 0)
 		(unit 1)
@@ -38658,83 +37285,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 373.38 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fdc703cf-d364-448a-8045-7959fa61082c")
-		(property "Reference" "#PWR078"
-			(at 373.38 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 373.38 104.37 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 373.38 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 373.38 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d08b7a56-45a1-4774-8293-0aa053ab69c2")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR078")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 516.89 175.26 0)
 		(mirror y)
@@ -38833,83 +37383,6 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 408.94 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "feaafc35-0e39-420d-af46-a4f913c8c51b")
-		(property "Reference" "#PWR102"
-			(at 408.94 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 408.94 165.33 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 408.94 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 408.94 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 408.94 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bf998582-a070-4212-bc6a-0012d8a44f44")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR102")
 					(unit 1)
 				)
 			)

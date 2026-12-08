@@ -12185,7 +12185,7 @@
 		(uuid "0a79b8ca-0650-427d-a04d-90946dffeab0")
 	)
 	(junction
-		(at 373.38 83.82)
+		(at 373.38 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0acadaae-9b74-45bb-859f-3b46a9169523")
@@ -12383,7 +12383,7 @@
 		(uuid "6004fff4-bb6b-4ea2-8097-49b46986e370")
 	)
 	(junction
-		(at 364.49 83.82)
+		(at 364.49 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60d6bab3-0511-4d00-b9a3-27aa55c656e8")
@@ -12515,7 +12515,7 @@
 		(uuid "bbbfab1b-e39a-4bc7-9443-85d6ffbe2f6e")
 	)
 	(junction
-		(at 408.94 83.82)
+		(at 408.94 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbc61859-b503-4bed-bbc8-a2856cae9a04")
@@ -12599,7 +12599,7 @@
 		(uuid "df6f8909-cce4-41ef-8c94-bae5637ef4e6")
 	)
 	(junction
-		(at 391.16 83.82)
+		(at 391.16 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e7d3fd90-b543-43f1-9286-78e7412fa604")
@@ -12914,7 +12914,7 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 83.82) (xy 408.94 83.82)
+			(xy 391.16 86.36) (xy 408.94 86.36)
 		)
 		(stroke
 			(width 0)
@@ -14684,7 +14684,7 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 88.9) (xy 373.38 83.82)
+			(xy 373.38 88.9) (xy 373.38 86.36)
 		)
 		(stroke
 			(width 0)
@@ -14774,7 +14774,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 83.82) (xy 364.49 83.82)
+			(xy 355.6 86.36) (xy 364.49 86.36)
 		)
 		(stroke
 			(width 0)
@@ -14884,7 +14884,7 @@
 	)
 	(wire
 		(pts
-			(xy 426.72 88.9) (xy 426.72 83.82)
+			(xy 426.72 88.9) (xy 426.72 86.36)
 		)
 		(stroke
 			(width 0)
@@ -15004,7 +15004,7 @@
 	)
 	(wire
 		(pts
-			(xy 408.94 83.82) (xy 426.72 83.82)
+			(xy 408.94 86.36) (xy 426.72 86.36)
 		)
 		(stroke
 			(width 0)
@@ -15024,7 +15024,7 @@
 	)
 	(wire
 		(pts
-			(xy 408.94 88.9) (xy 408.94 83.82)
+			(xy 408.94 88.9) (xy 408.94 86.36)
 		)
 		(stroke
 			(width 0)
@@ -15104,7 +15104,7 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 88.9) (xy 391.16 83.82)
+			(xy 391.16 88.9) (xy 391.16 86.36)
 		)
 		(stroke
 			(width 0)
@@ -15224,7 +15224,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 83.82) (xy 364.49 81.28)
+			(xy 364.49 86.36) (xy 364.49 83.82)
 		)
 		(stroke
 			(width 0)
@@ -15234,7 +15234,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 83.82) (xy 373.38 83.82)
+			(xy 364.49 86.36) (xy 373.38 86.36)
 		)
 		(stroke
 			(width 0)
@@ -16404,7 +16404,7 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 83.82) (xy 391.16 83.82)
+			(xy 373.38 86.36) (xy 391.16 86.36)
 		)
 		(stroke
 			(width 0)
@@ -17044,7 +17044,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 88.9) (xy 355.6 83.82)
+			(xy 355.6 88.9) (xy 355.6 86.36)
 		)
 		(stroke
 			(width 0)
@@ -29050,7 +29050,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 364.49 81.28 0)
+		(at 364.49 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29060,7 +29060,7 @@
 		(dnp no)
 		(uuid "85ede967-1ac2-40a5-8cb6-70608a67e4d0")
 		(property "Reference" "#PWR002"
-			(at 364.49 76.2 0)
+			(at 364.49 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29071,7 +29071,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 364.49 74.97 0)
+			(at 364.49 77.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29081,7 +29081,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 364.49 81.28 0)
+			(at 364.49 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29092,7 +29092,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 364.49 81.28 0)
+			(at 364.49 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29103,7 +29103,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 364.49 81.28 0)
+			(at 364.49 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

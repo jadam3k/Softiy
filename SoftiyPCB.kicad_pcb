@@ -8691,6 +8691,7 @@
 		(property "Reference" "D3"
 			(at 0 -4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "c73d89a3-e1ba-417b-b8b4-24d0ea6c619d")
 			(effects
 				(font
@@ -12207,7 +12208,7 @@
 	(footprint "lcsc_footprints:C407995_CAP-TH_BD10_0-P5_00-D1_0-FD"
 		(layer "F.Cu")
 		(uuid "618efbad-9537-4ee2-8059-b0305cc26f7e")
-		(at 259.54 135.16)
+		(at 267.31 113.52)
 		(property "Reference" "C43"
 			(at 0 -4 0)
 			(layer "F.SilkS")
@@ -26811,6 +26812,7 @@
 		(property "Reference" "U6"
 			(at 0 -4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "b3e23465-856a-41e6-8314-1797ccc26ba8")
 			(effects
 				(font

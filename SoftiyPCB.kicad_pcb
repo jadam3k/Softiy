@@ -17687,7 +17687,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "89c63bc8-6791-4c30-82ec-12011ff351d7")
-		(at 459.935 194.64)
+		(at 453.44 219.53)
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
 		(property "Reference" "J1"
@@ -23118,6 +23118,7 @@
 		(property "Reference" "C7"
 			(at 0 -4 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "23569c09-9aaf-4f5b-abb4-015951d99cf7")
 			(effects
 				(font
@@ -23966,7 +23967,7 @@
 		(uuid "bdabef93-55ff-47a5-8df7-52885f60ebd7")
 		(at 440.94 224.07)
 		(property "Reference" "U1"
-			(at 0 -12.895 0)
+			(at -2.02 -11.21 0)
 			(layer "F.SilkS")
 			(uuid "34eebfc1-207b-42b6-ba74-3d765c846202")
 			(effects

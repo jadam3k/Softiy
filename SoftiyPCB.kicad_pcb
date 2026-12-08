@@ -19611,12 +19611,13 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "969c7b91-3b1d-4119-923a-3b83eb9406d1")
-		(at -112.035 136.09)
+		(at -113.04 134.96)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C10"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "0cb9622e-22ac-4e34-9d75-7940ddda83c8")
 			(effects
 				(font
@@ -33388,6 +33389,30 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(segment
+		(start -116.8525 132.0875)
+		(end -116.8525 132.819402)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "03aa095e-3a43-4ea7-afc2-2f5af8064d6c")
+	)
+	(segment
+		(start -116.8525 132.819402)
+		(end -116.843779 132.828123)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "132e997c-d1ef-4ce4-940a-0c46da2b2a4a")
+	)
+	(via
+		(at -116.843779 132.828123)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "+3.3V")
+		(uuid "8105cfc3-2fc5-400e-b841-b248004d6b22")
 	)
 	(embedded_fonts no)
 )

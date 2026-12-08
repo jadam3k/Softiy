@@ -16039,7 +16039,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 482.6) (xy 214.63 487.68)
+			(xy 214.63 480.06) (xy 214.63 485.14)
 		)
 		(stroke
 			(width 0)
@@ -16149,7 +16149,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 473.71) (xy 186.69 477.52)
+			(xy 186.69 473.71) (xy 186.69 474.98)
 		)
 		(stroke
 			(width 0)
@@ -17109,7 +17109,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 482.6) (xy 228.6 487.68)
+			(xy 228.6 480.06) (xy 228.6 485.14)
 		)
 		(stroke
 			(width 0)
@@ -18019,7 +18019,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 473.71) (xy 214.63 477.52)
+			(xy 214.63 473.71) (xy 214.63 474.98)
 		)
 		(stroke
 			(width 0)
@@ -18629,7 +18629,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 473.71) (xy 200.66 477.52)
+			(xy 200.66 473.71) (xy 200.66 474.98)
 		)
 		(stroke
 			(width 0)
@@ -18879,7 +18879,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 482.6) (xy 186.69 487.68)
+			(xy 186.69 480.06) (xy 186.69 485.14)
 		)
 		(stroke
 			(width 0)
@@ -19079,7 +19079,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 482.6) (xy 200.66 487.68)
+			(xy 200.66 480.06) (xy 200.66 485.14)
 		)
 		(stroke
 			(width 0)
@@ -20889,7 +20889,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 473.71) (xy 228.6 477.52)
+			(xy 228.6 473.71) (xy 228.6 474.98)
 		)
 		(stroke
 			(width 0)
@@ -22198,7 +22198,7 @@
 		(uuid "76201e31-2426-479c-9ea9-9df02d425520")
 	)
 	(label "ETH_RXP"
-		(at 214.63 487.68 0)
+		(at 214.63 485.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22368,7 +22368,7 @@
 		(uuid "8f608308-183a-4cda-8b8c-093dd7df22a3")
 	)
 	(label "ETH_TXP"
-		(at 186.69 487.68 0)
+		(at 186.69 485.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22718,7 +22718,7 @@
 		(uuid "c14290d2-6627-43f8-9eb7-01fb6d4aad8e")
 	)
 	(label "ETH_TXN"
-		(at 200.66 487.68 0)
+		(at 200.66 485.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -23088,7 +23088,7 @@
 		(uuid "f34f1a8b-f5ee-4d13-bba6-b525d88270b2")
 	)
 	(label "ETH_RXN"
-		(at 228.6 487.68 0)
+		(at 228.6 485.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -23654,7 +23654,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 186.69 480.06 0)
+		(at 186.69 477.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23664,7 +23664,7 @@
 		(dnp no)
 		(uuid "077136ce-b177-47c6-b004-225f7865fe3a")
 		(property "Reference" "R22"
-			(at 189.992 479.044 0)
+			(at 189.992 476.504 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23675,7 +23675,7 @@
 			)
 		)
 		(property "Value" "49.9R"
-			(at 189.992 481.203 0)
+			(at 189.992 478.663 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23686,7 +23686,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 186.69 480.06 0)
+			(at 186.69 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23697,7 +23697,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C114625"
-			(at 186.69 480.06 0)
+			(at 186.69 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23708,7 +23708,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 186.69 480.06 0)
+			(at 186.69 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23719,7 +23719,7 @@
 			)
 		)
 		(property "LCSC" "C114625"
-			(at 186.69 480.06 0)
+			(at 186.69 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23730,7 +23730,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0749R9L"
-			(at 186.69 480.06 0)
+			(at 186.69 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24247,7 +24247,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 214.63 480.06 0)
+		(at 214.63 477.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24257,7 +24257,7 @@
 		(dnp no)
 		(uuid "09e76886-50ac-4ec5-b006-b20ac77bef0f")
 		(property "Reference" "R24"
-			(at 217.932 479.044 0)
+			(at 217.932 476.504 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24268,7 +24268,7 @@
 			)
 		)
 		(property "Value" "49.9R"
-			(at 217.932 481.203 0)
+			(at 217.932 478.663 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24279,7 +24279,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 214.63 480.06 0)
+			(at 214.63 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24290,7 +24290,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C114625"
-			(at 214.63 480.06 0)
+			(at 214.63 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24301,7 +24301,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 214.63 480.06 0)
+			(at 214.63 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24312,7 +24312,7 @@
 			)
 		)
 		(property "LCSC" "C114625"
-			(at 214.63 480.06 0)
+			(at 214.63 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24323,7 +24323,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0749R9L"
-			(at 214.63 480.06 0)
+			(at 214.63 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34829,7 +34829,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 200.66 480.06 0)
+		(at 200.66 477.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34839,7 +34839,7 @@
 		(dnp no)
 		(uuid "7fe41852-16af-4457-bf58-17e56d030c66")
 		(property "Reference" "R23"
-			(at 203.962 479.044 0)
+			(at 203.962 476.504 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34850,7 +34850,7 @@
 			)
 		)
 		(property "Value" "49.9R"
-			(at 203.962 481.203 0)
+			(at 203.962 478.663 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34861,7 +34861,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 200.66 480.06 0)
+			(at 200.66 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34872,7 +34872,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C114625"
-			(at 200.66 480.06 0)
+			(at 200.66 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34883,7 +34883,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 200.66 480.06 0)
+			(at 200.66 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34894,7 +34894,7 @@
 			)
 		)
 		(property "LCSC" "C114625"
-			(at 200.66 480.06 0)
+			(at 200.66 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34905,7 +34905,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0749R9L"
-			(at 200.66 480.06 0)
+			(at 200.66 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42874,7 +42874,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 228.6 480.06 0)
+		(at 228.6 477.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42884,7 +42884,7 @@
 		(dnp no)
 		(uuid "d94a28b2-9397-496c-9bdf-b60e63fad3d7")
 		(property "Reference" "R25"
-			(at 231.902 479.044 0)
+			(at 231.902 476.504 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42895,7 +42895,7 @@
 			)
 		)
 		(property "Value" "49.9R"
-			(at 231.902 481.203 0)
+			(at 231.902 478.663 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42906,7 +42906,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 228.6 480.06 0)
+			(at 228.6 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42917,7 +42917,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C114625"
-			(at 228.6 480.06 0)
+			(at 228.6 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42928,7 +42928,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 228.6 480.06 0)
+			(at 228.6 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42939,7 +42939,7 @@
 			)
 		)
 		(property "LCSC" "C114625"
-			(at 228.6 480.06 0)
+			(at 228.6 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42950,7 +42950,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0749R9L"
-			(at 228.6 480.06 0)
+			(at 228.6 477.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

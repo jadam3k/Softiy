@@ -9283,6 +9283,7 @@
 		(property "Reference" "C48"
 			(at 0 -4 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "76bc3dea-42c1-406b-be15-8bca107b2501")
 			(effects
 				(font
@@ -9797,7 +9798,7 @@
 	(footprint "lcsc_footprints:C100042_C0603"
 		(layer "F.Cu")
 		(uuid "560da3e9-8304-4fa9-99fc-597bb94dbf84")
-		(at 452.85 185.15 -90)
+		(at 452.85 185.1 -90)
 		(property "Reference" "C56"
 			(at 0 -4 90)
 			(layer "F.SilkS")

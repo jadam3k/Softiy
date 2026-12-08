@@ -12287,6 +12287,12 @@
 		(uuid "26dbd6d9-0e5a-4089-834d-01323da85c43")
 	)
 	(junction
+		(at 382.27 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28be1db4-7e96-4ef3-8350-94672b0e62af")
+	)
+	(junction
 		(at 435.61 313.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12441,6 +12447,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7450730d-e35a-45fc-aa96-1212b6e66758")
+	)
+	(junction
+		(at 382.27 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77cae624-0cd1-429d-a1de-bafd1252ebe6")
 	)
 	(junction
 		(at 379.73 311.15)
@@ -13222,6 +13234,16 @@
 	)
 	(wire
 		(pts
+			(xy 389.89 90.17) (xy 382.27 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20045f90-a6f2-4a8f-b55d-1a13b4db4476")
+	)
+	(wire
+		(pts
 			(xy 519.43 166.37) (xy 520.7 166.37)
 		)
 		(stroke
@@ -13349,6 +13371,16 @@
 			(type default)
 		)
 		(uuid "24ac3b91-9d44-4e20-bbd3-7e7ee6966259")
+	)
+	(wire
+		(pts
+			(xy 389.89 97.79) (xy 382.27 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25ae5515-3810-41e1-9230-64fd6d67c5b9")
 	)
 	(wire
 		(pts
@@ -13539,6 +13571,16 @@
 			(type default)
 		)
 		(uuid "324dab93-8d91-4749-8a81-7932c55a00f4")
+	)
+	(wire
+		(pts
+			(xy 389.89 91.44) (xy 389.89 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32569db8-696e-4e4f-b413-8519952116c1")
 	)
 	(wire
 		(pts
@@ -15039,6 +15081,16 @@
 			(type default)
 		)
 		(uuid "8ac3b8f2-7743-458d-86c3-f8a29aa231fb")
+	)
+	(wire
+		(pts
+			(xy 389.89 96.52) (xy 389.89 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ace9e4d-ed14-45dd-9bf1-0da3047b1741")
 	)
 	(wire
 		(pts
@@ -21215,6 +21267,98 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 389.89 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "191b26ac-36c4-4cb7-b10b-38e318396dd6")
+		(property "Reference" "C56"
+			(at 390.144 92.202 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 390.144 96.012 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 389.89 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C15849.html"
+			(at 389.89 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 389.89 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 389.89 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "587d3445-6c67-480c-853e-0d8931f9462a")
+		)
+		(pin "2"
+			(uuid "0bfef579-11b5-44b4-87f3-30cd5b936b2b")
+		)
+		(instances
+			(project "SoftiyPCB"
+				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
+					(reference "C56")
 					(unit 1)
 				)
 			)

@@ -3787,236 +3787,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:SM712_SOT23"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SM712_SOT23"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf"
-				(at -3.81 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "transient voltage suppressor thyrector transil"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SM712_SOT23_0_0"
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SM712_SOT23_0_1"
-				(polyline
-					(pts
-						(xy -6.35 0) (xy 6.35 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -6.35 -1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -6.35 1.27) (xy -6.35 -1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.302 1.27) (xy -3.81 1.27) (xy -3.81 -1.27) (xy -4.318 -1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy 6.35 -1.27) (xy 6.35 1.27) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.318 1.27) (xy 3.81 1.27) (xy 3.81 -1.27) (xy 3.302 -1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SM712_SOT23_1_1"
-				(pin passive line
-					(at -8.89 0 0)
-					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 0 180)
-					(length 2.54)
-					(name "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 0 -3.81 90)
-					(length 2.54)
-					(name "common"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Interface_Ethernet:LAN8742A"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -16507,16 +16277,6 @@
 	)
 	(wire
 		(pts
-			(xy 447.04 69.85) (xy 447.04 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04adc858-c2e4-4d89-bf81-02ac18ce079e")
-	)
-	(wire
-		(pts
 			(xy 422.91 327.66) (xy 422.91 335.28)
 		)
 		(stroke
@@ -16554,6 +16314,16 @@
 			(type default)
 		)
 		(uuid "05b64eef-2223-4281-8684-97196c10923d")
+	)
+	(wire
+		(pts
+			(xy 412.75 73.66) (xy 416.56 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "063cbfe4-6ad0-4ac0-8a4e-b60519a832c9")
 	)
 	(wire
 		(pts
@@ -17324,16 +17094,6 @@
 			(type default)
 		)
 		(uuid "2bcf6a64-56ee-41dd-b163-9f6f6ea0e007")
-	)
-	(wire
-		(pts
-			(xy 455.93 66.04) (xy 458.47 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2bdc0096-5fdf-4cc7-8b71-e2181f2fa828")
 	)
 	(wire
 		(pts
@@ -18444,6 +18204,16 @@
 			(type default)
 		)
 		(uuid "62ecf046-ad3b-4c37-8db0-014246f3be31")
+	)
+	(wire
+		(pts
+			(xy 412.75 71.12) (xy 412.75 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63830b8a-7bd6-4947-889d-65ac696b8f48")
 	)
 	(wire
 		(pts
@@ -21107,6 +20877,16 @@
 	)
 	(wire
 		(pts
+			(xy 403.86 73.66) (xy 407.67 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf28c56e-6fa2-4578-8289-dcaf693ed8ca")
+	)
+	(wire
+		(pts
 			(xy 496.57 69.85) (xy 497.84 69.85)
 		)
 		(stroke
@@ -21294,6 +21074,16 @@
 			(type default)
 		)
 		(uuid "da13faaf-dd9a-4929-8242-02cf19f9cc3f")
+	)
+	(wire
+		(pts
+			(xy 407.67 71.12) (xy 407.67 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da3ba673-9c81-469e-814f-080218d1c1ff")
 	)
 	(wire
 		(pts
@@ -21604,16 +21394,6 @@
 			(type default)
 		)
 		(uuid "ea961bbb-edaf-4202-816c-346f25e4a81f")
-	)
-	(wire
-		(pts
-			(xy 435.61 66.04) (xy 438.15 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eacd3c8f-af97-4509-8646-55d885f7416e")
 	)
 	(wire
 		(pts
@@ -22185,6 +21965,16 @@
 		)
 		(uuid "ffb61cf4-3abb-48b4-ac07-592963c08ba2")
 	)
+	(label "Z"
+		(at 415.29 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "01ea4259-8289-42a7-9cdb-d01ceed11e61")
+	)
 	(label "Y"
 		(at 553.72 50.8 180)
 		(effects
@@ -22304,16 +22094,6 @@
 			(justify left bottom)
 		)
 		(uuid "17a966f1-9ba8-4312-acbb-65886d07c52c")
-	)
-	(label "A"
-		(at 436.88 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "17b9ae48-e413-4cf9-9855-baaddff51714")
 	)
 	(label "GND_RS485_1"
 		(at 557.53 55.88 180)
@@ -22485,6 +22265,16 @@
 		)
 		(uuid "2ac4fbf7-59a8-4ad5-a55d-ea286e57e9e2")
 	)
+	(label "Y"
+		(at 403.86 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2ae23a96-4e8d-4f45-b0f3-b9bb63aba2ab")
+	)
 	(label "B"
 		(at 554.99 77.47 0)
 		(effects
@@ -22594,16 +22384,6 @@
 			(justify left bottom)
 		)
 		(uuid "38b17045-e930-42bf-9a88-8779507624ce")
-	)
-	(label "GND_RS485_1"
-		(at 447.04 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3a50e5eb-4fe8-45ee-b2d3-3584bd93dc6c")
 	)
 	(label "ETH_MDC"
 		(at 227.33 292.1 0)
@@ -22764,16 +22544,6 @@
 			(justify right bottom)
 		)
 		(uuid "57c14961-f9c2-4a3f-9db0-67dd1cb9cd11")
-	)
-	(label "Z"
-		(at 457.2 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "59911852-123c-43a1-a318-82275d9b25a8")
 	)
 	(label "CAN_TX"
 		(at 519.43 166.37 180)
@@ -23015,16 +22785,6 @@
 		)
 		(uuid "819e1259-bcf7-490f-b4ca-98aa4a858940")
 	)
-	(label "Y"
-		(at 435.61 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "835a6406-2bd2-4f1f-986f-4426f76ce3e3")
-	)
 	(label "SD_D3"
 		(at 227.33 317.5 0)
 		(effects
@@ -23044,6 +22804,16 @@
 			(justify left bottom)
 		)
 		(uuid "8971e79a-9029-4b77-abf8-a671f02ab7da")
+	)
+	(label "A"
+		(at 405.13 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8a53bf70-1e8a-49bf-966e-f1cdabb69746")
 	)
 	(label "GND_ISO_DC"
 		(at 530.86 69.85 0)
@@ -23205,16 +22975,6 @@
 		)
 		(uuid "a0a09857-1bec-406a-9c4a-b1b474bed595")
 	)
-	(label "A"
-		(at 402.59 71.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a0f1c0bc-9b8d-4651-a37e-c1380ea6225a")
-	)
 	(label "ETH_TXP"
 		(at 369.57 309.88 0)
 		(effects
@@ -23304,6 +23064,16 @@
 			(justify left bottom)
 		)
 		(uuid "ada06a8b-4bc6-41f3-b74b-4f049b14bd00")
+	)
+	(label "B"
+		(at 416.56 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "af345a4c-228b-46e9-9413-0bc4ac46f2ce")
 	)
 	(label "A"
 		(at 552.45 68.58 180)
@@ -23834,16 +23604,6 @@
 			(justify right bottom)
 		)
 		(uuid "f5e2f6d4-2106-4653-8d29-ee9efc9f33fe")
-	)
-	(label "B"
-		(at 458.47 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f73ff25b-6d97-4ecb-9b53-10eb3ece0476")
 	)
 	(label "CAN_RX"
 		(at 519.43 168.91 180)
@@ -43073,111 +42833,6 @@
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
 					(reference "#PWR092")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SM712_SOT23")
-		(at 447.04 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d0eada68-4961-43d5-be0b-2aa325a69fd9")
-		(property "Reference" "D5"
-			(at 447.04 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CDSOT23-SM712"
-			(at 447.04 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 447.04 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf"
-			(at 443.23 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23"
-			(at 447.04 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C404012"
-			(at 447.04 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "BOURNS"
-			(at 447.04 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7ef2260f-982c-4a22-b29e-7cf690a8439e")
-		)
-		(pin "1"
-			(uuid "1729539e-59a3-4fd5-839b-3bf7d63ce12d")
-		)
-		(pin "3"
-			(uuid "60dbc414-ed5f-4141-8a4c-705a1464e649")
-		)
-		(instances
-			(project "SoftiyPCB"
-				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "D5")
 					(unit 1)
 				)
 			)

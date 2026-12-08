@@ -9279,7 +9279,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "552e5db1-a8b5-4840-99f7-14b0629e7185")
-		(at 468.68 175.37 90)
+		(at 468.83 175.36 90)
 		(property "Reference" "C48"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -9565,6 +9565,7 @@
 		(property "Reference" "R32"
 			(at 0 -4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a0ea9dee-e885-4d99-abef-cc5330bddb1a")
 			(effects
 				(font

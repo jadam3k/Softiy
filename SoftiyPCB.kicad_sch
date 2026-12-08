@@ -12701,7 +12701,7 @@
 		(uuid "ff82db3c-d62b-4931-bd6a-230efb82b0b4")
 	)
 	(no_connect
-		(at 63.5 227.33)
+		(at 39.37 212.09)
 		(uuid "05cbd137-d350-4737-95f7-bf210cbe39f0")
 	)
 	(no_connect
@@ -13880,7 +13880,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 224.79) (xy 58.42 224.79)
+			(xy 39.37 209.55) (xy 34.29 209.55)
 		)
 		(stroke
 			(width 0)
@@ -15290,7 +15290,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 219.71) (xy 58.42 219.71)
+			(xy 39.37 204.47) (xy 34.29 204.47)
 		)
 		(stroke
 			(width 0)
@@ -15640,7 +15640,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 222.25) (xy 58.42 222.25)
+			(xy 39.37 207.01) (xy 34.29 207.01)
 		)
 		(stroke
 			(width 0)
@@ -17839,7 +17839,7 @@
 		(uuid "8effc546-562f-476a-b750-9c3918e49e50")
 	)
 	(label "ESP_PROG_RX"
-		(at 58.42 222.25 180)
+		(at 34.29 207.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17899,7 +17899,7 @@
 		(uuid "95b2d2f1-38b1-445e-886e-b3a95da1fd00")
 	)
 	(label "ESP_PROG_TX"
-		(at 58.42 219.71 180)
+		(at 34.29 204.47 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19298,7 +19298,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 58.42 224.79 270)
+		(at 34.29 209.55 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19308,7 +19308,7 @@
 		(dnp no)
 		(uuid "09a0fcc6-e95f-4a10-8e74-d87401cfb0cb")
 		(property "Reference" "#PWR007"
-			(at 58.42 219.71 0)
+			(at 34.29 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19319,7 +19319,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 53.11 224.79 90)
+			(at 28.98 209.55 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19329,7 +19329,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 224.79 0)
+			(at 34.29 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19340,7 +19340,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 224.79 0)
+			(at 34.29 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19351,7 +19351,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 58.42 224.79 0)
+			(at 34.29 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33167,7 +33167,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 68.58 222.25 0)
+		(at 44.45 207.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33177,7 +33177,7 @@
 		(dnp no)
 		(uuid "cc21d75c-e261-4a72-a2b7-0598715afe3f")
 		(property "Reference" "J3"
-			(at 68.58 217.17 0)
+			(at 44.45 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33187,7 +33187,7 @@
 			)
 		)
 		(property "Value" "ESP UART"
-			(at 68.58 229.87 0)
+			(at 44.45 214.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33197,7 +33197,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 68.58 222.25 0)
+			(at 44.45 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33208,7 +33208,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C18197911.html"
-			(at 68.58 222.25 0)
+			(at 44.45 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33219,7 +33219,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 68.58 222.25 0)
+			(at 44.45 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33230,7 +33230,7 @@
 			)
 		)
 		(property "LCSC" "C18197911"
-			(at 68.58 222.25 0)
+			(at 44.45 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -8686,12 +8686,12 @@
 	(footprint "lcsc_footprints:C19229_SMC_L7_1-W6_2-LS8_1-R-RD"
 		(layer "F.Cu")
 		(uuid "48dc53f7-53aa-4580-b96f-c9cf8b712baa")
-		(at 259.37 144.52)
+		(at 265.69 104.61)
 		(descr "SS510")
 		(property "Reference" "D3"
 			(at 0 -4 0)
 			(layer "F.SilkS")
-			(uuid "1abac849-694e-47ef-9c87-d35f20d9b26c")
+			(uuid "c73d89a3-e1ba-417b-b8b4-24d0ea6c619d")
 			(effects
 				(font
 					(size 1 1)
@@ -8702,7 +8702,7 @@
 		(property "Value" "SS510"
 			(at 0 4 0)
 			(layer "F.Fab")
-			(uuid "9f491fcf-c644-4a77-bb9c-092552f19d75")
+			(uuid "a5195212-331b-4686-aa0d-1993fab353cd")
 			(effects
 				(font
 					(size 1 1)
@@ -8714,7 +8714,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "62f7c774-8744-47f3-9d19-3183b0d9d969")
+			(uuid "f4181e75-ea78-4d60-84ed-127b4265383d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8725,7 +8725,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6a8047af-8052-49e5-9c00-701a599158d6")
+			(uuid "7589514b-6ee2-4b96-a1b8-11fcdbf50087")
 			(effects
 				(font
 					(size 1.27 1.27)

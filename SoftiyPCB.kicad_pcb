@@ -7250,9 +7250,9 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "3b225c7a-49eb-4664-8bcd-17b396328c3e")
-		(at 429.745 193.955)
+		(at 470.47 184.28 -90)
 		(property "Reference" "C54"
-			(at 0 -4 0)
+			(at 0 -4 90)
 			(layer "F.SilkS")
 			(uuid "94eec06b-6e89-4501-be56-3b169118eb01")
 			(effects
@@ -7263,7 +7263,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 4 0)
+			(at 0 4 90)
 			(layer "F.Fab")
 			(uuid "20feec96-666b-4148-9180-0aba6b77714d")
 			(effects
@@ -7274,7 +7274,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811011224_Taiyo-Yuden-HMK107B7104KAHT_C268011.pdf"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cda93816-bb40-434f-9d97-999174122e7b")
@@ -7285,7 +7285,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "077b5264-a0c5-44cc-b65e-020943c6d23e")
@@ -7296,7 +7296,7 @@
 			)
 		)
 		(property "LCSC" "C268011"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -7309,7 +7309,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN(太诱)"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -7334,26 +7334,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.39 0.4)
-			(end -1.39 -0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "08e964d3-ef16-4559-96ee-0efcd9294280")
-		)
-		(fp_line
-			(start -0.28 -0.71)
-			(end -1.08 -0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "ec1722d9-218e-4441-ae90-2efcfb2053c8")
-		)
-		(fp_line
 			(start -0.28 0.71)
 			(end -1.08 0.71)
 			(stroke
@@ -7362,16 +7342,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "1b3d5aed-debc-4e73-807a-2b6edac00049")
-		)
-		(fp_line
-			(start 0.28 -0.71)
-			(end 1.08 -0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "7c923068-1dcc-443c-a8f8-845fa52363a8")
 		)
 		(fp_line
 			(start 0.28 0.71)
@@ -7384,6 +7354,16 @@
 			(uuid "6876d10e-17be-49fd-9568-d92f54126b37")
 		)
 		(fp_line
+			(start -1.39 0.4)
+			(end -1.39 -0.4)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "08e964d3-ef16-4559-96ee-0efcd9294280")
+		)
+		(fp_line
 			(start 1.39 -0.4)
 			(end 1.39 0.4)
 			(stroke
@@ -7393,16 +7373,25 @@
 			(layer "F.SilkS")
 			(uuid "d75dcc09-8f8b-4d69-8d4d-1f7d6e4ca2b8")
 		)
-		(fp_arc
-			(start -1.39 -0.4)
-			(mid -1.299203 -0.619203)
+		(fp_line
+			(start -0.28 -0.71)
 			(end -1.08 -0.71)
 			(stroke
 				(width 0.25)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "0a7f931d-1b0a-468a-8fc4-30380d315f7c")
+			(uuid "ec1722d9-218e-4441-ae90-2efcfb2053c8")
+		)
+		(fp_line
+			(start 0.28 -0.71)
+			(end 1.08 -0.71)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7c923068-1dcc-443c-a8f8-845fa52363a8")
 		)
 		(fp_arc
 			(start -1.08 0.71)
@@ -7416,17 +7405,6 @@
 			(uuid "5d0b68cc-ef36-4139-b22a-1e00da2450ec")
 		)
 		(fp_arc
-			(start 1.08 -0.71)
-			(mid 1.299203 -0.619203)
-			(end 1.39 -0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a3672295-db1f-4506-a4e9-ba4cd2c55dd8")
-		)
-		(fp_arc
 			(start 1.39 0.4)
 			(mid 1.299203 0.619203)
 			(end 1.08 0.71)
@@ -7436,6 +7414,28 @@
 			)
 			(layer "F.SilkS")
 			(uuid "ed5946e6-7161-476a-9f25-5678d5971beb")
+		)
+		(fp_arc
+			(start -1.39 -0.4)
+			(mid -1.299203 -0.619203)
+			(end -1.08 -0.71)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0a7f931d-1b0a-468a-8fc4-30380d315f7c")
+		)
+		(fp_arc
+			(start 1.08 -0.71)
+			(mid 1.299203 -0.619203)
+			(end 1.39 -0.4)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a3672295-db1f-4506-a4e9-ba4cd2c55dd8")
 		)
 		(fp_circle
 			(center -0.8 0.4)
@@ -7449,16 +7449,6 @@
 			(uuid "015f11bb-81a7-4f50-b3e0-c32c3669acba")
 		)
 		(fp_line
-			(start -0.8 -0.4)
-			(end 0.8 -0.4)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "301bee8c-14e0-47af-a73f-b6c197479afd")
-		)
-		(fp_line
 			(start -0.8 0.4)
 			(end -0.8 -0.4)
 			(stroke
@@ -7467,16 +7457,6 @@
 			)
 			(layer "F.CrtYd")
 			(uuid "fcf60087-5c21-401e-9abe-e0bd13b1170f")
-		)
-		(fp_line
-			(start 0.8 -0.4)
-			(end 0.8 0.4)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "44f19f3c-9e7a-4100-8e2b-2df4b59a15d0")
 		)
 		(fp_line
 			(start 0.8 0.4)
@@ -7488,8 +7468,28 @@
 			(layer "F.CrtYd")
 			(uuid "52f37ddf-49b4-4560-95e2-3781fcf71d45")
 		)
+		(fp_line
+			(start -0.8 -0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "301bee8c-14e0-47af-a73f-b6c197479afd")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "44f19f3c-9e7a-4100-8e2b-2df4b59a15d0")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "a33bd1a8-fd43-40cc-a84b-dee5c633f50b")
 			(effects
@@ -7500,7 +7500,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.7 0)
+			(at -0.7 0 270)
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3.3V")
@@ -7508,7 +7508,7 @@
 			(uuid "b6b67748-d463-4332-af6b-2a1116ed205f")
 		)
 		(pad "2" smd rect
-			(at 0.7 0)
+			(at 0.7 0 270)
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -14792,7 +14792,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "6e2ae415-78fe-4517-9749-f35a41282a4c")
-		(at 468.76 184.225 -90)
+		(at 468.76 184.27 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C51"

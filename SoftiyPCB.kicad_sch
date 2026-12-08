@@ -37733,7 +37733,7 @@
 		(dnp no)
 		(uuid "9b0127f5-d0b4-4458-ba68-859df8f7eb5f")
 		(property "Reference" "C57"
-			(at 99.314 560.832 0)
+			(at 94.488 561.086 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37744,7 +37744,7 @@
 			)
 		)
 		(property "Value" "18pF"
-			(at 99.314 564.642 0)
+			(at 94.488 564.388 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

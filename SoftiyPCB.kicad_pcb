@@ -22206,7 +22206,7 @@
 	(footprint "lcsc_footprints:C92775_C1210"
 		(layer "F.Cu")
 		(uuid "b0353725-a1da-496e-aab1-989cba1319e7")
-		(at 362.796667 83.71 90)
+		(at 362.186667 83.38 90)
 		(property "Reference" "C41"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -23935,7 +23935,7 @@
 			)
 		)
 		(property "Value" "64.9k"
-			(at -3.99 12.096667 270)
+			(at -4.05 12.816667 270)
 			(layer "F.Fab")
 			(uuid "fcf18d8a-4b5b-4ca1-81fc-a82ada72d87f")
 			(effects
@@ -26520,7 +26520,7 @@
 	(footprint "lcsc_footprints:C92775_C1210"
 		(layer "F.Cu")
 		(uuid "c880af03-ec80-409e-9fb4-602a46a7dcc8")
-		(at 359.443333 83.71 90)
+		(at 358.833333 83.38 90)
 		(property "Reference" "C40"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -28126,7 +28126,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "d4b3abd7-e16f-46fc-815f-63bf0b40f114")
-		(at 356.81 84.83 90)
+		(at 368.17 83.23 90)
 		(property "Reference" "C44"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -29822,7 +29822,7 @@
 	(footprint "lcsc_footprints:C92775_C1210"
 		(layer "F.Cu")
 		(uuid "dd65f416-f544-4cf4-8788-8db0d77185a5")
-		(at 366.15 83.71 90)
+		(at 365.54 83.38 90)
 		(property "Reference" "C42"
 			(at 0 -4 90)
 			(layer "F.SilkS")

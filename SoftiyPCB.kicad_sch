@@ -23149,7 +23149,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "00101395-1e47-4930-9a8c-c5ed616fa793")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR089"
 			(at 391.16 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -23209,7 +23209,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR02")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -23227,7 +23227,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0244ea9a-1590-43d2-8492-0af3b36787bd")
-		(property "Reference" "U1"
+		(property "Reference" "U5"
 			(at 369.57 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23311,7 +23311,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "U1")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -23328,7 +23328,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "024aa8b3-3780-47d6-85f1-f9b9df91d5d1")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR047"
 			(at 199.39 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -23388,7 +23388,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR037")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -23406,7 +23406,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "045dbab1-656c-48e7-87aa-15d3ee706e6b")
-		(property "Reference" "R12"
+		(property "Reference" "R4"
 			(at 44.45 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23492,7 +23492,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R12")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -23509,7 +23509,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06079e62-b1b3-4825-849b-2e5d647ea338")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR081"
 			(at 262.89 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -23569,7 +23569,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR058")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -23586,7 +23586,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06ede59f-a259-44e6-8b31-f95dec060719")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR063"
 			(at 245.11 389.89 0)
 			(hide yes)
 			(show_name no)
@@ -23646,7 +23646,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR061")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -23663,7 +23663,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "077136ce-b177-47c6-b004-225f7865fe3a")
-		(property "Reference" "R22"
+		(property "Reference" "R19"
 			(at 200.152 499.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23749,7 +23749,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R22")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -23766,7 +23766,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0771d640-a7c4-415c-97d4-b6f08518ba92")
-		(property "Reference" "C39"
+		(property "Reference" "C31"
 			(at 265.684 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23841,7 +23841,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C39")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -23858,7 +23858,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "08dd9fde-4ffb-4f2f-96c0-d3f9779da247")
-		(property "Reference" "C29"
+		(property "Reference" "C1"
 			(at 37.846 121.158 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23933,7 +23933,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C29")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -23950,7 +23950,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0937c4e1-dffa-4fea-9d00-a6593f11d903")
-		(property "Reference" "D4"
+		(property "Reference" "D1"
 			(at 31.75 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24070,7 +24070,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "D4")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -24087,7 +24087,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0978f468-2076-4fe5-afb7-d2055129a8c8")
-		(property "Reference" "C34"
+		(property "Reference" "C25"
 			(at 225.044 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24162,7 +24162,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C34")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -24179,7 +24179,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "09a0fcc6-e95f-4a10-8e74-d87401cfb0cb")
-		(property "Reference" "#PWR007"
+		(property "Reference" "#PWR05"
 			(at 34.29 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -24239,7 +24239,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR007")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -24256,7 +24256,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "09e76886-50ac-4ec5-b006-b20ac77bef0f")
-		(property "Reference" "R24"
+		(property "Reference" "R22"
 			(at 223.012 499.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24342,7 +24342,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R24")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -24360,7 +24360,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a809db0-ea8c-45e3-b464-d3ffdcdc10a0")
-		(property "Reference" "L2"
+		(property "Reference" "L4"
 			(at 552.45 293.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24444,7 +24444,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "L2")
+					(reference "L4")
 					(unit 1)
 				)
 			)
@@ -24462,7 +24462,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ad49aa7-c380-4c5a-a30f-d6bed6d172f4")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR014"
 			(at 82.55 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -24523,7 +24523,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR042")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -24540,7 +24540,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b1fe157-3900-4aa0-b162-5395d75d2c80")
-		(property "Reference" "C60"
+		(property "Reference" "C9"
 			(at 124.714 473.202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24626,7 +24626,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C60")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -24643,7 +24643,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b7755b3-b6b4-4926-9da7-53aaeb5361f9")
-		(property "Reference" "C61"
+		(property "Reference" "C10"
 			(at 132.334 488.442 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24729,7 +24729,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C61")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -24747,7 +24747,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b827e30-a7db-4034-8293-c37154697921")
-		(property "Reference" "C6"
+		(property "Reference" "C42"
 			(at 392.43 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24833,7 +24833,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C6")
+					(reference "C42")
 					(unit 1)
 				)
 			)
@@ -24851,7 +24851,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e120748-6e7d-4b77-9f36-c483d8067468")
-		(property "Reference" "C23"
+		(property "Reference" "C52"
 			(at 481.33 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24937,7 +24937,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C23")
+					(reference "C52")
 					(unit 1)
 				)
 			)
@@ -25093,7 +25093,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "0f055f08-fb93-4a62-8fa2-74600f69fb44")
-		(property "Reference" "R5"
+		(property "Reference" "R32"
 			(at 554.99 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25179,7 +25179,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R5")
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -25197,7 +25197,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f072c62-c82f-4c8b-9608-9c79c66d4d9b")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR0104"
 			(at 500.38 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -25258,7 +25258,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR025")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -25275,7 +25275,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f0c37ec-4fca-4824-ad78-067d894ad5c1")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR064"
 			(at 245.11 389.89 0)
 			(hide yes)
 			(show_name no)
@@ -25335,7 +25335,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR074")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -25353,7 +25353,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f8b7f03-e5ac-4b5c-832a-77b4f6c61dbc")
-		(property "Reference" "R7"
+		(property "Reference" "R15"
 			(at 158.75 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25439,7 +25439,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R7")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -25457,7 +25457,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10b92d59-46f0-4482-8f8a-a2b1ef087e16")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR053"
 			(at 219.71 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -25517,7 +25517,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR038")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -25535,7 +25535,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "122518aa-91d8-4074-a5c2-c16672beabaa")
-		(property "Reference" "C22"
+		(property "Reference" "C49"
 			(at 466.09 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25621,7 +25621,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C22")
+					(reference "C49")
 					(unit 1)
 				)
 			)
@@ -25639,7 +25639,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "128d7174-fc82-4eda-956f-564f2356a0cb")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR09"
 			(at 68.58 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -25699,7 +25699,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR049")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -25717,7 +25717,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "133f1795-f289-4be9-b40d-7a3e958438ff")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR094"
 			(at 463.55 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -25777,7 +25777,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR030")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -25795,7 +25795,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "13ab0f50-8da7-4554-a61c-94aba2b711e7")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR036"
 			(at 165.1 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -25855,7 +25855,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR040")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -25975,7 +25975,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "17f7b21f-62e9-478f-90ac-dcef5d65eec0")
-		(property "Reference" "D2"
+		(property "Reference" "D4"
 			(at 393.7 130.8099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26061,7 +26061,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "D2")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -26079,7 +26079,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "185e3a08-89e3-4684-a240-36451fc76366")
-		(property "Reference" "R14"
+		(property "Reference" "R2"
 			(at 29.21 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26165,7 +26165,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R14")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -26182,7 +26182,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "191b26ac-36c4-4cb7-b10b-38e318396dd6")
-		(property "Reference" "C56"
+		(property "Reference" "C35"
 			(at 296.164 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26257,7 +26257,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C56")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -26275,7 +26275,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "19bd8405-e306-41b3-abed-ebf3ae3b2e04")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR0112"
 			(at 519.43 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -26335,7 +26335,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR018")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -26352,7 +26352,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ad0bcfa-c1e0-408c-9e39-702bcb20ba1c")
-		(property "Reference" "#PWR410"
+		(property "Reference" "#PWR028"
 			(at 143.51 568.96 0)
 			(hide yes)
 			(show_name no)
@@ -26412,7 +26412,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR410")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -26430,7 +26430,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1b028c7b-efdd-4239-b828-66c347d8cc66")
-		(property "Reference" "R10"
+		(property "Reference" "R6"
 			(at 59.69 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26516,7 +26516,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R10")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -26533,7 +26533,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c106e6d-0bd6-4b16-968a-1fba89577e19")
-		(property "Reference" "R32"
+		(property "Reference" "R12"
 			(at 101.6 522.224 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26617,7 +26617,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R32")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -26635,7 +26635,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c5f7e8a-ed90-43a4-8790-d5030f8fdf04")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR0118"
 			(at 553.72 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -26695,7 +26695,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR022")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -26809,7 +26809,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c818f2f-e0c6-4f99-bc3f-d281252df3c0")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR0115"
 			(at 547.37 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -26869,7 +26869,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR019")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -26887,7 +26887,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d30ce33-c102-4f0b-9a79-c534a7505cf2")
-		(property "Reference" "R8"
+		(property "Reference" "R16"
 			(at 167.64 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26973,7 +26973,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R8")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -26990,7 +26990,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ea34d16-24af-4d7c-b4ee-abbac1fae50e")
-		(property "Reference" "R9"
+		(property "Reference" "R7"
 			(at 80.518 65.786 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27074,7 +27074,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R9")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -27091,7 +27091,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f189858-2e6e-4076-8fc7-2b4d1fb8510a")
-		(property "Reference" "C32"
+		(property "Reference" "C22"
 			(at 209.804 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27166,7 +27166,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C32")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -27183,7 +27183,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2466a173-521c-4308-adbb-cc1cf921c06a")
-		(property "Reference" "C53"
+		(property "Reference" "C32"
 			(at 273.304 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27258,7 +27258,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C53")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -27276,7 +27276,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2522bc32-544d-49d9-bd8e-3e33afc87f89")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR098"
 			(at 485.14 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -27336,7 +27336,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR032")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -27354,7 +27354,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2595c90c-2ef5-4bf9-9d3c-9590f970efdf")
-		(property "Reference" "L3"
+		(property "Reference" "L2"
 			(at 473.6719 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27438,7 +27438,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "L3")
+					(reference "L2")
 					(unit 1)
 				)
 			)
@@ -27533,7 +27533,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "26b378f6-7470-45ad-9cd9-49f09c9259ec")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR015"
 			(at 90.17 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -27593,7 +27593,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR043")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -27611,7 +27611,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2809cf4e-9a0c-4f1e-8dfe-db7650766b23")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR097"
 			(at 480.06 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -27671,7 +27671,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR05")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -27688,7 +27688,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "281cb4e3-3615-4cb0-9e69-fc7a9f970ebc")
-		(property "Reference" "C49"
+		(property "Reference" "C39"
 			(at 326.644 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27763,7 +27763,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C49")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -27780,7 +27780,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "294802c6-acb3-4f2b-9914-87f704560690")
-		(property "Reference" "C55"
+		(property "Reference" "C34"
 			(at 288.544 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27855,7 +27855,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C55")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -27872,7 +27872,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b357869-fcbb-4ae4-bf21-4f3dba2c7eec")
-		(property "Reference" "C63"
+		(property "Reference" "C14"
 			(at 179.324 473.202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27958,7 +27958,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C63")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -27975,7 +27975,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d2b0d77-bdef-4374-998f-ff3f78cb852f")
-		(property "Reference" "#PWR004"
+		(property "Reference" "#PWR010"
 			(at 81.28 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -28035,7 +28035,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR004")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -28052,7 +28052,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e73fb1f-934a-48d6-ad88-79293b5be480")
-		(property "Reference" "#PWR106"
+		(property "Reference" "#PWR048"
 			(at 204.47 379.73 0)
 			(hide yes)
 			(show_name no)
@@ -28112,7 +28112,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR106")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -28129,7 +28129,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3031154f-8c66-4cef-9434-67997d1a11c9")
-		(property "Reference" "C35"
+		(property "Reference" "C26"
 			(at 232.664 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28204,7 +28204,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C35")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -28221,7 +28221,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31697c07-85b7-46c8-9591-d7975e94a2ae")
-		(property "Reference" "C50"
+		(property "Reference" "C11"
 			(at 147.574 297.942 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28296,7 +28296,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C50")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -28313,7 +28313,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "339bdfcd-efde-4aec-b52d-bafcec61d4b2")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR065"
 			(at 245.11 389.89 0)
 			(hide yes)
 			(show_name no)
@@ -28373,7 +28373,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR068")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -28391,7 +28391,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "340fa3e7-b3fb-4c25-94e6-9c7bb340a9fd")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR090"
 			(at 410.21 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -28451,7 +28451,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR08")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -28469,7 +28469,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35195dac-6d30-4686-bb11-830531dad912")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR019"
 			(at 102.87 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -28529,7 +28529,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR054")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -28546,7 +28546,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3605cdd3-0ab6-4291-bd0c-f9168bc08baa")
-		(property "Reference" "#PWR406"
+		(property "Reference" "#PWR025"
 			(at 124.46 487.68 0)
 			(hide yes)
 			(show_name no)
@@ -28606,7 +28606,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR406")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -28623,7 +28623,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3755a52c-929a-4b65-a9b5-868cd1d24352")
-		(property "Reference" "R21"
+		(property "Reference" "R8"
 			(at 78.74 518.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28709,7 +28709,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R21")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -28726,7 +28726,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3911b842-3708-4e08-a0c5-3fb11edb19c5")
-		(property "Reference" "U4"
+		(property "Reference" "U9"
 			(at 541.274 279.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28855,7 +28855,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "U4")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -28873,7 +28873,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3970df3b-b5dd-4c20-b2d8-6fb22af0c18b")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR087"
 			(at 374.65 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -28933,7 +28933,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR03")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -28951,7 +28951,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3b4683e0-5d30-476c-8aae-543871e4da0c")
-		(property "Reference" "R1"
+		(property "Reference" "R28"
 			(at 412.75 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29037,7 +29037,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R1")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -29054,7 +29054,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b628cc6-44e6-45ad-9f96-3fc541f410ac")
-		(property "Reference" "FB2"
+		(property "Reference" "FB1"
 			(at 157.48 467.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29138,7 +29138,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "FB2")
+					(reference "FB1")
 					(unit 1)
 				)
 			)
@@ -29155,7 +29155,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3bf85a9c-a366-455b-814c-462497e41278")
-		(property "Reference" "R19"
+		(property "Reference" "R14"
 			(at 105.41 540.004 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29239,7 +29239,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R19")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -29256,7 +29256,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d119712-33cf-45b8-b44d-3e9203be3e15")
-		(property "Reference" "C15"
+		(property "Reference" "C61"
 			(at 549.91 176.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29342,7 +29342,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C15")
+					(reference "C61")
 					(unit 1)
 				)
 			)
@@ -29360,7 +29360,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e05d47c-1504-4ca5-ae6d-eec9d98c6365")
-		(property "Reference" "C28"
+		(property "Reference" "C7"
 			(at 116.84 189.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29446,7 +29446,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C28")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -29463,7 +29463,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3eef4aef-d6d6-4539-8dc1-a69feee21899")
-		(property "Reference" "#PWR418"
+		(property "Reference" "#PWR060"
 			(at 241.3 580.39 0)
 			(hide yes)
 			(show_name no)
@@ -29523,7 +29523,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR418")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -29541,7 +29541,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f60e36c-6386-4512-b39a-ca96194d34a0")
-		(property "Reference" "C2"
+		(property "Reference" "C40"
 			(at 372.11 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29627,7 +29627,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C2")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -29645,7 +29645,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4344fb71-aecf-414e-97e0-f08774dfb918")
-		(property "Reference" "C9"
+		(property "Reference" "C53"
 			(at 482.6 160.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29731,7 +29731,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C9")
+					(reference "C53")
 					(unit 1)
 				)
 			)
@@ -29749,7 +29749,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "465379f6-81fc-42d6-81a6-c3df0d1f42c9")
-		(property "Reference" "C11"
+		(property "Reference" "C58"
 			(at 496.57 298.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29835,7 +29835,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C11")
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -29852,7 +29852,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "46b24be1-627a-4f80-b4b3-53b8131a0737")
-		(property "Reference" "R28"
+		(property "Reference" "R26"
 			(at 258.064 524.002 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29936,7 +29936,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R28")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -29954,7 +29954,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4705ceba-f8b3-4e87-bb1f-fbd885b44b6b")
-		(property "Reference" "U7"
+		(property "Reference" "U8"
 			(at 513.08 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30092,7 +30092,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "U7")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -30110,7 +30110,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47d1bda6-4043-4258-873a-dad47e3232b8")
-		(property "Reference" "R11"
+		(property "Reference" "R5"
 			(at 52.07 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30196,7 +30196,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R11")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -30214,7 +30214,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47daf54a-c2e5-44ea-9c05-574265e7b4f4")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR06"
 			(at 43.18 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -30274,7 +30274,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR050")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -30292,7 +30292,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b4adb8b-1309-4918-bbc9-008d96f0bdf1")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR0114"
 			(at 532.13 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -30352,7 +30352,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR012")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -30369,7 +30369,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c623e27-167a-4a30-b332-427415e86354")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR057"
 			(at 234.95 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -30429,7 +30429,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR056")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -30446,7 +30446,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4cd8ae43-dd9e-4941-9985-70c44b6892e3")
-		(property "Reference" "C36"
+		(property "Reference" "C28"
 			(at 241.554 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30521,7 +30521,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C36")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -30539,7 +30539,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d529798-2d7c-40ea-99e4-702f4a90db1c")
-		(property "Reference" "U9"
+		(property "Reference" "U1"
 			(at 71.3267 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30742,7 +30742,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "U9")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -30759,7 +30759,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ddc2e7b-fdfe-4748-a60f-cf413ac4d641")
-		(property "Reference" "L4"
+		(property "Reference" "L3"
 			(at 467.36 102.108 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30843,7 +30843,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "L4")
+					(reference "L3")
 					(unit 1)
 				)
 			)
@@ -30861,7 +30861,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ec3e362-ca6d-45f4-875d-76c6a5729241")
-		(property "Reference" "C27"
+		(property "Reference" "C5"
 			(at 105.41 189.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30947,7 +30947,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C27")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -30965,7 +30965,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "511e00f6-89af-4951-bb19-a0120650f184")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR050"
 			(at 208.28 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -31025,7 +31025,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR047")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -31042,7 +31042,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53a4aeb3-f917-4d50-beb6-3b20064e96eb")
-		(property "Reference" "#PWR104"
+		(property "Reference" "#PWR03"
 			(at 31.75 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -31102,7 +31102,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR104")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -31120,7 +31120,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "57280717-a24c-4802-bb6d-dab1917182cf")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR0101"
 			(at 490.22 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -31181,7 +31181,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR027")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -31198,7 +31198,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5878c0ba-febe-4a75-8644-3b464b4efcd1")
-		(property "Reference" "#PWR120"
+		(property "Reference" "#PWR037"
 			(at 165.1 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -31258,7 +31258,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR120")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -31275,7 +31275,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a0e755e-7ab6-4cbf-b6e3-fa53d3cce075")
-		(property "Reference" "#PWR408"
+		(property "Reference" "#PWR039"
 			(at 179.07 487.68 0)
 			(hide yes)
 			(show_name no)
@@ -31335,7 +31335,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR408")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -31352,7 +31352,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a753a4e-9a78-4ce4-9fb0-e84cf0b2f59f")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR073"
 			(at 247.65 389.89 0)
 			(hide yes)
 			(show_name no)
@@ -31412,7 +31412,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR057")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -31429,7 +31429,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ab9bff0-0c18-4e32-9563-e1ff39060136")
-		(property "Reference" "#FLG420"
+		(property "Reference" "#FLG03"
 			(at 259.08 534.035 0)
 			(hide yes)
 			(show_name no)
@@ -31489,7 +31489,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#FLG420")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -31506,7 +31506,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b2224e6-485f-4f30-9993-bf37f5422d4a")
-		(property "Reference" "#PWR123"
+		(property "Reference" "#PWR030"
 			(at 147.32 331.47 0)
 			(hide yes)
 			(show_name no)
@@ -31566,7 +31566,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR123")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -31584,7 +31584,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5bccc974-394e-489e-9183-a897cc444cbd")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR096"
 			(at 480.06 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -31644,7 +31644,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR09")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -31662,7 +31662,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c1ccb22-d8ba-47f3-af8b-a41e038fd6ab")
-		(property "Reference" "C25"
+		(property "Reference" "C2"
 			(at 92.71 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31748,7 +31748,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C25")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -31766,7 +31766,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c68e940-ad2a-4c72-8d19-41d186e9530c")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR088"
 			(at 375.92 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -31826,7 +31826,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR01")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -31843,7 +31843,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e3cf8ea-a07b-4036-b542-b5261b5d6268")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR066"
 			(at 245.11 389.89 0)
 			(hide yes)
 			(show_name no)
@@ -31903,7 +31903,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR063")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -31920,7 +31920,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e973005-eddd-4a1d-b408-6bfb1780e7e6")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR076"
 			(at 250.19 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -31980,7 +31980,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR071")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -31997,7 +31997,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ee91a8c-6e11-4606-b62e-bbf69d7090b5")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR058"
 			(at 237.49 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -32057,7 +32057,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR060")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -32075,7 +32075,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "62bb558d-89ea-4df5-9fe5-0fb5de415283")
-		(property "Reference" "U3"
+		(property "Reference" "U7"
 			(at 427.99 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32180,7 +32180,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "U3")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -32198,7 +32198,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "639ef331-8acd-4ac9-a172-6622968467b2")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR013"
 			(at 92.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -32259,7 +32259,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR041")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -32276,7 +32276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6533f933-16d5-49e9-891d-1582d373798c")
-		(property "Reference" "R33"
+		(property "Reference" "R13"
 			(at 105.41 526.542 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32360,7 +32360,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R33")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -32378,7 +32378,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6558e9df-dac6-4343-bd47-287559c9047e")
-		(property "Reference" "R15"
+		(property "Reference" "R10"
 			(at 105.41 179.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32464,7 +32464,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R15")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -32481,7 +32481,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6669e88c-0c4d-48d1-8c7c-4ec32de82755")
-		(property "Reference" "#PWR121"
+		(property "Reference" "#PWR038"
 			(at 177.8 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -32541,7 +32541,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR121")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -32558,7 +32558,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6792a7ca-f81a-44ef-9d5f-df8e26a16254")
-		(property "Reference" "R26"
+		(property "Reference" "R17"
 			(at 172.974 532.638 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32642,7 +32642,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R26")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -32659,7 +32659,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "67df08cc-9a37-4386-bf32-bb12ed331f12")
-		(property "Reference" "C48"
+		(property "Reference" "C38"
 			(at 319.024 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32734,7 +32734,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C48")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -32751,7 +32751,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "694642b0-f47c-4bc3-a531-01edefda8775")
-		(property "Reference" "R31"
+		(property "Reference" "R11"
 			(at 101.6 519.684 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32835,7 +32835,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R31")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -32853,7 +32853,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69cb387b-02a6-4066-99d6-2a7ccb9df0af")
-		(property "Reference" "C16"
+		(property "Reference" "C48"
 			(at 466.09 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32939,7 +32939,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C16")
+					(reference "C48")
 					(unit 1)
 				)
 			)
@@ -32957,7 +32957,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6ac42105-ce56-4819-8f28-b7fc2b2624c8")
-		(property "Reference" "D1"
+		(property "Reference" "D3"
 			(at 386.334 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33041,7 +33041,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "D1")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -33058,7 +33058,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6adf0af9-c91e-424b-a906-c4f38ba3d9bd")
-		(property "Reference" "#PWR124"
+		(property "Reference" "#PWR031"
 			(at 147.32 339.09 0)
 			(hide yes)
 			(show_name no)
@@ -33118,7 +33118,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR124")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -33136,7 +33136,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b3b4bf7-3091-4b95-8256-a8d7c9b0a9bb")
-		(property "Reference" "C7"
+		(property "Reference" "C45"
 			(at 448.31 146.558 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33222,7 +33222,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C7")
+					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -33239,7 +33239,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c2cb12a-c2ea-4b3b-a920-369dcc32e229")
-		(property "Reference" "#PWR402"
+		(property "Reference" "#PWR032"
 			(at 149.86 469.9 0)
 			(hide yes)
 			(show_name no)
@@ -33299,7 +33299,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR402")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -33316,7 +33316,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d0402de-5d1e-430f-8c31-0a8502511fbb")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR077"
 			(at 252.73 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -33376,7 +33376,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR073")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -33489,7 +33489,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d4f516a-ae68-4022-aa3f-ccccd7d8ca71")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR067"
 			(at 245.11 389.89 0)
 			(hide yes)
 			(show_name no)
@@ -33549,7 +33549,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR070")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -33566,7 +33566,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e51be45-491f-4a2a-9c6c-bffbbcc6f255")
-		(property "Reference" "R17"
+		(property "Reference" "R27"
 			(at 310.642 195.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33639,7 +33639,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R17")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -33657,7 +33657,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6fcd2b12-124c-499d-a40f-edf8e1f1b880")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR0117"
 			(at 544.83 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -33718,7 +33718,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR020")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -33736,7 +33736,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "70611050-6aba-44d3-83c0-773425ccfd84")
-		(property "Reference" "C13"
+		(property "Reference" "C59"
 			(at 500.38 287.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33822,7 +33822,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C13")
+					(reference "C59")
 					(unit 1)
 				)
 			)
@@ -33840,7 +33840,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "709d3522-1878-492d-860e-81bbd6dfddb3")
-		(property "Reference" "C18"
+		(property "Reference" "C51"
 			(at 477.52 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33926,7 +33926,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C18")
+					(reference "C51")
 					(unit 1)
 				)
 			)
@@ -33943,7 +33943,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "71532724-8dd4-4b65-822a-f6a133964841")
-		(property "Reference" "C12"
+		(property "Reference" "C62"
 			(at 565.15 300.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34029,7 +34029,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C12")
+					(reference "C62")
 					(unit 1)
 				)
 			)
@@ -34047,7 +34047,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73e169a2-fece-4651-8ea5-8d919ff0b5aa")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR0120"
 			(at 562.61 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -34107,7 +34107,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR014")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -34125,7 +34125,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75d86130-2c83-42ca-949b-fe4c350966df")
-		(property "Reference" "C4"
+		(property "Reference" "C47"
 			(at 462.28 160.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34211,7 +34211,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C4")
+					(reference "C47")
 					(unit 1)
 				)
 			)
@@ -34228,7 +34228,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7610c0c3-4fe8-4369-bcca-f3fa5a965bc1")
-		(property "Reference" "C52"
+		(property "Reference" "C20"
 			(at 206.248 194.818 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34303,7 +34303,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C52")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -34320,7 +34320,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7626331a-43e9-4578-8886-b0a956ab8427")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR078"
 			(at 255.27 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -34380,7 +34380,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR075")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -34398,7 +34398,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "77382b4a-38d2-4f22-b99a-fbff371271a8")
-		(property "Reference" "C3"
+		(property "Reference" "C44"
 			(at 402.59 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34484,7 +34484,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C3")
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -34501,7 +34501,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7976966e-89d3-4da9-bed1-d32d87055594")
-		(property "Reference" "#PWR117"
+		(property "Reference" "#PWR034"
 			(at 156.21 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -34561,7 +34561,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR117")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -34578,7 +34578,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a838016-a946-4492-a903-0fda309fd53f")
-		(property "Reference" "C65"
+		(property "Reference" "C23"
 			(at 212.344 540.512 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34664,7 +34664,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C65")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -34682,7 +34682,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7baac763-cae8-4c71-ae00-bc283c18c1f9")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR033"
 			(at 156.21 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -34742,7 +34742,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR039")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -34760,7 +34760,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d262362-1fe1-44a3-ac35-424f6519c1fc")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR0116"
 			(at 554.99 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -34821,7 +34821,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR021")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -34838,7 +34838,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7fe41852-16af-4457-bf58-17e56d030c66")
-		(property "Reference" "R23"
+		(property "Reference" "R20"
 			(at 211.582 499.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34924,7 +34924,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R23")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -34942,7 +34942,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "804cc150-4235-4db3-af6f-6ba5b1d96cfa")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR046"
 			(at 196.85 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -35002,7 +35002,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR035")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -35019,7 +35019,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "813361b4-e3f5-4512-a7b8-20c1e44eda14")
-		(property "Reference" "#PWR405"
+		(property "Reference" "#PWR044"
 			(at 193.04 553.72 0)
 			(hide yes)
 			(show_name no)
@@ -35079,7 +35079,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR405")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -35097,7 +35097,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82a54f7a-5740-4e16-ac63-e29c84e3d933")
-		(property "Reference" "C17"
+		(property "Reference" "C56"
 			(at 492.76 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35183,7 +35183,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C17")
+					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -35200,7 +35200,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82ec5595-ba63-45ef-8db0-3c7c42ca2726")
-		(property "Reference" "#PWR001"
+		(property "Reference" "#PWR07"
 			(at 46.99 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -35260,7 +35260,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR001")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -35277,7 +35277,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83fbb48b-85cd-47c3-acd6-afe4d05d0018")
-		(property "Reference" "#PWR006"
+		(property "Reference" "#PWR022"
 			(at 119.38 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -35337,7 +35337,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR006")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -35355,7 +35355,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84cc1005-5f0b-49c2-8aa3-867efc8b09a8")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR0100"
 			(at 487.68 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -35415,7 +35415,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR011")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -35433,7 +35433,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8599cae6-da7f-4e1b-9eee-3ff15adbae06")
-		(property "Reference" "C20"
+		(property "Reference" "C57"
 			(at 499.11 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35519,7 +35519,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C20")
+					(reference "C57")
 					(unit 1)
 				)
 			)
@@ -35536,7 +35536,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85b2117b-97b5-421d-b93b-cc28dc9cabc0")
-		(property "Reference" "R20"
+		(property "Reference" "R9"
 			(at 78.74 540.004 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35622,7 +35622,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R20")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -35640,7 +35640,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "85e3695f-c60d-4951-acfc-3459ab5030ba")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR020"
 			(at 102.87 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -35700,7 +35700,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR053")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -35717,7 +35717,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85ede967-1ac2-40a5-8cb6-70608a67e4d0")
-		(property "Reference" "#PWR002"
+		(property "Reference" "#PWR042"
 			(at 191.77 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -35777,7 +35777,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR002")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -35794,7 +35794,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88404083-c3db-4393-9e67-87dacc96c9f2")
-		(property "Reference" "#PWR112"
+		(property "Reference" "#PWR085"
 			(at 303.53 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -35854,7 +35854,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR112")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -35872,7 +35872,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8880a0fd-e288-4f1a-9d39-2e7949762bf9")
-		(property "Reference" "U5"
+		(property "Reference" "U10"
 			(at 533.4 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35974,7 +35974,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "U5")
+					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -35991,7 +35991,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88f96400-50ad-4237-b7b1-e9ef867611ce")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR061"
 			(at 242.57 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -36051,7 +36051,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR064")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -36159,7 +36159,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8b9b73d0-34b3-4013-9ec3-8681c0fdbc1b")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR018"
 			(at 93.98 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -36219,7 +36219,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR051")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -36237,7 +36237,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d4efc44-7d13-4d12-8aff-a06a7272b6b0")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR0102"
 			(at 500.38 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -36298,7 +36298,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR024")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -36315,7 +36315,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d980bb5-3029-4f3b-82a6-955f637e9c5e")
-		(property "Reference" "C33"
+		(property "Reference" "C24"
 			(at 217.424 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36390,7 +36390,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C33")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -36407,7 +36407,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8db4db93-5ed7-4343-90b2-3272ac1eb64d")
-		(property "Reference" "C66"
+		(property "Reference" "C27"
 			(at 232.664 545.592 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36493,7 +36493,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C66")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -36511,7 +36511,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8dcb0273-0d8f-4025-ab4a-5585142802b4")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR093"
 			(at 449.58 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -36571,7 +36571,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR06")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -36589,7 +36589,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8e16f732-dfe4-46cc-b645-c047252abd14")
-		(property "Reference" "C19"
+		(property "Reference" "C54"
 			(at 487.68 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36675,7 +36675,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C19")
+					(reference "C54")
 					(unit 1)
 				)
 			)
@@ -36692,7 +36692,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "903468e0-3400-4c62-b64d-7864dc5fea61")
-		(property "Reference" "J4"
+		(property "Reference" "J2"
 			(at 157.48 334.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36777,7 +36777,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "J4")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -36794,7 +36794,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "937d535f-8a09-470c-b976-a536e297983d")
-		(property "Reference" "U11"
+		(property "Reference" "U2"
 			(at 148.59 496.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36949,7 +36949,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "U11")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -36966,7 +36966,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94655a50-2c5d-4928-8a88-d2ca2d5004ea")
-		(property "Reference" "C51"
+		(property "Reference" "C12"
 			(at 165.354 297.942 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37041,7 +37041,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C51")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -37059,7 +37059,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "947d1432-adf3-4f44-a47d-5a1cd1f1a72b")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR041"
 			(at 185.42 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -37120,7 +37120,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR036")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -37137,7 +37137,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97eeadbf-1a77-4dd5-b920-29513143b4fa")
-		(property "Reference" "#FLG400"
+		(property "Reference" "#FLG01"
 			(at 124.46 464.185 0)
 			(hide yes)
 			(show_name no)
@@ -37197,7 +37197,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#FLG400")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -37214,7 +37214,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "99689212-6d36-4450-b329-c5247c872de3")
-		(property "Reference" "U10"
+		(property "Reference" "U4"
 			(at 217.17 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37715,7 +37715,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "U10")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -37732,7 +37732,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b0127f5-d0b4-4458-ba68-859df8f7eb5f")
-		(property "Reference" "C57"
+		(property "Reference" "C3"
 			(at 94.488 561.086 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37818,7 +37818,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C57")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -37836,7 +37836,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c088161-1e44-4f38-b30b-b1d3e4326ac2")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR095"
 			(at 463.55 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -37896,7 +37896,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR031")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -37913,7 +37913,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d2f06a3-8419-4bef-8d5b-aebd39b01036")
-		(property "Reference" "#PWR419"
+		(property "Reference" "#PWR021"
 			(at 102.87 575.31 0)
 			(hide yes)
 			(show_name no)
@@ -37973,7 +37973,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR419")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -37990,7 +37990,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9dfa62f2-93da-4d6a-b08b-eea2d13655e8")
-		(property "Reference" "C64"
+		(property "Reference" "C15"
 			(at 190.754 473.202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38076,7 +38076,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C64")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -38093,7 +38093,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e9a5502-df3b-4249-9fad-5e3346122ace")
-		(property "Reference" "#PWR119"
+		(property "Reference" "#PWR029"
 			(at 147.32 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -38153,7 +38153,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR119")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -38170,7 +38170,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9eb92f4d-605b-4792-88b3-050aa67c1a32")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR049"
 			(at 207.01 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -38230,7 +38230,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR076")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -38248,7 +38248,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "9ecf5401-9762-4e99-bbed-a03173602bd3")
-		(property "Reference" "R4"
+		(property "Reference" "R33"
 			(at 562.61 180.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38334,7 +38334,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R4")
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -38351,7 +38351,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f3b6731-dddd-4ed0-aed1-6ec4cbe5010f")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR068"
 			(at 245.11 389.89 0)
 			(hide yes)
 			(show_name no)
@@ -38411,7 +38411,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR066")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -38428,7 +38428,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f4229c4-38db-4147-9b4d-26faa50d6dc9")
-		(property "Reference" "C54"
+		(property "Reference" "C33"
 			(at 280.924 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38503,7 +38503,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C54")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -38520,7 +38520,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f5c89f1-676f-449b-91e9-7b6c1a44654e")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR0103"
 			(at 490.22 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -38581,7 +38581,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR026")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -38598,7 +38598,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f71a253-6a3a-4395-913a-76450437f181")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR079"
 			(at 257.81 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -38658,7 +38658,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR077")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -38675,7 +38675,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a2416031-4df5-42ae-a6a6-30a523f2b348")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR069"
 			(at 245.11 389.89 0)
 			(hide yes)
 			(show_name no)
@@ -38735,7 +38735,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR072")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -38853,7 +38853,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a34d2f56-a7e5-42df-ad85-4835082059e1")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR072"
 			(at 247.65 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -38913,7 +38913,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR067")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -38931,7 +38931,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a48aa314-5527-44ec-9219-ea0b06e3c2ff")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR0109"
 			(at 511.81 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -38991,7 +38991,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR034")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -39008,7 +39008,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a494d1da-4759-488d-a598-f806f184a9a1")
-		(property "Reference" "#PWR413"
+		(property "Reference" "#PWR075"
 			(at 248.92 537.21 0)
 			(hide yes)
 			(show_name no)
@@ -39068,7 +39068,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR413")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -39085,7 +39085,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a49a471a-3eee-472e-a205-9e43c8291299")
-		(property "Reference" "#PWR005"
+		(property "Reference" "#PWR017"
 			(at 88.9 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -39145,7 +39145,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR005")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -39162,7 +39162,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4c8b4a4-96ba-44a1-ace6-42903a7e5aa0")
-		(property "Reference" "C46"
+		(property "Reference" "C36"
 			(at 303.784 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39237,7 +39237,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C46")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -39254,7 +39254,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5773c00-a657-4813-a785-8c948e68a9d9")
-		(property "Reference" "#PWR409"
+		(property "Reference" "#PWR012"
 			(at 86.36 554.99 0)
 			(hide yes)
 			(show_name no)
@@ -39314,7 +39314,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR409")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -39332,7 +39332,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a75179a4-a3d0-4965-9fc5-cf0ff866d293")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR0108"
 			(at 495.3 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -39393,7 +39393,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR016")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -39410,7 +39410,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7b81e9e-5b7d-4a7a-b87d-508577ec402b")
-		(property "Reference" "C62"
+		(property "Reference" "C13"
 			(at 167.894 473.202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39496,7 +39496,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C62")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -39513,7 +39513,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a88e6c40-9603-4ce7-aade-dd0d85a7237c")
-		(property "Reference" "C38"
+		(property "Reference" "C30"
 			(at 258.064 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39588,7 +39588,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C38")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -39605,7 +39605,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8bdbe19-2def-4d9e-91eb-48f297f798cf")
-		(property "Reference" "#PWR404"
+		(property "Reference" "#PWR011"
 			(at 86.36 515.62 0)
 			(hide yes)
 			(show_name no)
@@ -39665,7 +39665,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR404")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -39682,7 +39682,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a99a171e-d50a-46e6-833f-ee9dce2147db")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR080"
 			(at 260.35 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -39742,7 +39742,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR069")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -39760,7 +39760,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aad2c438-3864-4100-857c-0ee39256fec9")
-		(property "Reference" "R3"
+		(property "Reference" "R30"
 			(at 452.12 166.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39846,7 +39846,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R3")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -39864,7 +39864,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab10bcb7-c8b7-4278-8d5e-8728d97ff047")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR0113"
 			(at 527.05 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -39924,7 +39924,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR013")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -39942,7 +39942,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad3873f6-306f-431e-87b8-4dcdd6151871")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR091"
 			(at 419.1 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -40003,7 +40003,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR04")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -40020,7 +40020,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b200b40e-e0a5-4be5-adf7-f8ced2d94bfd")
-		(property "Reference" "#PWR414"
+		(property "Reference" "#PWR045"
 			(at 193.04 582.93 0)
 			(hide yes)
 			(show_name no)
@@ -40080,7 +40080,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR414")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -40098,7 +40098,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b44d14c1-6f57-4a14-be37-11c5f47dbe2e")
-		(property "Reference" "C5"
+		(property "Reference" "C41"
 			(at 382.27 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40184,7 +40184,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C5")
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -40201,7 +40201,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4714fc5-295e-4f77-85a8-c7dc517a2825")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR043"
 			(at 191.77 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -40261,7 +40261,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR046")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -40278,7 +40278,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b5e975f9-9e52-4b21-90a6-49d118d727fa")
-		(property "Reference" "C47"
+		(property "Reference" "C37"
 			(at 312.674 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40353,7 +40353,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C47")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -40371,7 +40371,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b614390f-3224-4beb-bcd5-1505e61c9722")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR024"
 			(at 121.92 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -40431,7 +40431,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR048")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -40449,7 +40449,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bb907c3c-ff1c-4d58-9902-2762655d9ab1")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR0107"
 			(at 499.11 311.15 0)
 			(hide yes)
 			(show_name no)
@@ -40509,7 +40509,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR010")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -40526,7 +40526,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c035039e-3364-4bad-bb1e-b6b5a74a49db")
-		(property "Reference" "C59"
+		(property "Reference" "C8"
 			(at 117.094 473.202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40612,7 +40612,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C59")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -40629,7 +40629,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c0db1a62-2ab9-42c3-9015-e137700386e6")
-		(property "Reference" "#PWR108"
+		(property "Reference" "#PWR082"
 			(at 271.78 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -40689,7 +40689,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR108")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -40707,7 +40707,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c155593a-4661-4e7a-86d0-d4036eba5506")
-		(property "Reference" "U2"
+		(property "Reference" "U6"
 			(at 379.73 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40791,7 +40791,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "U2")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -40808,7 +40808,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1cadc6a-8341-4f26-b445-ab6ed9b4db7e")
-		(property "Reference" "D5"
+		(property "Reference" "D2"
 			(at 199.39 554.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40906,7 +40906,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "D5")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -40924,7 +40924,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c30e6b3f-f46a-4d00-95e7-f67692f99294")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR023"
 			(at 114.3 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -40984,7 +40984,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR052")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -41002,7 +41002,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5aa6f60-bf7c-45ff-8257-73e0a01ddf73")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR016"
 			(at 90.17 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -41062,7 +41062,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR044")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -41080,7 +41080,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c7c2f855-dd85-443c-a480-dd28d4f577f1")
-		(property "Reference" "J1"
+		(property "Reference" "J4"
 			(at 528.32 195.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41169,7 +41169,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "J1")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -41186,7 +41186,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c94491d0-fdf5-472b-aa62-db0bd904572d")
-		(property "Reference" "#PWR415"
+		(property "Reference" "#PWR051"
 			(at 212.09 557.53 0)
 			(hide yes)
 			(show_name no)
@@ -41246,7 +41246,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR415")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -41263,7 +41263,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb1e89cf-6860-4d26-b97a-6db1b12fc7a3")
-		(property "Reference" "C45"
+		(property "Reference" "C21"
 			(at 204.724 377.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41338,7 +41338,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C45")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -41356,7 +41356,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb7ce70a-bea0-430d-8913-4526ec6a7af3")
-		(property "Reference" "C24"
+		(property "Reference" "C17"
 			(at 190.5 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41442,7 +41442,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C24")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -41459,7 +41459,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc21d75c-e261-4a72-a2b7-0598715afe3f")
-		(property "Reference" "J3"
+		(property "Reference" "J1"
 			(at 44.45 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41538,7 +41538,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "J3")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -41556,7 +41556,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc5c9674-0a4e-4462-805b-7f306ce4852d")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR0106"
 			(at 490.22 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -41617,7 +41617,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR029")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -41635,7 +41635,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc6a408f-2936-48c3-a3cd-ae21e0719d15")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR0119"
 			(at 562.61 300.99 0)
 			(hide yes)
 			(show_name no)
@@ -41695,7 +41695,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR015")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -41810,7 +41810,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf41fb80-dd78-4b31-bc0e-6de2c305b8fe")
-		(property "Reference" "C58"
+		(property "Reference" "C6"
 			(at 113.284 561.086 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41896,7 +41896,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C58")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -41913,7 +41913,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf58c3f6-6612-44a3-8411-fdb4f8aa9622")
-		(property "Reference" "#PWR003"
+		(property "Reference" "#PWR08"
 			(at 50.8 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -41973,7 +41973,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR003")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -41990,7 +41990,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf5f58c5-a650-40c1-ab03-b435d035f4b1")
-		(property "Reference" "#PWR118"
+		(property "Reference" "#PWR035"
 			(at 156.21 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -42050,7 +42050,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR118")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -42068,7 +42068,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cfb88a58-1743-494b-b550-e345307d3459")
-		(property "Reference" "U6"
+		(property "Reference" "U11"
 			(at 560.07 195.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42158,7 +42158,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "U6")
+					(reference "U11")
 					(unit 1)
 				)
 			)
@@ -42176,7 +42176,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d09b0e38-2ec0-4cca-bd8d-07130b5188f2")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR092"
 			(at 447.04 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -42237,7 +42237,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR07")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -42255,7 +42255,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d0eada68-4961-43d5-be0b-2aa325a69fd9")
-		(property "Reference" "D3"
+		(property "Reference" "D5"
 			(at 447.04 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42342,7 +42342,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "D3")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -42360,7 +42360,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d2b1db16-56f6-4a74-9d61-ce62639c4ee7")
-		(property "Reference" "C21"
+		(property "Reference" "C46"
 			(at 455.93 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42446,7 +42446,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C21")
+					(reference "C46")
 					(unit 1)
 				)
 			)
@@ -42464,7 +42464,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d3fbcf77-574a-4314-bfec-63b9172577ab")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR0110"
 			(at 518.16 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -42525,7 +42525,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR017")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -42542,7 +42542,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7271a93-d515-4316-be0b-9d265b100928")
-		(property "Reference" "C44"
+		(property "Reference" "C18"
 			(at 195.834 377.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42617,7 +42617,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C44")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -42634,7 +42634,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d73e226f-4eb3-4e67-a398-a6f00454ea67")
-		(property "Reference" "FB1"
+		(property "Reference" "FB2"
 			(at 287.528 187.452 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42709,7 +42709,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "FB1")
+					(reference "FB2")
 					(unit 1)
 				)
 			)
@@ -42727,7 +42727,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d7fc303a-ac9d-4929-9fef-3865b9d870fd")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR0105"
 			(at 490.22 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -42788,7 +42788,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR028")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -42806,7 +42806,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d91ceddc-7612-41df-8e10-d3d9b4e041ec")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR0111"
 			(at 518.16 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -42866,7 +42866,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR023")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -42883,7 +42883,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d94a28b2-9397-496c-9bdf-b60e63fad3d7")
-		(property "Reference" "R25"
+		(property "Reference" "R23"
 			(at 233.172 499.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42969,7 +42969,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R25")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -42986,7 +42986,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d9d69dc0-39cd-4e9c-a9fe-856851064c6a")
-		(property "Reference" "R27"
+		(property "Reference" "R25"
 			(at 258.064 513.842 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43070,7 +43070,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R27")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -43087,7 +43087,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "da30dfbb-4ae3-4b74-9a29-02ae31fa3875")
-		(property "Reference" "#PWR416"
+		(property "Reference" "#PWR056"
 			(at 232.41 562.61 0)
 			(hide yes)
 			(show_name no)
@@ -43147,7 +43147,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR416")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -43164,7 +43164,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dcd16341-d217-471e-8b5d-bb00d2236156")
-		(property "Reference" "R16"
+		(property "Reference" "R1"
 			(at 18.288 160.274 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43237,7 +43237,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R16")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -43254,7 +43254,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd6bd953-86d7-46b3-aca0-9bec8a2f4666")
-		(property "Reference" "C37"
+		(property "Reference" "C29"
 			(at 250.444 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43329,7 +43329,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C37")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -43346,7 +43346,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd850dce-d73d-419b-ada4-d57e962d5ac3")
-		(property "Reference" "#PWR403"
+		(property "Reference" "#PWR026"
 			(at 132.08 487.68 0)
 			(hide yes)
 			(show_name no)
@@ -43406,7 +43406,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR403")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -43423,7 +43423,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dee41d65-6b24-4daa-86fc-5f87a40cfe96")
-		(property "Reference" "U8"
+		(property "Reference" "U3"
 			(at 214.376 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43525,7 +43525,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "U8")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -43543,7 +43543,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df4ad85e-1251-42bd-a217-a998f5836653")
-		(property "Reference" "R6"
+		(property "Reference" "R31"
 			(at 514.35 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43629,7 +43629,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R6")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -43646,7 +43646,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e017b48a-c591-4fb0-a2eb-ffa859c173f3")
-		(property "Reference" "#PWR110"
+		(property "Reference" "#PWR086"
 			(at 308.61 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -43706,7 +43706,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR110")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -43723,7 +43723,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e01ecf54-93b1-4006-9ab5-f4038267eb4d")
-		(property "Reference" "#PWR009"
+		(property "Reference" "#PWR070"
 			(at 245.11 389.89 0)
 			(hide yes)
 			(show_name no)
@@ -43783,7 +43783,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR009")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -43801,7 +43801,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e11fe94d-c00f-4e3d-a847-b391824603bb")
-		(property "Reference" "J2"
+		(property "Reference" "J5"
 			(at 567.69 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43890,7 +43890,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "J2")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -43907,7 +43907,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e1f28581-71a5-4e3a-928f-320ea6df6502")
-		(property "Reference" "#PWR407"
+		(property "Reference" "#PWR027"
 			(at 132.08 500.38 0)
 			(hide yes)
 			(show_name no)
@@ -43967,7 +43967,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR407")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -43985,7 +43985,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e2e2b566-65ed-4556-b629-e651ba725cf8")
-		(property "Reference" "C10"
+		(property "Reference" "C55"
 			(at 485.14 298.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44071,7 +44071,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C10")
+					(reference "C55")
 					(unit 1)
 				)
 			)
@@ -44089,7 +44089,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4131fca-f9f8-4f32-a69c-5f237ac1b690")
-		(property "Reference" "R2"
+		(property "Reference" "R29"
 			(at 441.96 166.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44197,7 +44197,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R2")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -44214,7 +44214,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e41fe179-a863-4cc7-a643-741ee11da9ac")
-		(property "Reference" "#PWR103"
+		(property "Reference" "#PWR01"
 			(at 16.51 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -44274,7 +44274,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR103")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -44291,7 +44291,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4207588-9f55-4a5c-bf4c-0e618130a512")
-		(property "Reference" "#PWR105"
+		(property "Reference" "#PWR04"
 			(at 31.75 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -44351,7 +44351,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR105")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -44369,7 +44369,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e67dd64f-69f4-48e5-b106-d707d2693267")
-		(property "Reference" "C26"
+		(property "Reference" "C4"
 			(at 104.14 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44455,7 +44455,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C26")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -44472,7 +44472,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9e322a9-60bd-419c-b264-f32d16e436f9")
-		(property "Reference" "#PWR111"
+		(property "Reference" "#PWR084"
 			(at 303.53 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -44532,7 +44532,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR111")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -44550,7 +44550,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea0a40a3-d690-4bf6-b2f3-262f0adeee15")
-		(property "Reference" "X1"
+		(property "Reference" "X3"
 			(at 170.18 58.4199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44636,7 +44636,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "X1")
+					(reference "X3")
 					(unit 1)
 				)
 			)
@@ -44653,7 +44653,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea2e07d7-8ebf-4069-b5b7-5aea598237a7")
-		(property "Reference" "#PWR417"
+		(property "Reference" "#PWR052"
 			(at 218.44 580.39 0)
 			(hide yes)
 			(show_name no)
@@ -44713,7 +44713,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR417")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -44730,7 +44730,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eaf8b94e-75f9-484f-9249-f45d507f677f")
-		(property "Reference" "R30"
+		(property "Reference" "R24"
 			(at 244.602 565.404 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44816,7 +44816,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R30")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -44834,7 +44834,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eb076ee7-6cf5-46e2-b08f-2b58c41341e9")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR099"
 			(at 485.14 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -44894,7 +44894,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR033")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -44911,7 +44911,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb9e25d4-0371-4fee-b0a8-411bb868c8a5")
-		(property "Reference" "#FLG401"
+		(property "Reference" "#FLG02"
 			(at 173.99 464.185 0)
 			(hide yes)
 			(show_name no)
@@ -44971,7 +44971,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#FLG401")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -44989,7 +44989,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ec0ec581-6e1c-4431-ba7a-13ea960dcd80")
-		(property "Reference" "C8"
+		(property "Reference" "C50"
 			(at 472.44 160.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45075,7 +45075,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C8")
+					(reference "C50")
 					(unit 1)
 				)
 			)
@@ -45092,7 +45092,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec94a0c9-3f70-4613-bfab-ce38152c890a")
-		(property "Reference" "C30"
+		(property "Reference" "C16"
 			(at 192.024 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45167,7 +45167,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C30")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -45184,7 +45184,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "edfe60eb-095d-4a20-994a-fffdafb70e09")
-		(property "Reference" "#PWR008"
+		(property "Reference" "#PWR054"
 			(at 229.87 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -45244,7 +45244,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR008")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -45262,7 +45262,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef90db6c-9501-425e-9023-e2f75823e5a5")
-		(property "Reference" "C1"
+		(property "Reference" "C43"
 			(at 407.67 130.2638 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45348,7 +45348,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C1")
+					(reference "C43")
 					(unit 1)
 				)
 			)
@@ -45365,7 +45365,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f093af58-ea8e-49af-8b0a-194012541bb6")
-		(property "Reference" "#PWR412"
+		(property "Reference" "#PWR074"
 			(at 248.92 527.05 0)
 			(hide yes)
 			(show_name no)
@@ -45425,7 +45425,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR412")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -45442,7 +45442,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3dc2857-8f60-44c5-8452-eddcb596215e")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR071"
 			(at 245.11 389.89 0)
 			(hide yes)
 			(show_name no)
@@ -45502,7 +45502,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR059")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -45520,7 +45520,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f3f2fc46-bdac-499f-951c-9352044b0bb3")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR02"
 			(at 26.67 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -45580,7 +45580,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR045")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -45597,7 +45597,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f589688c-49b8-45b1-a81d-3eac392335dd")
-		(property "Reference" "#PWR109"
+		(property "Reference" "#PWR083"
 			(at 287.02 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -45657,7 +45657,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR109")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -45675,7 +45675,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f6ae5793-d14a-4660-9b41-15017597195e")
-		(property "Reference" "R13"
+		(property "Reference" "R3"
 			(at 36.83 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45761,7 +45761,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R13")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -45778,7 +45778,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa2ea3a5-0450-42ce-a63e-3d5e0efa6bb2")
-		(property "Reference" "X3"
+		(property "Reference" "X1"
 			(at 106.045 553.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45870,7 +45870,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "X3")
+					(reference "X1")
 					(unit 1)
 				)
 			)
@@ -45887,7 +45887,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa31f64a-a86c-4b43-a7ab-efd20e8338cf")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR062"
 			(at 245.11 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -45947,7 +45947,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR065")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -45964,7 +45964,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa404b7e-64ea-4294-ab1f-cd2b132b59d1")
-		(property "Reference" "R29"
+		(property "Reference" "R21"
 			(at 221.742 565.404 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46050,7 +46050,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "R29")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -46067,7 +46067,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa409447-dd4a-45ce-8118-3a3bfc0a3345")
-		(property "Reference" "C31"
+		(property "Reference" "C19"
 			(at 200.914 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46142,7 +46142,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C31")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -46159,7 +46159,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd76038e-5c16-4196-8f66-56acdfbfe822")
-		(property "Reference" "#PWR411"
+		(property "Reference" "#PWR040"
 			(at 184.15 541.02 0)
 			(hide yes)
 			(show_name no)
@@ -46219,7 +46219,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR411")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -46236,7 +46236,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd8a6be0-55af-4e93-823b-8da10cec843d")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR059"
 			(at 240.03 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -46296,7 +46296,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "#PWR062")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -46314,7 +46314,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe91582b-6992-4afb-913b-b8cd9f53bed0")
-		(property "Reference" "C14"
+		(property "Reference" "C60"
 			(at 514.35 173.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46400,7 +46400,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "C14")
+					(reference "C60")
 					(unit 1)
 				)
 			)
@@ -46417,7 +46417,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff0fdedd-d4ed-4655-befc-0b696ee349ce")
-		(property "Reference" "J5"
+		(property "Reference" "J3"
 			(at 201.93 511.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46536,7 +46536,7 @@
 		(instances
 			(project "SoftiyPCB"
 				(path "/93022c58-3673-41a3-ae57-ef2ff6463f52"
-					(reference "J5")
+					(reference "J3")
 					(unit 1)
 				)
 			)

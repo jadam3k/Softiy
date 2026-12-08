@@ -29999,10 +29999,10 @@
 	(footprint "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
 		(layer "F.Cu")
 		(uuid "def8313e-e7e5-45f3-81e7-300a949c821e")
-		(at -54.295 129.35)
+		(at -121.79 131.14 90)
 		(descr "SMD3225/4, Crystal, 3.2x2.5mm package, SMD, http://www.txccrystal.com/images/pdf/7m-accuracy.pdf")
 		(property "Reference" "X1"
-			(at 0 -2.45 0)
+			(at 0 -2.45 90)
 			(layer "F.SilkS")
 			(uuid "02128ffd-723e-4002-9f9a-39d8e16c55a0")
 			(effects
@@ -30013,7 +30013,7 @@
 			)
 		)
 		(property "Value" "25MHz"
-			(at 0 2.45 0)
+			(at 0 2.45 90)
 			(layer "F.Fab")
 			(uuid "1afce41d-0b5b-4054-bc2b-903ad669a11a")
 			(effects
@@ -30024,7 +30024,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/cd78ec091e2e678a7a71b65208d2d6f4.pdf?productCode=C518146"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4b2d6feb-ed51-4583-aa77-5291b0387f87")
@@ -30035,7 +30035,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1ae44d86-07a9-47cd-b06e-444fbeca6dad")
@@ -30046,7 +30046,7 @@
 			)
 		)
 		(property "LCSC" "C518146"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -30059,7 +30059,7 @@
 			)
 		)
 		(property "MPN" "3225-25.00-12-10-10/A"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -30127,7 +30127,7 @@
 			(uuid "ce72806b-51f3-4ce0-9a67-87fdbab0c7b6")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "dca4c986-8fa6-454c-9e23-2577037b14e3")
 			(effects
@@ -30138,7 +30138,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1 0.85)
+			(at -1.1 0.85 90)
 			(size 1.4 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -30148,7 +30148,7 @@
 			(uuid "956e741b-a84b-4bdf-9bfb-d8d6e7de077b")
 		)
 		(pad "2" smd roundrect
-			(at 1.1 0.85)
+			(at 1.1 0.85 90)
 			(size 1.4 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -30158,7 +30158,7 @@
 			(uuid "1eb80dcb-9797-41c0-b2dd-21d2d9a32903")
 		)
 		(pad "3" smd roundrect
-			(at 1.1 -0.85)
+			(at 1.1 -0.85 90)
 			(size 1.4 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -30168,7 +30168,7 @@
 			(uuid "ecccd6d9-11a7-41e9-8f2f-db806298ec15")
 		)
 		(pad "4" smd roundrect
-			(at -1.1 -0.85)
+			(at -1.1 -0.85 90)
 			(size 1.4 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)

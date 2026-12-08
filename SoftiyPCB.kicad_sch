@@ -19295,7 +19295,7 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 157.48) (xy 16.51 156.21)
+			(xy 16.51 157.48) (xy 16.51 154.94)
 		)
 		(stroke
 			(width 0)
@@ -44661,7 +44661,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 16.51 156.21 0)
+		(at 16.51 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -44671,7 +44671,7 @@
 		(dnp no)
 		(uuid "e41fe179-a863-4cc7-a643-741ee11da9ac")
 		(property "Reference" "#PWR01"
-			(at 16.51 151.13 0)
+			(at 16.51 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44682,7 +44682,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 16.51 149.9 90)
+			(at 16.51 148.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44692,7 +44692,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 16.51 156.21 0)
+			(at 16.51 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44703,7 +44703,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 16.51 156.21 0)
+			(at 16.51 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44714,7 +44714,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 16.51 156.21 0)
+			(at 16.51 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

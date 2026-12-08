@@ -22206,7 +22206,7 @@
 	(footprint "lcsc_footprints:C92775_C1210"
 		(layer "F.Cu")
 		(uuid "b0353725-a1da-496e-aab1-989cba1319e7")
-		(at 359.54 83.77 -90)
+		(at 359.143333 83.77 -90)
 		(property "Reference" "C41"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -26519,7 +26519,7 @@
 	(footprint "lcsc_footprints:C92775_C1210"
 		(layer "F.Cu")
 		(uuid "c880af03-ec80-409e-9fb4-602a46a7dcc8")
-		(at 363.24 83.77 -90)
+		(at 362.446667 83.77 -90)
 		(property "Reference" "C40"
 			(at 0 -4 90)
 			(layer "F.SilkS")

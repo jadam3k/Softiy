@@ -14798,7 +14798,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 267.97) (xy 208.28 273.05)
+			(xy 200.66 255.27) (xy 200.66 260.35)
 		)
 		(stroke
 			(width 0)
@@ -16838,7 +16838,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 262.89) (xy 208.28 257.81)
+			(xy 200.66 250.19) (xy 200.66 245.11)
 		)
 		(stroke
 			(width 0)
@@ -17947,7 +17947,7 @@
 		(uuid "ac454516-c7cf-4d05-9b0a-19ff35eaea54")
 	)
 	(label "BOOT0"
-		(at 208.28 257.81 90)
+		(at 200.66 245.11 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -26173,7 +26173,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 208.28 273.05 0)
+		(at 200.66 260.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26183,7 +26183,7 @@
 		(dnp no)
 		(uuid "6669e88c-0c4d-48d1-8c7c-4ec32de82755")
 		(property "Reference" "#PWR121"
-			(at 208.28 267.97 0)
+			(at 200.66 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26194,7 +26194,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 208.28 278.36 90)
+			(at 200.66 265.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26204,7 +26204,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 273.05 0)
+			(at 200.66 260.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26215,7 +26215,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 273.05 0)
+			(at 200.66 260.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26226,7 +26226,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 208.28 273.05 0)
+			(at 200.66 260.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29095,7 +29095,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 208.28 265.43 0)
+		(at 200.66 252.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29105,7 +29105,7 @@
 		(dnp no)
 		(uuid "891daa0a-e31d-4ec4-967f-0bd9b2c010f1")
 		(property "Reference" "R18"
-			(at 208.28 265.43 90)
+			(at 202.438 252.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29115,7 +29115,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 210.058 265.43 90)
+			(at 204.216 252.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29125,7 +29125,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 208.28 265.43 0)
+			(at 200.66 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29136,7 +29136,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C844918.html"
-			(at 208.28 265.43 0)
+			(at 200.66 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29147,7 +29147,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 208.28 265.43 0)
+			(at 200.66 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29158,7 +29158,7 @@
 			)
 		)
 		(property "LCSC" "C844918"
-			(at 208.28 265.43 0)
+			(at 200.66 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -16969,7 +16969,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 492.76) (xy 127 494.03)
+			(xy 132.08 492.76) (xy 132.08 494.03)
 		)
 		(stroke
 			(width 0)
@@ -18089,7 +18089,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 485.14) (xy 132.08 485.14)
+			(xy 132.08 485.14) (xy 138.43 485.14)
 		)
 		(stroke
 			(width 0)
@@ -19149,7 +19149,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 481.33) (xy 132.08 485.14)
+			(xy 132.08 483.87) (xy 132.08 485.14)
 		)
 		(stroke
 			(width 0)
@@ -19739,7 +19739,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 487.68) (xy 127 485.14)
+			(xy 132.08 487.68) (xy 132.08 485.14)
 		)
 		(stroke
 			(width 0)
@@ -20396,16 +20396,6 @@
 			(type default)
 		)
 		(uuid "cefb3a2b-ac22-4e2d-aa28-47cb34880b4a")
-	)
-	(wire
-		(pts
-			(xy 132.08 485.14) (xy 138.43 485.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d12df69e-65c2-4b1b-bf9e-401029ed8bea")
 	)
 	(wire
 		(pts
@@ -24644,7 +24634,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 127 490.22 0)
+		(at 132.08 490.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24654,7 +24644,7 @@
 		(dnp no)
 		(uuid "0b7755b3-b6b4-4926-9da7-53aaeb5361f9")
 		(property "Reference" "C61"
-			(at 127.254 488.442 0)
+			(at 132.334 488.442 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24665,7 +24655,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 127.254 492.252 0)
+			(at 132.334 492.252 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24676,7 +24666,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 127 490.22 0)
+			(at 132.08 490.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24687,7 +24677,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C100042"
-			(at 127 490.22 0)
+			(at 132.08 490.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24698,7 +24688,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 127 490.22 0)
+			(at 132.08 490.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24709,7 +24699,7 @@
 			)
 		)
 		(property "LCSC" "C100042"
-			(at 127 490.22 0)
+			(at 132.08 490.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24720,7 +24710,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB103"
-			(at 127 490.22 0)
+			(at 132.08 490.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43347,7 +43337,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 132.08 481.33 0)
+		(at 132.08 483.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -43357,7 +43347,7 @@
 		(dnp no)
 		(uuid "dd850dce-d73d-419b-ada4-d57e962d5ac3")
 		(property "Reference" "#PWR403"
-			(at 132.08 485.14 0)
+			(at 132.08 487.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43368,7 +43358,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 132.08 477.774 0)
+			(at 132.08 480.314 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43378,7 +43368,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 481.33 0)
+			(at 132.08 483.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43389,7 +43379,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 481.33 0)
+			(at 132.08 483.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43400,7 +43390,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 132.08 481.33 0)
+			(at 132.08 483.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43908,7 +43898,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 127 494.03 0)
+		(at 132.08 494.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -43918,7 +43908,7 @@
 		(dnp no)
 		(uuid "e1f28581-71a5-4e3a-928f-320ea6df6502")
 		(property "Reference" "#PWR407"
-			(at 127 500.38 0)
+			(at 132.08 500.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43929,7 +43919,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 127 497.84 0)
+			(at 132.08 497.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43939,7 +43929,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 494.03 0)
+			(at 132.08 494.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43950,7 +43940,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 494.03 0)
+			(at 132.08 494.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43961,7 +43951,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 127 494.03 0)
+			(at 132.08 494.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -31941,9 +31941,9 @@
 	(footprint "lcsc_footprints:C780183_IND-SMD_L10_0-W10_0_MDA1040-220M"
 		(layer "F.Cu")
 		(uuid "f370616d-b785-4cda-8537-6e8e368c6ffa")
-		(at 342.62 62.74)
+		(at 380.54 73.5 -90)
 		(property "Reference" "L1"
-			(at 0 -4 0)
+			(at 0 -4 90)
 			(layer "F.SilkS")
 			(uuid "bf59d484-edf8-4003-9164-8208800d835a")
 			(effects
@@ -31954,7 +31954,7 @@
 			)
 		)
 		(property "Value" "15uH"
-			(at 0 4 0)
+			(at 0 4 90)
 			(layer "F.Fab")
 			(uuid "788fa887-da0e-4222-94a3-3416abe1f76e")
 			(effects
@@ -31965,7 +31965,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_BOURNS-SRP1038A-150M_C780183.pdf"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c4aa66b6-ed44-4956-aa63-2a43c64faa31")
@@ -31976,7 +31976,7 @@
 			)
 		)
 		(property "Description" "Inductor, small symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c64a1c53-b9c8-4daa-aa32-5835f1a7814d")
@@ -31987,7 +31987,7 @@
 			)
 		)
 		(property "LCSC" "C780183"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -32000,7 +32000,7 @@
 			)
 		)
 		(property "Manufacturer" "BOURNS"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -32025,24 +32025,24 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -5.08 -5.08)
-			(end 5.08 -5.08)
+			(start -5.08 5.08)
+			(end 5.08 5.08)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "8c017980-24e1-45da-af4d-20fd06e7ede7")
+			(uuid "dde47303-772a-4880-aaa4-a4d1106f20fa")
 		)
 		(fp_line
-			(start -5.08 -1.81)
-			(end -5.08 -5.08)
+			(start 5.08 5.08)
+			(end 5.08 1.81)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "e8a7713c-25b0-4e8e-86ce-468f51d4c9be")
+			(uuid "fcf37445-37ba-4d13-803d-a22a34ca87b6")
 		)
 		(fp_line
 			(start -5.08 1.81)
@@ -32055,14 +32055,24 @@
 			(uuid "2cf22882-2ea7-4f6e-9eb3-0372b6ccdb2c")
 		)
 		(fp_line
-			(start -5.08 5.08)
-			(end 5.08 5.08)
+			(start -5.08 -1.81)
+			(end -5.08 -5.08)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "dde47303-772a-4880-aaa4-a4d1106f20fa")
+			(uuid "e8a7713c-25b0-4e8e-86ce-468f51d4c9be")
+		)
+		(fp_line
+			(start -5.08 -5.08)
+			(end 5.08 -5.08)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8c017980-24e1-45da-af4d-20fd06e7ede7")
 		)
 		(fp_line
 			(start 5.08 -5.08)
@@ -32073,16 +32083,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "ebc728c4-c4f8-4274-97c9-862757075b3d")
-		)
-		(fp_line
-			(start 5.08 5.08)
-			(end 5.08 1.81)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "fcf37445-37ba-4d13-803d-a22a34ca87b6")
 		)
 		(fp_circle
 			(center 5.5 -5)
@@ -32096,16 +32096,6 @@
 			(uuid "7d226c8b-b196-4617-8010-0e0de05d9785")
 		)
 		(fp_line
-			(start -5 -5)
-			(end 5 -5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "29aad427-7173-4ccf-9f20-348150bab440")
-		)
-		(fp_line
 			(start -5 5)
 			(end -5 -5)
 			(stroke
@@ -32114,16 +32104,6 @@
 			)
 			(layer "F.CrtYd")
 			(uuid "b9b44052-e6d5-4385-bbec-47a2d6daa057")
-		)
-		(fp_line
-			(start 5 -5)
-			(end 5 5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "79c5dc21-6090-44a8-a2e5-eadacd2a333a")
 		)
 		(fp_line
 			(start 5 5)
@@ -32135,8 +32115,28 @@
 			(layer "F.CrtYd")
 			(uuid "aa63eb50-08d8-4596-bfb8-93c9b10da36c")
 		)
+		(fp_line
+			(start -5 -5)
+			(end 5 -5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "29aad427-7173-4ccf-9f20-348150bab440")
+		)
+		(fp_line
+			(start 5 -5)
+			(end 5 5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "79c5dc21-6090-44a8-a2e5-eadacd2a333a")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "220bc672-cef7-4cb6-bd2c-5cd5f7b92bff")
 			(effects
@@ -32147,7 +32147,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at 4.38 0)
+			(at 4.38 0 270)
 			(size 3 3.32)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U7-SW)")
@@ -32155,7 +32155,7 @@
 			(uuid "1188254b-a16f-4b91-86bd-898a3ab7bc2f")
 		)
 		(pad "2" smd rect
-			(at -4.38 0)
+			(at -4.38 0 270)
 			(size 3 3.32)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+5V")

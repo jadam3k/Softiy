@@ -6869,6 +6869,7 @@
 		(property "Reference" "SW2"
 			(at 0 -5.85 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "647e633e-098a-4c9a-8ae3-ae4319361605")
 			(effects
 				(font
@@ -17297,6 +17298,7 @@
 		(property "Reference" "SW1"
 			(at 0 -5.85 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "465bcfac-b793-496a-90f2-d1e3dea0efe6")
 			(effects
 				(font

@@ -9561,7 +9561,7 @@
 	(footprint "lcsc_footprints:C114928_R1206"
 		(layer "F.Cu")
 		(uuid "560be676-fcc9-44c6-be91-4f78966f1bd5")
-		(at 453.92 181.13 90)
+		(at 454.05 181.46 90)
 		(property "Reference" "R32"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -13439,7 +13439,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "67912da1-1efa-4b90-b2a3-fd6356d0d78e")
-		(at 445.3 180.74 180)
+		(at 450.79 181.43 180)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D5"

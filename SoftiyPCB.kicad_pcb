@@ -16953,9 +16953,9 @@
 	(footprint "lcsc_footprints:C3192337_ESOP-8_L4_9-W3_9-P1_27-LS6_0-BL-EP-1"
 		(layer "F.Cu")
 		(uuid "8443c90e-68ba-4d30-b27c-f81b420b1d66")
-		(at 373.125 82.1075)
+		(at 373.125 82.1075 -90)
 		(property "Reference" "U7"
-			(at 0 -6.682 0)
+			(at 0 -6.682 90)
 			(layer "F.SilkS")
 			(uuid "84957d43-03ff-4d9a-aee0-328768221b5a")
 			(effects
@@ -16966,7 +16966,7 @@
 			)
 		)
 		(property "Value" "LMR38020SDDAR"
-			(at 0 6.682 0)
+			(at 0 6.682 90)
 			(layer "F.Fab")
 			(uuid "c58cc077-31cf-4e41-a66c-94776b6960a3")
 			(effects
@@ -16977,7 +16977,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302282230_Texas-Instruments-LMR38020SDDAR_C3192337.pdf"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c84ffe81-e133-4eb1-b205-0e52fd703332")
@@ -16988,7 +16988,7 @@
 			)
 		)
 		(property "Description" "LMR38020SDDAR"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "597a3b8b-1cc7-4457-9c18-741a509fa59e")
@@ -16999,7 +16999,7 @@
 			)
 		)
 		(property "LCSC" "C3192337"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -17012,7 +17012,7 @@
 			)
 		)
 		(property "Manufacturer" "TI(德州仪器)"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -17036,16 +17036,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -2.58 -1.52)
-			(end 2.58 -1.52)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "f0c357d9-979d-46f2-b522-fc5f93f36ea9")
-		)
-		(fp_line
 			(start -2.58 1.52)
 			(end -2.58 -1.52)
 			(stroke
@@ -17054,16 +17044,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "a7a66667-c9e8-40cd-8ea9-b74588fef7f8")
-		)
-		(fp_line
-			(start 2.58 -1.52)
-			(end 2.58 1.52)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "dd147b91-4a5d-42f2-be1a-692d566c9185")
 		)
 		(fp_line
 			(start 2.58 1.52)
@@ -17075,16 +17055,25 @@
 			(layer "F.SilkS")
 			(uuid "36e87d05-de95-4180-a087-5967300a376d")
 		)
-		(fp_circle
-			(center -2.67 2.68)
-			(end -2.52 2.68)
+		(fp_line
+			(start -2.58 -1.52)
+			(end 2.58 -1.52)
 			(stroke
-				(width 0.3)
+				(width 0.15)
 				(type solid)
 			)
-			(fill no)
 			(layer "F.SilkS")
-			(uuid "8fc37a48-705e-44ea-ae64-3ba148ce145c")
+			(uuid "f0c357d9-979d-46f2-b522-fc5f93f36ea9")
+		)
+		(fp_line
+			(start 2.58 -1.52)
+			(end 2.58 1.52)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dd147b91-4a5d-42f2-be1a-692d566c9185")
 		)
 		(fp_circle
 			(center -2.5 3)
@@ -17096,6 +17085,17 @@
 			(fill no)
 			(layer "F.SilkS")
 			(uuid "8f2d9263-4da6-4a1f-a846-865904525804")
+		)
+		(fp_circle
+			(center -2.67 2.68)
+			(end -2.52 2.68)
+			(stroke
+				(width 0.3)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "8fc37a48-705e-44ea-ae64-3ba148ce145c")
 		)
 		(fp_circle
 			(center -2.16 1.02)
@@ -17120,16 +17120,6 @@
 			(uuid "fd131655-a5c3-4b9c-a967-0ece0ef4fb25")
 		)
 		(fp_line
-			(start -2.5 -1.95)
-			(end 2.5 -1.95)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "f5e8d32c-a201-4a9c-a089-5fbdec827b23")
-		)
-		(fp_line
 			(start -2.5 1.95)
 			(end -2.5 -1.95)
 			(stroke
@@ -17138,16 +17128,6 @@
 			)
 			(layer "F.CrtYd")
 			(uuid "872d21ea-5d1c-4e0a-aaae-059b76b03794")
-		)
-		(fp_line
-			(start 2.5 -1.95)
-			(end 2.5 1.95)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "31dbc3e9-6a42-45b8-8021-a1ade8ca385a")
 		)
 		(fp_line
 			(start 2.5 1.95)
@@ -17159,8 +17139,28 @@
 			(layer "F.CrtYd")
 			(uuid "c9768323-a67a-43b7-abb8-d060d1fc8682")
 		)
+		(fp_line
+			(start -2.5 -1.95)
+			(end 2.5 -1.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f5e8d32c-a201-4a9c-a089-5fbdec827b23")
+		)
+		(fp_line
+			(start 2.5 -1.95)
+			(end 2.5 1.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "31dbc3e9-6a42-45b8-8021-a1ade8ca385a")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "58be6ac0-2b4f-4863-b2a0-b348dd5b0eb4")
 			(effects
@@ -17171,7 +17171,7 @@
 			)
 		)
 		(pad "1" smd oval
-			(at -1.9 2.68)
+			(at -1.9 2.68 270)
 			(size 0.63 1.865)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -17180,7 +17180,7 @@
 			(uuid "4379e9ec-e4b3-4269-8fb2-05e71fc2c549")
 		)
 		(pad "2" smd oval
-			(at -0.63 2.68)
+			(at -0.63 2.68 270)
 			(size 0.63 1.865)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/VIN_PROT")
@@ -17189,7 +17189,7 @@
 			(uuid "bfc606d2-62e6-40ff-8629-fd7373ad0ee6")
 		)
 		(pad "3" smd oval
-			(at 0.63 2.68)
+			(at 0.63 2.68 270)
 			(size 0.63 1.865)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/VIN_PROT")
@@ -17198,7 +17198,7 @@
 			(uuid "12f650b7-b681-489a-84bb-e2a699d35de3")
 		)
 		(pad "4" smd oval
-			(at 1.9 2.68)
+			(at 1.9 2.68 270)
 			(size 0.63 1.865)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U7-RT{slash}SYNC)")
@@ -17207,7 +17207,7 @@
 			(uuid "bf494020-e513-4641-9041-18a390a95ccd")
 		)
 		(pad "5" smd oval
-			(at 1.9 -2.68)
+			(at 1.9 -2.68 270)
 			(size 0.63 1.865)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U7-FB)")
@@ -17216,7 +17216,7 @@
 			(uuid "c8470878-b65c-405d-b14f-76b41cf4d6ae")
 		)
 		(pad "6" smd oval
-			(at 0.63 -2.68)
+			(at 0.63 -2.68 270)
 			(size 0.63 1.865)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U7-PG-Pad6)")
@@ -17225,7 +17225,7 @@
 			(uuid "ebe188f0-18ca-4890-a43a-b419cb4f4f94")
 		)
 		(pad "7" smd oval
-			(at -0.63 -2.68)
+			(at -0.63 -2.68 270)
 			(size 0.63 1.865)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U7-BOOT)")
@@ -17234,7 +17234,7 @@
 			(uuid "1a7303ef-3a6a-4b32-b913-b5e46943451e")
 		)
 		(pad "8" smd oval
-			(at -1.9 -2.68)
+			(at -1.9 -2.68 270)
 			(size 0.63 1.865)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U7-SW)")
@@ -17243,7 +17243,7 @@
 			(uuid "0e8d8171-e01a-4a29-9537-948af3e89039")
 		)
 		(pad "9" smd rect
-			(at 0 0)
+			(at 0 0 270)
 			(size 3.3 2.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")

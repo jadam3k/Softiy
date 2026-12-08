@@ -12623,12 +12623,6 @@
 		(uuid "e7d3fd90-b543-43f1-9286-78e7412fa604")
 	)
 	(junction
-		(at 189.23 172.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e946bad0-a1a3-410b-9c94-84aed7f216d7")
-	)
-	(junction
 		(at 289.56 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13104,7 +13098,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 172.72) (xy 187.96 172.72)
+			(xy 187.96 172.72) (xy 199.39 172.72)
 		)
 		(stroke
 			(width 0)
@@ -14614,16 +14608,6 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 172.72) (xy 189.23 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "764db3ef-e5ff-4a4f-8509-b1b9c5024f00")
-	)
-	(wire
-		(pts
 			(xy 60.96 25.4) (xy 53.34 25.4)
 		)
 		(stroke
@@ -16074,7 +16058,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 168.91) (xy 189.23 172.72)
+			(xy 187.96 168.91) (xy 187.96 172.72)
 		)
 		(stroke
 			(width 0)
@@ -16154,7 +16138,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 162.56) (xy 189.23 163.83)
+			(xy 187.96 162.56) (xy 187.96 163.83)
 		)
 		(stroke
 			(width 0)
@@ -17513,7 +17497,7 @@
 		(uuid "47514b0f-e437-4c6b-8a8d-de015be92019")
 	)
 	(label "ESP_EN"
-		(at 189.23 172.72 0)
+		(at 187.96 172.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22991,7 +22975,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 189.23 162.56 0)
+		(at 187.96 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23002,7 +22986,7 @@
 		(fields_autoplaced yes)
 		(uuid "35195dac-6d30-4686-bb11-830531dad912")
 		(property "Reference" "#PWR054"
-			(at 189.23 166.37 0)
+			(at 187.96 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23013,7 +22997,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 189.23 157.48 0)
+			(at 187.96 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23023,7 +23007,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 162.56 0)
+			(at 187.96 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23034,7 +23018,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 162.56 0)
+			(at 187.96 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23045,7 +23029,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 189.23 162.56 0)
+			(at 187.96 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26085,7 +26069,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 189.23 166.37 0)
+		(at 187.96 166.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26096,7 +26080,7 @@
 		(fields_autoplaced yes)
 		(uuid "6558e9df-dac6-4343-bd47-287559c9047e")
 		(property "Reference" "R15"
-			(at 191.77 165.0999 0)
+			(at 190.5 165.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26107,7 +26091,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 191.77 167.6399 0)
+			(at 190.5 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26118,7 +26102,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C844918_R0603"
-			(at 189.23 166.37 0)
+			(at 187.96 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26129,7 +26113,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121919_Vishay-Intertech-CRCW060310K0FKEA_C844918.pdf"
-			(at 189.23 166.37 0)
+			(at 187.96 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26140,7 +26124,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 189.23 166.37 0)
+			(at 187.96 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26151,7 +26135,7 @@
 			)
 		)
 		(property "LCSC" "C844918"
-			(at 189.23 166.37 0)
+			(at 187.96 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26162,7 +26146,7 @@
 			)
 		)
 		(property "Manufacturer" "VISHAY(威世)"
-			(at 189.23 166.37 0)
+			(at 187.96 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

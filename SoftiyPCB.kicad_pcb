@@ -8430,10 +8430,11 @@
 	(footprint "lcsc_footprints:C157525_SMB_L4_6-W3_6-LS5_3-RD"
 		(layer "F.Cu")
 		(uuid "44215e42-2d0c-4847-bbfe-f83b3b804d5a")
-		(at 247.4985 118.47)
+		(at 255.52 109.7)
 		(property "Reference" "D4"
 			(at 0 -4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "2fd1d770-0c02-496e-bdd9-bb0431cc487d")
 			(effects
 				(font
@@ -26806,7 +26807,7 @@
 	(footprint "lcsc_footprints:C179005_FUSE-SMD_L6_1-W2_6"
 		(layer "F.Cu")
 		(uuid "c89a6582-05a6-402b-93c1-7a5505709bc8")
-		(at 261.01 119)
+		(at 255.99 104.66)
 		(property "Reference" "U6"
 			(at 0 -4 0)
 			(layer "F.SilkS")

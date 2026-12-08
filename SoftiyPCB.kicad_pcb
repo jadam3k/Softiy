@@ -2128,7 +2128,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "193928d7-50d3-4f02-877d-51e847f609d5")
-		(at 118.265 105.005)
+		(at 419.265 260.85)
 		(property "Reference" "C5"
 			(at 0 -4 0)
 			(layer "F.SilkS")
@@ -2581,7 +2581,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "1d76d9ba-5305-4bda-b844-bb969c3eb483")
-		(at 93.905 79.355)
+		(at 394.905 235.2)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C1"
@@ -4594,7 +4594,7 @@
 	(footprint "lcsc_footprints:C844918_R0603"
 		(layer "F.Cu")
 		(uuid "207b94d2-f72c-4093-8d43-59a103ecf7e2")
-		(at 97.795 101.885)
+		(at 398.795 257.73)
 		(property "Reference" "R10"
 			(at 0 -4 0)
 			(layer "F.SilkS")
@@ -6862,7 +6862,7 @@
 	(footprint "lcsc_footprints:C318884_SW-SMD_4P-L5_1-W5_1-P3_70-LS6_5-TL_H1_5"
 		(layer "F.Cu")
 		(uuid "385b4bbe-8596-48d1-a1b9-50e8ad3ccff0")
-		(at 158.08 104.605)
+		(at 459.08 260.45)
 		(property "Reference" "SW2"
 			(at 0 -5.85 0)
 			(layer "F.SilkS")
@@ -17290,7 +17290,7 @@
 	(footprint "lcsc_footprints:C318884_SW-SMD_4P-L5_1-W5_1-P3_70-LS6_5-TL_H1_5"
 		(layer "F.Cu")
 		(uuid "898e5650-a53f-416b-aa7f-aabda53a1e99")
-		(at 158.08 98.255)
+		(at 459.08 254.1)
 		(property "Reference" "SW1"
 			(at 0 -5.85 0)
 			(layer "F.SilkS")
@@ -17684,7 +17684,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "89c63bc8-6791-4c30-82ec-12011ff351d7")
-		(at 158.935 38.795)
+		(at 459.935 194.64)
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
 		(property "Reference" "J1"
@@ -23111,7 +23111,7 @@
 	(footprint "lcsc_footprints:C882506_C1206"
 		(layer "F.Cu")
 		(uuid "bab2e82d-03fc-499c-a062-42f8d50f3f8c")
-		(at 153.505 41.495)
+		(at 454.505 197.34)
 		(property "Reference" "C7"
 			(at 0 -4 0)
 			(layer "F.SilkS")
@@ -23961,7 +23961,7 @@
 	(footprint "lcsc_footprints:C2980297_WIRELM-SMD_ESP32-S3-WROOM-1U"
 		(layer "F.Cu")
 		(uuid "bdabef93-55ff-47a5-8df7-52885f60ebd7")
-		(at 146.975 64.735)
+		(at 440.94 224.07)
 		(property "Reference" "U1"
 			(at 0 -12.895 0)
 			(layer "F.SilkS")
@@ -31220,11 +31220,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ea6b6a7e-9283-4e3c-9eb7-0a351555f22d")
-		(at 105.935 94.415)
+		(at 451.5 232.575 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "cb085a2e-4472-4bb3-9e15-7fca01bf7eee")
 			(effects
@@ -31235,7 +31235,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "c8f5ae2f-7605-4408-87ba-3d2e3504a4d6")
 			(effects
@@ -31246,7 +31246,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C844918.html"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "42766bfd-7ee0-441f-b956-3f1a106c69d2")
@@ -31257,7 +31257,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e8b3ce68-c8f8-48ba-9fe4-22efeab58f96")
@@ -31268,7 +31268,7 @@
 			)
 		)
 		(property "LCSC" "C844918"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -31335,7 +31335,7 @@
 			(uuid "86cabed1-e406-4f38-adf3-419e34674c3b")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "f6c12130-ae76-4dee-b1a1-3fb3aa148a8a")
 			(effects
@@ -31346,7 +31346,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -31355,7 +31355,7 @@
 			(uuid "a64f1277-f767-4497-b78b-2c71b9bb7d46")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)

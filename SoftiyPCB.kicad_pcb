@@ -9563,7 +9563,7 @@
 	(footprint "lcsc_footprints:C114928_R1206"
 		(layer "F.Cu")
 		(uuid "560be676-fcc9-44c6-be91-4f78966f1bd5")
-		(at 235.38 151.89 90)
+		(at 235.45 151.78 90)
 		(property "Reference" "R32"
 			(at 0 -4 90)
 			(layer "F.SilkS")

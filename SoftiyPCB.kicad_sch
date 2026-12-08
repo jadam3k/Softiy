@@ -13158,16 +13158,6 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 137.16) (xy 245.11 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f91f52d-1e6f-4889-a346-55a077ccbcf4")
-	)
-	(wire
-		(pts
 			(xy 490.22 90.17) (xy 492.76 90.17)
 		)
 		(stroke
@@ -13745,16 +13735,6 @@
 			(type default)
 		)
 		(uuid "48a4eb52-8754-4dcf-8241-b418829aa707")
-	)
-	(wire
-		(pts
-			(xy 245.11 137.16) (xy 245.11 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48d44ab0-31c0-48be-a4df-6fa1ea5d2dd1")
 	)
 	(wire
 		(pts
@@ -17467,7 +17447,7 @@
 		(uuid "25ac0b1b-e156-4f50-a998-77c64223c7f1")
 	)
 	(label "NRST"
-		(at 245.11 133.35 180)
+		(at 237.49 135.89 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27781,7 +27761,7 @@
 		(dnp no)
 		(uuid "7610c0c3-4fe8-4369-bcca-f3fa5a965bc1")
 		(property "Reference" "C52"
-			(at 234.442 141.986 90)
+			(at 237.998 137.668 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

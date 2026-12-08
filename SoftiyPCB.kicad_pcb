@@ -4829,7 +4829,7 @@
 	(footprint "lcsc_footprints:C882506_C1206"
 		(layer "F.Cu")
 		(uuid "20ed2fcf-2573-46c9-9f3e-ccb122609653")
-		(at 429.57 155.81 90)
+		(at 239.32 143.93 90)
 		(property "Reference" "C49"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -7251,7 +7251,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "3b225c7a-49eb-4664-8bcd-17b396328c3e")
-		(at 447.62 165.98 -90)
+		(at 257.37 154.1 -90)
 		(property "Reference" "C54"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -8999,7 +8999,7 @@
 	(footprint "lcsc_footprints:C882506_C1206"
 		(layer "F.Cu")
 		(uuid "4d87ebaa-1d34-4fc1-91af-c3b75e76c00b")
-		(at 449.77 166.25 -90)
+		(at 259.52 154.37 -90)
 		(property "Reference" "C57"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -9281,7 +9281,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "552e5db1-a8b5-4840-99f7-14b0629e7185")
-		(at 445.98 157.06 90)
+		(at 255.73 145.18 90)
 		(property "Reference" "C48"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -9563,7 +9563,7 @@
 	(footprint "lcsc_footprints:C114928_R1206"
 		(layer "F.Cu")
 		(uuid "560be676-fcc9-44c6-be91-4f78966f1bd5")
-		(at 431.2 163.16 90)
+		(at 240.95 151.28 90)
 		(property "Reference" "R32"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -9801,7 +9801,7 @@
 	(footprint "lcsc_footprints:C100042_C0603"
 		(layer "F.Cu")
 		(uuid "560da3e9-8304-4fa9-99fc-597bb94dbf84")
-		(at 430.04 167.17 -90)
+		(at 239.79 155.29 -90)
 		(property "Reference" "C56"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -11896,7 +11896,7 @@
 	(footprint "lcsc_footprints:C76811_L0805"
 		(layer "F.Cu")
 		(uuid "5e9306e4-cc9b-44b1-a88f-40ac9507e387")
-		(at 435.19 168.6 180)
+		(at 244.94 156.72 180)
 		(descr "2kΩ ±25% @100MHz")
 		(property "Reference" "L2"
 			(at 0 -4 0)
@@ -14402,7 +14402,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "6e2ae415-78fe-4517-9749-f35a41282a4c")
-		(at 445.91 165.97 -90)
+		(at 255.66 154.09 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C51"
@@ -16118,7 +16118,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "7bfae4f7-1ac6-4472-9c93-65ddddd7f84a")
-		(at 431.78 155.82 90)
+		(at 241.53 143.94 90)
 		(property "Reference" "C46"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -21410,7 +21410,7 @@
 	(footprint "lcsc_footprints:C39494_SOIC-20_L13_0-W7_6-P1_27-LS10_3-BL"
 		(layer "F.Cu")
 		(uuid "ad5e8dad-2660-4db7-b76f-9bd93bb3e5e7")
-		(at 438.95 160.8 90)
+		(at 248.7 148.92 90)
 		(property "Reference" "U8"
 			(at 0 -8.73 90)
 			(layer "F.SilkS")
@@ -25859,7 +25859,7 @@
 	(footprint "lcsc_footprints:C404012_SOT-23_L2_9-W1_3-P1_90-LS2_4-BR"
 		(layer "F.Cu")
 		(uuid "c791d742-8e85-40c6-8c91-6fe55f9ae55b")
-		(at 427.92 163.04)
+		(at 237.67 151.16)
 		(property "Reference" "D6"
 			(at 0 -4.95 0)
 			(layer "F.SilkS")
@@ -27434,7 +27434,7 @@
 	(footprint "lcsc_footprints:C474953_CONN-TH_3P-P5_08_KF128-5_08-3P"
 		(layer "F.Cu")
 		(uuid "cf2a9284-57a0-4845-96ed-7020fdf1f16f")
-		(at 416.7 161.27 90)
+		(at 226.45 149.39 90)
 		(property "Reference" "J5"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -28965,7 +28965,7 @@
 	(footprint "lcsc_footprints:C76811_L0805"
 		(layer "F.Cu")
 		(uuid "d7f5ee23-12e9-429e-ac0e-18e72af553ef")
-		(at 427.08 155.24 -90)
+		(at 236.83 143.36 -90)
 		(descr "2kΩ ±25% @100MHz")
 		(property "Reference" "L3"
 			(at 0.16 -7.81 90)
@@ -31365,7 +31365,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "eb43dc0f-1033-43ce-a068-303214f01db0")
-		(at 431.9 167.17 -90)
+		(at 241.65 155.29 -90)
 		(property "Reference" "C52"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -32215,7 +32215,7 @@
 	(footprint "lcsc_footprints:C844918_R0603"
 		(layer "F.Cu")
 		(uuid "f8c0ea8a-840e-4057-81be-0bb0236ebeee")
-		(at 446.67 160.14)
+		(at 256.42 148.26)
 		(property "Reference" "R31"
 			(at 0 -4 0)
 			(layer "F.SilkS")

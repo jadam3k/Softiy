@@ -16223,6 +16223,7 @@
 		(property "Reference" "C47"
 			(at -2.54 21.49 270)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "249e1c9f-37c9-443d-9cbf-8326c2cbe59a")
 			(effects
 				(font
@@ -22209,6 +22210,7 @@
 		(property "Reference" "C41"
 			(at 0 -4 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5aaeb3ad-1291-4032-8228-1dce7647f3d3")
 			(effects
 				(font

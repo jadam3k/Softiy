@@ -12173,7 +12173,7 @@
 		(uuid "0931fca6-8af4-4986-98be-8950a38c35ec")
 	)
 	(junction
-		(at 321.31 97.79)
+		(at 303.53 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "09f5c79e-579d-4758-8690-9389ce26a26d")
@@ -12185,7 +12185,7 @@
 		(uuid "0a79b8ca-0650-427d-a04d-90946dffeab0")
 	)
 	(junction
-		(at 303.53 90.17)
+		(at 294.64 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0acadaae-9b74-45bb-859f-3b46a9169523")
@@ -12389,7 +12389,7 @@
 		(uuid "70705fed-1e60-4a1c-93dd-a236ad3fe4e3")
 	)
 	(junction
-		(at 339.09 97.79)
+		(at 311.15 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7450730d-e35a-45fc-aa96-1212b6e66758")
@@ -12449,7 +12449,7 @@
 		(uuid "a3d17128-3117-422e-ae08-eff19ea0f74e")
 	)
 	(junction
-		(at 303.53 97.79)
+		(at 294.64 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6661f74-ecd7-413e-bc0c-1315065a7480")
@@ -12479,7 +12479,7 @@
 		(uuid "bbbfab1b-e39a-4bc7-9443-85d6ffbe2f6e")
 	)
 	(junction
-		(at 339.09 90.17)
+		(at 311.15 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbc61859-b503-4bed-bbc8-a2856cae9a04")
@@ -12563,7 +12563,7 @@
 		(uuid "df6f8909-cce4-41ef-8c94-bae5637ef4e6")
 	)
 	(junction
-		(at 321.31 90.17)
+		(at 303.53 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e7d3fd90-b543-43f1-9286-78e7412fa604")
@@ -12856,16 +12856,6 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 90.17) (xy 339.09 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0eb0e197-728e-4b9c-b3d9-6e63f1d9647c")
-	)
-	(wire
-		(pts
 			(xy 133.35 72.39) (xy 133.35 74.93)
 		)
 		(stroke
@@ -12946,7 +12936,7 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 97.79) (xy 303.53 97.79)
+			(xy 285.75 97.79) (xy 356.87 97.79)
 		)
 		(stroke
 			(width 0)
@@ -13516,7 +13506,7 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 96.52) (xy 321.31 97.79)
+			(xy 303.53 96.52) (xy 303.53 97.79)
 		)
 		(stroke
 			(width 0)
@@ -14136,16 +14126,6 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 97.79) (xy 339.09 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "642376a7-e812-47ff-ba90-cd492bbaa04e")
-	)
-	(wire
-		(pts
 			(xy 187.96 180.34) (xy 187.96 181.61)
 		)
 		(stroke
@@ -14586,7 +14566,7 @@
 	)
 	(wire
 		(pts
-			(xy 303.53 91.44) (xy 303.53 90.17)
+			(xy 294.64 91.44) (xy 294.64 90.17)
 		)
 		(stroke
 			(width 0)
@@ -14676,7 +14656,7 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 90.17) (xy 303.53 90.17)
+			(xy 285.75 90.17) (xy 356.87 90.17)
 		)
 		(stroke
 			(width 0)
@@ -14886,16 +14866,6 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 90.17) (xy 356.87 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c505ae0-0a19-442b-8cf2-9dbbf2365b01")
-	)
-	(wire
-		(pts
 			(xy 325.12 302.26) (xy 330.2 302.26)
 		)
 		(stroke
@@ -14906,7 +14876,7 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 91.44) (xy 339.09 90.17)
+			(xy 311.15 91.44) (xy 311.15 90.17)
 		)
 		(stroke
 			(width 0)
@@ -14986,7 +14956,7 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 91.44) (xy 321.31 90.17)
+			(xy 303.53 91.44) (xy 303.53 90.17)
 		)
 		(stroke
 			(width 0)
@@ -15473,16 +15443,6 @@
 			(type default)
 		)
 		(uuid "afc6c013-768f-4105-8cfa-583a95828609")
-	)
-	(wire
-		(pts
-			(xy 303.53 97.79) (xy 321.31 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afcba0a2-b538-43a2-8ef7-33b93361e029")
 	)
 	(wire
 		(pts
@@ -16146,16 +16106,6 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 97.79) (xy 356.87 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca8ce238-4575-412b-a3d3-9c32e4dcdabe")
-	)
-	(wire
-		(pts
 			(xy 92.71 69.85) (xy 101.6 69.85)
 		)
 		(stroke
@@ -16193,16 +16143,6 @@
 			(type default)
 		)
 		(uuid "cefb3a2b-ac22-4e2d-aa28-47cb34880b4a")
-	)
-	(wire
-		(pts
-			(xy 303.53 90.17) (xy 321.31 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf7442d6-b9d7-4ddc-ada9-93f75982a2eb")
 	)
 	(wire
 		(pts
@@ -16496,7 +16436,7 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 96.52) (xy 339.09 97.79)
+			(xy 311.15 96.52) (xy 311.15 97.79)
 		)
 		(stroke
 			(width 0)
@@ -16996,7 +16936,7 @@
 	)
 	(wire
 		(pts
-			(xy 303.53 96.52) (xy 303.53 97.79)
+			(xy 294.64 96.52) (xy 294.64 97.79)
 		)
 		(stroke
 			(width 0)
@@ -21493,7 +21433,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 321.31 93.98 0)
+		(at 303.53 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21503,7 +21443,7 @@
 		(dnp no)
 		(uuid "1f189858-2e6e-4076-8fc7-2b4d1fb8510a")
 		(property "Reference" "C32"
-			(at 321.564 92.202 0)
+			(at 303.784 92.202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21514,7 +21454,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 321.564 96.012 0)
+			(at 303.784 96.012 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21525,7 +21465,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 321.31 93.98 0)
+			(at 303.53 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21536,7 +21476,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C14663.html"
-			(at 321.31 93.98 0)
+			(at 303.53 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21547,7 +21487,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 321.31 93.98 0)
+			(at 303.53 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21558,7 +21498,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 321.31 93.98 0)
+			(at 303.53 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28950,7 +28890,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 339.09 93.98 0)
+		(at 311.15 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28960,7 +28900,7 @@
 		(dnp no)
 		(uuid "8d980bb5-3029-4f3b-82a6-955f637e9c5e")
 		(property "Reference" "C33"
-			(at 339.344 92.202 0)
+			(at 311.404 92.202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28971,7 +28911,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 339.344 96.012 0)
+			(at 311.404 96.012 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28982,7 +28922,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 339.09 93.98 0)
+			(at 311.15 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28993,7 +28933,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C14663.html"
-			(at 339.09 93.98 0)
+			(at 311.15 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29004,7 +28944,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 339.09 93.98 0)
+			(at 311.15 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29015,7 +28955,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 339.09 93.98 0)
+			(at 311.15 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36262,7 +36202,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 303.53 93.98 0)
+		(at 294.64 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36272,7 +36212,7 @@
 		(dnp no)
 		(uuid "fa409447-dd4a-45ce-8118-3a3bfc0a3345")
 		(property "Reference" "C31"
-			(at 303.784 92.202 0)
+			(at 294.894 92.202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36283,7 +36223,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 303.784 96.012 0)
+			(at 294.894 96.012 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36294,7 +36234,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 303.53 93.98 0)
+			(at 294.64 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36305,7 +36245,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C14663.html"
-			(at 303.53 93.98 0)
+			(at 294.64 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36316,7 +36256,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 303.53 93.98 0)
+			(at 294.64 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36327,7 +36267,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 303.53 93.98 0)
+			(at 294.64 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

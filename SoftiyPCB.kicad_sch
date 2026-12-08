@@ -41811,7 +41811,7 @@
 		(dnp no)
 		(uuid "cf41fb80-dd78-4b31-bc0e-6de2c305b8fe")
 		(property "Reference" "C58"
-			(at 113.284 560.832 0)
+			(at 113.284 561.086 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -14250,7 +14250,7 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 172.72) (xy 16.51 177.8)
+			(xy 16.51 162.56) (xy 16.51 167.64)
 		)
 		(stroke
 			(width 0)
@@ -15080,7 +15080,7 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 167.64) (xy 16.51 162.56)
+			(xy 16.51 157.48) (xy 16.51 156.21)
 		)
 		(stroke
 			(width 0)
@@ -17669,12 +17669,12 @@
 		(uuid "67011430-bcbf-4b70-9600-57281284ee8f")
 	)
 	(label "ESP_BOOT"
-		(at 16.51 177.8 270)
+		(at 16.51 167.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "712531a9-5b6e-4957-a8ce-191c576ba5cb")
 	)
@@ -34488,7 +34488,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 16.51 170.18 0)
+		(at 16.51 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34498,7 +34498,7 @@
 		(dnp no)
 		(uuid "dcd16341-d217-471e-8b5d-bb00d2236156")
 		(property "Reference" "R16"
-			(at 18.288 170.434 90)
+			(at 18.288 160.274 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34508,7 +34508,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 20.066 170.434 90)
+			(at 20.066 160.274 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34518,7 +34518,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 16.51 170.18 0)
+			(at 16.51 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34529,7 +34529,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C844918.html"
-			(at 16.51 170.18 0)
+			(at 16.51 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34540,7 +34540,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 16.51 170.18 0)
+			(at 16.51 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34551,7 +34551,7 @@
 			)
 		)
 		(property "LCSC" "C844918"
-			(at 16.51 170.18 0)
+			(at 16.51 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35384,7 +35384,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 16.51 162.56 0)
+		(at 16.51 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35394,7 +35394,7 @@
 		(dnp no)
 		(uuid "e41fe179-a863-4cc7-a643-741ee11da9ac")
 		(property "Reference" "#PWR103"
-			(at 16.51 157.48 0)
+			(at 16.51 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35405,7 +35405,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 16.51 156.25 90)
+			(at 16.51 149.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35415,7 +35415,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 16.51 162.56 0)
+			(at 16.51 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35426,7 +35426,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 16.51 162.56 0)
+			(at 16.51 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35437,7 +35437,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 16.51 162.56 0)
+			(at 16.51 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

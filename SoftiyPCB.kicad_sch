@@ -13318,7 +13318,7 @@
 	)
 	(wire
 		(pts
-			(xy 358.14 200.66) (xy 358.14 195.58)
+			(xy 364.49 207.01) (xy 359.41 207.01)
 		)
 		(stroke
 			(width 0)
@@ -16988,7 +16988,7 @@
 	)
 	(wire
 		(pts
-			(xy 358.14 205.74) (xy 358.14 210.82)
+			(xy 369.57 207.01) (xy 374.65 207.01)
 		)
 		(stroke
 			(width 0)
@@ -32528,7 +32528,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 358.14 195.58 0)
+		(at 359.41 207.01 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32538,7 +32538,7 @@
 		(dnp no)
 		(uuid "c0db1a62-2ab9-42c3-9015-e137700386e6")
 		(property "Reference" "#PWR108"
-			(at 358.14 190.5 0)
+			(at 354.33 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32549,7 +32549,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 358.14 189.27 90)
+			(at 353.1 207.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32559,7 +32559,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 358.14 195.58 0)
+			(at 359.41 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32570,7 +32570,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 358.14 195.58 0)
+			(at 359.41 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32581,7 +32581,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 358.14 195.58 0)
+			(at 359.41 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34238,7 +34238,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
-		(at 358.14 203.2 0)
+		(at 367.03 207.01 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34248,7 +34248,7 @@
 		(dnp no)
 		(uuid "d73e226f-4eb3-4e67-a398-a6f00454ea67")
 		(property "Reference" "FB1"
-			(at 360.045 201.93 0)
+			(at 370.078 201.422 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34259,7 +34259,7 @@
 			)
 		)
 		(property "Value" "220R @ 100MHz"
-			(at 360.045 204.47 0)
+			(at 374.904 203.454 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34270,7 +34270,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 358.14 203.2 0)
+			(at 367.03 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34281,7 +34281,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C85840.html"
-			(at 358.14 203.2 0)
+			(at 367.03 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34292,7 +34292,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 358.14 203.2 0)
+			(at 367.03 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34303,7 +34303,7 @@
 			)
 		)
 		(property "LCSC" "C85840"
-			(at 358.14 203.2 0)
+			(at 367.03 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36432,7 +36432,7 @@
 	)
 	(symbol
 		(lib_id "power:VDDA")
-		(at 358.14 210.82 180)
+		(at 374.65 207.01 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36442,7 +36442,7 @@
 		(dnp no)
 		(uuid "f589688c-49b8-45b1-a81d-3eac392335dd")
 		(property "Reference" "#PWR109"
-			(at 358.14 205.74 0)
+			(at 369.57 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36453,7 +36453,7 @@
 			)
 		)
 		(property "Value" "VDDA"
-			(at 358.14 216.63 90)
+			(at 380.46 207.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36463,7 +36463,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 358.14 210.82 0)
+			(at 374.65 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36474,7 +36474,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 358.14 210.82 0)
+			(at 374.65 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36485,7 +36485,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 358.14 210.82 0)
+			(at 374.65 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

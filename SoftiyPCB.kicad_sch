@@ -17919,7 +17919,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 541.02) (xy 237.49 541.02)
+			(xy 232.41 541.02) (xy 259.08 541.02)
 		)
 		(stroke
 			(width 0)
@@ -18526,16 +18526,6 @@
 			(type default)
 		)
 		(uuid "7ded850a-ff8b-4427-a6b8-02f61b20eab8")
-	)
-	(wire
-		(pts
-			(xy 237.49 541.02) (xy 259.08 541.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e7f8ea1-3d65-4a13-8b44-5bb296270c59")
 	)
 	(wire
 		(pts
@@ -21628,7 +21618,7 @@
 		(uuid "1344da96-c73f-4c33-941b-421ed7df0823")
 	)
 	(label "ETH_SHIELD"
-		(at 236.22 541.02 0)
+		(at 238.76 541.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)

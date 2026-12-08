@@ -27434,7 +27434,7 @@
 	(footprint "lcsc_footprints:C474953_CONN-TH_3P-P5_08_KF128-5_08-3P"
 		(layer "F.Cu")
 		(uuid "cf2a9284-57a0-4845-96ed-7020fdf1f16f")
-		(at 226.45 149.39 90)
+		(at 228.72 149.27 90)
 		(property "Reference" "J5"
 			(at 0 -4 90)
 			(layer "F.SilkS")

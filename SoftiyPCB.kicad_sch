@@ -12185,7 +12185,7 @@
 		(uuid "09f5c79e-579d-4758-8690-9389ce26a26d")
 	)
 	(junction
-		(at 355.6 229.87)
+		(at 355.6 233.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0a79b8ca-0650-427d-a04d-90946dffeab0")
@@ -12203,7 +12203,7 @@
 		(uuid "0c313755-d41b-4dfc-b389-c1cf77246b3b")
 	)
 	(junction
-		(at 364.49 245.11)
+		(at 364.49 242.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0d71e659-b0bb-462f-870b-69292993586b")
@@ -12413,7 +12413,7 @@
 		(uuid "6d2231bb-49c1-46d1-9e3c-d2cd9ff1ff7a")
 	)
 	(junction
-		(at 391.16 245.11)
+		(at 391.16 242.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e960931-1a10-4ce1-8d97-d16d1f68c971")
@@ -12539,7 +12539,7 @@
 		(uuid "be19a78a-bc84-41bf-9dfd-334a0fd58cfb")
 	)
 	(junction
-		(at 355.6 245.11)
+		(at 355.6 242.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bf50f688-4254-4310-a9cc-8ae6b3f595d5")
@@ -13238,7 +13238,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 240.03) (xy 355.6 245.11)
+			(xy 355.6 240.03) (xy 355.6 242.57)
 		)
 		(stroke
 			(width 0)
@@ -13498,7 +13498,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 245.11) (xy 391.16 245.11)
+			(xy 355.6 242.57) (xy 391.16 242.57)
 		)
 		(stroke
 			(width 0)
@@ -14728,7 +14728,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 234.95) (xy 355.6 229.87)
+			(xy 355.6 234.95) (xy 355.6 233.68)
 		)
 		(stroke
 			(width 0)
@@ -14898,7 +14898,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 229.87) (xy 364.49 229.87)
+			(xy 355.6 233.68) (xy 364.49 233.68)
 		)
 		(stroke
 			(width 0)
@@ -15138,17 +15138,7 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 240.03) (xy 391.16 245.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "941ecbc5-13aa-4f78-9ec3-9d8f5b42de5e")
-	)
-	(wire
-		(pts
-			(xy 355.6 245.11) (xy 355.6 247.65)
+			(xy 355.6 242.57) (xy 355.6 245.11)
 		)
 		(stroke
 			(width 0)
@@ -15445,6 +15435,16 @@
 			(type default)
 		)
 		(uuid "a9fa7e48-5a42-47ed-a12e-f1c11bc81d8b")
+	)
+	(wire
+		(pts
+			(xy 391.16 240.03) (xy 391.16 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aab924b4-2372-4951-86d8-f82cb9343f5d")
 	)
 	(wire
 		(pts
@@ -16348,7 +16348,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 240.03) (xy 364.49 245.11)
+			(xy 364.49 240.03) (xy 364.49 242.57)
 		)
 		(stroke
 			(width 0)
@@ -16558,7 +16558,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 229.87) (xy 355.6 228.6)
+			(xy 355.6 233.68) (xy 355.6 232.41)
 		)
 		(stroke
 			(width 0)
@@ -17138,7 +17138,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 234.95) (xy 364.49 229.87)
+			(xy 364.49 234.95) (xy 364.49 233.68)
 		)
 		(stroke
 			(width 0)
@@ -28822,7 +28822,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 355.6 247.65 0)
+		(at 355.6 245.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28832,7 +28832,7 @@
 		(dnp no)
 		(uuid "88404083-c3db-4393-9e67-87dacc96c9f2")
 		(property "Reference" "#PWR112"
-			(at 355.6 242.57 0)
+			(at 355.6 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28843,7 +28843,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 355.6 252.96 0)
+			(at 355.6 250.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28853,7 +28853,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 247.65 0)
+			(at 355.6 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28864,7 +28864,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 247.65 0)
+			(at 355.6 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28875,7 +28875,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355.6 247.65 0)
+			(at 355.6 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35621,7 +35621,7 @@
 	)
 	(symbol
 		(lib_id "power:VDDA")
-		(at 355.6 228.6 0)
+		(at 355.6 232.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35631,7 +35631,7 @@
 		(dnp no)
 		(uuid "e9e322a9-60bd-419c-b264-f32d16e436f9")
 		(property "Reference" "#PWR111"
-			(at 355.6 223.52 0)
+			(at 355.6 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35642,7 +35642,7 @@
 			)
 		)
 		(property "Value" "VDDA"
-			(at 355.6 223.774 0)
+			(at 355.6 227.584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35652,7 +35652,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 228.6 0)
+			(at 355.6 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35663,7 +35663,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 228.6 0)
+			(at 355.6 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35674,7 +35674,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355.6 228.6 0)
+			(at 355.6 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

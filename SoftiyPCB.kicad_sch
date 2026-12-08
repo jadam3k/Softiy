@@ -13030,7 +13030,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 120.65) (xy 73.66 120.65)
+			(xy 60.96 123.19) (xy 55.88 123.19)
 		)
 		(stroke
 			(width 0)
@@ -13290,7 +13290,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 113.03) (xy 111.76 113.03)
+			(xy 99.06 115.57) (xy 93.98 115.57)
 		)
 		(stroke
 			(width 0)
@@ -13890,7 +13890,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 120.65) (xy 132.08 120.65)
+			(xy 109.22 123.19) (xy 114.3 123.19)
 		)
 		(stroke
 			(width 0)
@@ -15300,7 +15300,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 116.84) (xy 54.61 116.84)
+			(xy 31.75 119.38) (xy 36.83 119.38)
 		)
 		(stroke
 			(width 0)
@@ -15310,7 +15310,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 113.03) (xy 132.08 113.03)
+			(xy 109.22 115.57) (xy 114.3 115.57)
 		)
 		(stroke
 			(width 0)
@@ -15480,7 +15480,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 120.65) (xy 93.98 120.65)
+			(xy 71.12 123.19) (xy 76.2 123.19)
 		)
 		(stroke
 			(width 0)
@@ -16040,7 +16040,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 115.57) (xy 49.53 116.84)
+			(xy 31.75 118.11) (xy 31.75 119.38)
 		)
 		(stroke
 			(width 0)
@@ -16120,7 +16120,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 113.03) (xy 93.98 113.03)
+			(xy 71.12 115.57) (xy 76.2 115.57)
 		)
 		(stroke
 			(width 0)
@@ -16230,7 +16230,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 113.03) (xy 73.66 113.03)
+			(xy 60.96 115.57) (xy 55.88 115.57)
 		)
 		(stroke
 			(width 0)
@@ -16410,7 +16410,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 120.65) (xy 111.76 120.65)
+			(xy 99.06 123.19) (xy 93.98 123.19)
 		)
 		(stroke
 			(width 0)
@@ -16420,7 +16420,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 116.84) (xy 64.77 116.84)
+			(xy 41.91 119.38) (xy 46.99 119.38)
 		)
 		(stroke
 			(width 0)
@@ -17549,7 +17549,7 @@
 		(uuid "4ead7ef4-9b84-4aca-962b-b6d2812d64df")
 	)
 	(label "ESP_EN"
-		(at 73.66 113.03 180)
+		(at 55.88 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17629,7 +17629,7 @@
 		(uuid "5d5a9618-efef-48e1-ab2c-379726578894")
 	)
 	(label "ESP_EN"
-		(at 49.53 115.57 180)
+		(at 31.75 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17709,7 +17709,7 @@
 		(uuid "76201e31-2426-479c-9ea9-9df02d425520")
 	)
 	(label "ESP_BOOT"
-		(at 132.08 113.03 0)
+		(at 114.3 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17749,7 +17749,7 @@
 		(uuid "7aa8725d-b368-4106-acae-3071287cb331")
 	)
 	(label "ESP_BOOT"
-		(at 111.76 113.03 180)
+		(at 93.98 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18209,7 +18209,7 @@
 		(uuid "e311a7ef-898c-4d2b-82a6-8485df27ef6e")
 	)
 	(label "ESP_EN"
-		(at 93.98 113.03 0)
+		(at 76.2 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18977,7 +18977,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 57.15 116.84 90)
+		(at 39.37 119.38 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18987,7 +18987,7 @@
 		(dnp no)
 		(uuid "08dd9fde-4ffb-4f2f-96c0-d3f9779da247")
 		(property "Reference" "C29"
-			(at 55.626 118.618 90)
+			(at 37.846 121.158 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18998,7 +18998,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 55.626 114.808 90)
+			(at 37.846 117.348 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19009,7 +19009,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 57.15 116.84 0)
+			(at 39.37 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19020,7 +19020,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C15849.html"
-			(at 57.15 116.84 0)
+			(at 39.37 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19031,7 +19031,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 57.15 116.84 0)
+			(at 39.37 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19042,7 +19042,7 @@
 			)
 		)
 		(property "LCSC" "C15849"
-			(at 57.15 116.84 0)
+			(at 39.37 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21344,7 +21344,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:TS-1187A-B-A-B")
-		(at 83.82 115.57 0)
+		(at 66.04 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21354,7 +21354,7 @@
 		(dnp no)
 		(uuid "1c6b0b99-c4bc-4176-b22a-f3bebb7e3918")
 		(property "Reference" "SW1"
-			(at 83.82 114.3 0)
+			(at 66.04 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21364,7 +21364,7 @@
 			)
 		)
 		(property "Value" "RESET"
-			(at 83.82 118.11 0)
+			(at 66.04 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21374,7 +21374,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C318884_SW-SMD_4P-L5_1-W5_1-P3_70-LS6_5-TL_H1_5"
-			(at 83.82 115.57 0)
+			(at 66.04 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21385,7 +21385,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C318884.html"
-			(at 83.82 115.57 0)
+			(at 66.04 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21396,7 +21396,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 115.57 0)
+			(at 66.04 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21407,7 +21407,7 @@
 			)
 		)
 		(property "LCSC" "C318884"
-			(at 83.82 115.57 0)
+			(at 66.04 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22504,7 +22504,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 93.98 120.65 0)
+		(at 76.2 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22514,7 +22514,7 @@
 		(dnp no)
 		(uuid "2d2b0d77-bdef-4374-998f-ff3f78cb852f")
 		(property "Reference" "#PWR004"
-			(at 99.06 120.65 0)
+			(at 81.28 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22525,7 +22525,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 93.98 125.96 90)
+			(at 76.2 128.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22535,7 +22535,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 120.65 0)
+			(at 76.2 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22546,7 +22546,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 120.65 0)
+			(at 76.2 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22557,7 +22557,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 93.98 120.65 0)
+			(at 76.2 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26828,7 +26828,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:TS-1187A-B-A-B")
-		(at 121.92 115.57 0)
+		(at 104.14 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26838,7 +26838,7 @@
 		(dnp no)
 		(uuid "6d37dafd-0b04-40c2-8a7d-cefc80ce20a2")
 		(property "Reference" "SW2"
-			(at 121.92 114.3 0)
+			(at 104.14 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26848,7 +26848,7 @@
 			)
 		)
 		(property "Value" "BOOT"
-			(at 121.92 118.11 0)
+			(at 104.14 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26858,7 +26858,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C318884_SW-SMD_4P-L5_1-W5_1-P3_70-LS6_5-TL_H1_5"
-			(at 121.92 115.57 0)
+			(at 104.14 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26869,7 +26869,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C318884.html"
-			(at 121.92 115.57 0)
+			(at 104.14 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26880,7 +26880,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 121.92 115.57 0)
+			(at 104.14 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26891,7 +26891,7 @@
 			)
 		)
 		(property "LCSC" "C318884"
-			(at 121.92 115.57 0)
+			(at 104.14 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28352,7 +28352,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 64.77 116.84 0)
+		(at 46.99 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28362,7 +28362,7 @@
 		(dnp no)
 		(uuid "82ec5595-ba63-45ef-8db0-3c7c42ca2726")
 		(property "Reference" "#PWR001"
-			(at 64.77 111.76 0)
+			(at 46.99 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28373,7 +28373,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 64.77 120.65 0)
+			(at 46.99 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28383,7 +28383,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 116.84 0)
+			(at 46.99 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28394,7 +28394,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 116.84 0)
+			(at 46.99 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28405,7 +28405,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 116.84 0)
+			(at 46.99 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28429,7 +28429,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 132.08 120.65 0)
+		(at 114.3 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28439,7 +28439,7 @@
 		(dnp no)
 		(uuid "83fbb48b-85cd-47c3-acd6-afe4d05d0018")
 		(property "Reference" "#PWR006"
-			(at 137.16 120.65 0)
+			(at 119.38 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28450,7 +28450,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 132.08 125.96 90)
+			(at 114.3 128.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28460,7 +28460,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 120.65 0)
+			(at 114.3 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28471,7 +28471,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 120.65 0)
+			(at 114.3 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28482,7 +28482,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 132.08 120.65 0)
+			(at 114.3 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31422,7 +31422,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 111.76 120.65 0)
+		(at 93.98 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31432,7 +31432,7 @@
 		(dnp no)
 		(uuid "a49a471a-3eee-472e-a205-9e43c8291299")
 		(property "Reference" "#PWR005"
-			(at 106.68 120.65 0)
+			(at 88.9 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31443,7 +31443,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 111.76 125.96 90)
+			(at 93.98 128.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31453,7 +31453,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 120.65 0)
+			(at 93.98 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31464,7 +31464,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 120.65 0)
+			(at 93.98 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31475,7 +31475,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 111.76 120.65 0)
+			(at 93.98 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33518,7 +33518,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 73.66 120.65 0)
+		(at 55.88 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33528,7 +33528,7 @@
 		(dnp no)
 		(uuid "cf58c3f6-6612-44a3-8411-fdb4f8aa9622")
 		(property "Reference" "#PWR003"
-			(at 68.58 120.65 0)
+			(at 50.8 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33539,7 +33539,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 73.66 125.96 90)
+			(at 55.88 128.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33549,7 +33549,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.66 120.65 0)
+			(at 55.88 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33560,7 +33560,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 120.65 0)
+			(at 55.88 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33571,7 +33571,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 73.66 120.65 0)
+			(at 55.88 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

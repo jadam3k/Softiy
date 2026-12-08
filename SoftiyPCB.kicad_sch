@@ -29913,7 +29913,7 @@
 		(dnp no)
 		(uuid "46b24be1-627a-4f80-b4b3-53b8131a0737")
 		(property "Reference" "R28"
-			(at 258.191 524.51 90)
+			(at 258.064 524.002 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43047,7 +43047,7 @@
 		(dnp no)
 		(uuid "d9d69dc0-39cd-4e9c-a9fe-856851064c6a")
 		(property "Reference" "R27"
-			(at 258.191 514.35 90)
+			(at 258.064 513.842 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

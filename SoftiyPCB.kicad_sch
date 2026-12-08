@@ -18977,7 +18977,7 @@
 		(dnp no)
 		(uuid "08dd9fde-4ffb-4f2f-96c0-d3f9779da247")
 		(property "Reference" "C29"
-			(at 64.262 117.856 0)
+			(at 64.516 119.888 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18988,7 +18988,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 68.072 117.856 0)
+			(at 64.516 116.078 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28342,7 +28342,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 73.66 118.11 90)
+		(at 73.66 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28352,7 +28352,7 @@
 		(dnp no)
 		(uuid "82ec5595-ba63-45ef-8db0-3c7c42ca2726")
 		(property "Reference" "#PWR001"
-			(at 68.58 118.11 0)
+			(at 73.66 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28363,7 +28363,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 78.97 118.11 90)
+			(at 73.66 123.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

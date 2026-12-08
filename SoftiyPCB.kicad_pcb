@@ -5567,7 +5567,7 @@
 	(footprint "lcsc_footprints:C99782_R0603"
 		(layer "F.Cu")
 		(uuid "25c6f5c9-267f-40df-8b3a-8eac65a98c9a")
-		(at 74.81 285.83 180)
+		(at 211.67 110.17 180)
 		(property "Reference" "R15"
 			(at 0 -4 0)
 			(layer "F.SilkS")
@@ -7882,7 +7882,7 @@
 	(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "3ef7c538-55b8-49f2-9d4b-8c83e9bd2bff")
-		(at 69.5 285.35)
+		(at 206.36 109.69)
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U3"
@@ -10701,7 +10701,7 @@
 	(footprint "lcsc_footprints:C964756_BAT-SMD_BS-06-B4BK006-1"
 		(layer "F.Cu")
 		(uuid "5972dc0b-d959-4a95-b329-14481f00c507")
-		(at 73.79 273.27)
+		(at 210.65 97.61)
 		(property "Reference" "BT1"
 			(at 0 -4.032 0)
 			(layer "F.SilkS")
@@ -20038,7 +20038,7 @@
 	(footprint "lcsc_footprints:C99782_R0603"
 		(layer "F.Cu")
 		(uuid "9ce5ba9e-1126-47b1-99f0-6e48f62ca1b1")
-		(at 74.81 287.35 180)
+		(at 211.67 111.69 180)
 		(property "Reference" "R16"
 			(at 0 -4 0)
 			(layer "F.SilkS")
@@ -26119,7 +26119,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "c810ea5c-53a7-4daa-81fa-9061db8e71d1")
-		(at 74.92 283.34)
+		(at 211.78 107.68)
 		(property "Reference" "C17"
 			(at 0 -4 0)
 			(layer "F.SilkS")
@@ -30181,7 +30181,7 @@
 	(footprint "lcsc_footprints:C32346_FC-135R_L3_2-W1_5"
 		(layer "F.Cu")
 		(uuid "dfe6dafa-8fe8-4008-ae09-811a52d6a7c7")
-		(at 64.33 283.94 90)
+		(at 201.19 108.28 90)
 		(descr "32.768KHz ±20ppm 12.5pF")
 		(property "Reference" "X3"
 			(at 0 -4 90)

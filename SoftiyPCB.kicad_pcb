@@ -32861,10 +32861,11 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "f939d326-9b62-4998-8fa7-71597e9d3c18")
-		(at 339.7 83.11)
+		(at 378.58 81.52)
 		(property "Reference" "C45"
 			(at 0 -4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "4b2f3288-84cd-4f53-9f50-a957edffc98f")
 			(effects
 				(font

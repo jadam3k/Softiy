@@ -371,7 +371,7 @@
 	(footprint "lcsc_footprints:C882506_C1206"
 		(layer "F.Cu")
 		(uuid "019d3053-10a7-41fb-9c81-6d7bf41a9b7a")
-		(at -11.72 142.795)
+		(at -9.8 171)
 		(property "Reference" "C4"
 			(at 0 -4 0)
 			(layer "F.SilkS")

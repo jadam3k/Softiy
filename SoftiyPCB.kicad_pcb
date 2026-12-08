@@ -16510,6 +16510,7 @@
 		(property "Reference" "C46"
 			(at 0 -4 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f0425841-b8af-4f02-b69e-f87d781ff77f")
 			(effects
 				(font

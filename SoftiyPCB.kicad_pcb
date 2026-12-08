@@ -9279,7 +9279,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "552e5db1-a8b5-4840-99f7-14b0629e7185")
-		(at 469 175.37 90)
+		(at 468.68 175.37 90)
 		(property "Reference" "C48"
 			(at 0 -4 90)
 			(layer "F.SilkS")

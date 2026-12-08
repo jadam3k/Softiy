@@ -15420,7 +15420,7 @@
 		(uuid "80cb4af9-57e1-4710-9980-83c9e8dbf6fb")
 	)
 	(junction
-		(at 88.9 558.8)
+		(at 93.98 558.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "82976fbd-a2bd-40b7-b114-5930cfd7fdd4")
@@ -15839,7 +15839,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 565.15) (xy 88.9 567.69)
+			(xy 93.98 565.15) (xy 93.98 567.69)
 		)
 		(stroke
 			(width 0)
@@ -16509,7 +16509,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 546.1) (xy 88.9 558.8)
+			(xy 93.98 546.1) (xy 93.98 558.8)
 		)
 		(stroke
 			(width 0)
@@ -16679,7 +16679,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 558.8) (xy 99.06 558.8)
+			(xy 93.98 558.8) (xy 99.06 558.8)
 		)
 		(stroke
 			(width 0)
@@ -18369,7 +18369,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 558.8) (xy 88.9 560.07)
+			(xy 93.98 558.8) (xy 93.98 560.07)
 		)
 		(stroke
 			(width 0)
@@ -19409,7 +19409,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 546.1) (xy 88.9 546.1)
+			(xy 123.19 546.1) (xy 93.98 546.1)
 		)
 		(stroke
 			(width 0)
@@ -20379,7 +20379,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 567.69) (xy 102.87 567.69)
+			(xy 93.98 567.69) (xy 102.87 567.69)
 		)
 		(stroke
 			(width 0)
@@ -37723,7 +37723,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 88.9 562.61 0)
+		(at 93.98 562.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37733,7 +37733,7 @@
 		(dnp no)
 		(uuid "9b0127f5-d0b4-4458-ba68-859df8f7eb5f")
 		(property "Reference" "C57"
-			(at 89.154 560.832 0)
+			(at 99.314 560.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37744,7 +37744,7 @@
 			)
 		)
 		(property "Value" "18pF"
-			(at 89.154 564.642 0)
+			(at 99.314 564.642 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37755,7 +37755,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 88.9 562.61 0)
+			(at 93.98 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37766,7 +37766,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4eca2bb4b507f1633db47e922d632b95.pdf?productCode=C107040"
-			(at 88.9 562.61 0)
+			(at 93.98 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37777,7 +37777,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 562.61 0)
+			(at 93.98 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37788,7 +37788,7 @@
 			)
 		)
 		(property "LCSC" "C107040"
-			(at 88.9 562.61 0)
+			(at 93.98 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37799,7 +37799,7 @@
 			)
 		)
 		(property "MPN" "CC0603JRNPO9BN180"
-			(at 88.9 562.61 0)
+			(at 93.98 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

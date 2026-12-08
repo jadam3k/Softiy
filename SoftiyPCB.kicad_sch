@@ -29156,7 +29156,7 @@
 		(dnp no)
 		(uuid "3bf85a9c-a366-455b-814c-462497e41278")
 		(property "Reference" "R19"
-			(at 108.331 539.75 90)
+			(at 105.41 540.004 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32277,7 +32277,7 @@
 		(dnp no)
 		(uuid "6533f933-16d5-49e9-891d-1582d373798c")
 		(property "Reference" "R33"
-			(at 104.521 527.05 90)
+			(at 105.41 526.542 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

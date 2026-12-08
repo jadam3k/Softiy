@@ -15258,7 +15258,7 @@
 		(uuid "3d7d6ad1-12c6-4e71-9ec7-77c02d9420a2")
 	)
 	(junction
-		(at 102.87 577.85)
+		(at 102.87 567.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3f27756c-b4c4-4447-85ba-7b8d1733e4a2")
@@ -15829,7 +15829,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 577.85) (xy 102.87 579.12)
+			(xy 102.87 567.69) (xy 102.87 568.96)
 		)
 		(stroke
 			(width 0)
@@ -15839,7 +15839,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 572.77) (xy 88.9 577.85)
+			(xy 88.9 565.15) (xy 88.9 567.69)
 		)
 		(stroke
 			(width 0)
@@ -16259,7 +16259,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 563.88) (xy 102.87 577.85)
+			(xy 102.87 563.88) (xy 102.87 567.69)
 		)
 		(stroke
 			(width 0)
@@ -17129,7 +17129,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 577.85) (xy 113.03 577.85)
+			(xy 102.87 567.69) (xy 113.03 567.69)
 		)
 		(stroke
 			(width 0)
@@ -17759,7 +17759,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 577.85) (xy 113.03 572.77)
+			(xy 113.03 567.69) (xy 113.03 565.15)
 		)
 		(stroke
 			(width 0)
@@ -17809,7 +17809,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 558.8) (xy 113.03 567.69)
+			(xy 113.03 558.8) (xy 113.03 560.07)
 		)
 		(stroke
 			(width 0)
@@ -18369,7 +18369,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 558.8) (xy 88.9 567.69)
+			(xy 88.9 558.8) (xy 88.9 560.07)
 		)
 		(stroke
 			(width 0)
@@ -20379,7 +20379,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 577.85) (xy 102.87 577.85)
+			(xy 88.9 567.69) (xy 102.87 567.69)
 		)
 		(stroke
 			(width 0)
@@ -37723,7 +37723,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 88.9 570.23 0)
+		(at 88.9 562.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37733,7 +37733,7 @@
 		(dnp no)
 		(uuid "9b0127f5-d0b4-4458-ba68-859df8f7eb5f")
 		(property "Reference" "C57"
-			(at 89.154 568.452 0)
+			(at 89.154 560.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37744,7 +37744,7 @@
 			)
 		)
 		(property "Value" "18pF"
-			(at 89.154 572.262 0)
+			(at 89.154 564.642 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37755,7 +37755,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 88.9 570.23 0)
+			(at 88.9 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37766,7 +37766,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4eca2bb4b507f1633db47e922d632b95.pdf?productCode=C107040"
-			(at 88.9 570.23 0)
+			(at 88.9 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37777,7 +37777,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 570.23 0)
+			(at 88.9 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37788,7 +37788,7 @@
 			)
 		)
 		(property "LCSC" "C107040"
-			(at 88.9 570.23 0)
+			(at 88.9 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37799,7 +37799,7 @@
 			)
 		)
 		(property "MPN" "CC0603JRNPO9BN180"
-			(at 88.9 570.23 0)
+			(at 88.9 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37904,7 +37904,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 102.87 579.12 0)
+		(at 102.87 568.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37914,7 +37914,7 @@
 		(dnp no)
 		(uuid "9d2f06a3-8419-4bef-8d5b-aebd39b01036")
 		(property "Reference" "#PWR419"
-			(at 102.87 585.47 0)
+			(at 102.87 575.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37925,7 +37925,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 102.87 582.93 0)
+			(at 102.87 572.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37935,7 +37935,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 102.87 579.12 0)
+			(at 102.87 568.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37946,7 +37946,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 579.12 0)
+			(at 102.87 568.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37957,7 +37957,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 102.87 579.12 0)
+			(at 102.87 568.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41801,7 +41801,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 113.03 570.23 0)
+		(at 113.03 562.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -41811,7 +41811,7 @@
 		(dnp no)
 		(uuid "cf41fb80-dd78-4b31-bc0e-6de2c305b8fe")
 		(property "Reference" "C58"
-			(at 113.284 568.452 0)
+			(at 113.284 560.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41822,7 +41822,7 @@
 			)
 		)
 		(property "Value" "18pF"
-			(at 113.284 572.262 0)
+			(at 113.284 564.642 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41833,7 +41833,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 113.03 570.23 0)
+			(at 113.03 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41844,7 +41844,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4eca2bb4b507f1633db47e922d632b95.pdf?productCode=C107040"
-			(at 113.03 570.23 0)
+			(at 113.03 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41855,7 +41855,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 113.03 570.23 0)
+			(at 113.03 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41866,7 +41866,7 @@
 			)
 		)
 		(property "LCSC" "C107040"
-			(at 113.03 570.23 0)
+			(at 113.03 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41877,7 +41877,7 @@
 			)
 		)
 		(property "MPN" "CC0603JRNPO9BN180"
-			(at 113.03 570.23 0)
+			(at 113.03 562.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

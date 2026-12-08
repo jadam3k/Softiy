@@ -25860,6 +25860,7 @@
 		(property "Reference" "D6"
 			(at 0 -4.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "7a5cddfc-3613-4f98-bfcd-c3d810a9e821")
 			(effects
 				(font

@@ -15252,7 +15252,7 @@
 		(uuid "38be6c9d-761b-4f6c-a56b-7557375187de")
 	)
 	(junction
-		(at 120.65 480.06)
+		(at 124.46 480.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3d7d6ad1-12c6-4e71-9ec7-77c02d9420a2")
@@ -15348,7 +15348,7 @@
 		(uuid "60d6bab3-0511-4d00-b9a3-27aa55c656e8")
 	)
 	(junction
-		(at 120.65 468.63)
+		(at 124.46 468.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "658dbbc9-1886-43df-8c29-05436db6169e")
@@ -16449,7 +16449,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 468.63) (xy 140.97 468.63)
+			(xy 124.46 468.63) (xy 140.97 468.63)
 		)
 		(stroke
 			(width 0)
@@ -16709,7 +16709,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 468.63) (xy 120.65 468.63)
+			(xy 116.84 468.63) (xy 124.46 468.63)
 		)
 		(stroke
 			(width 0)
@@ -16919,7 +16919,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 472.44) (xy 113.03 468.63)
+			(xy 116.84 472.44) (xy 116.84 468.63)
 		)
 		(stroke
 			(width 0)
@@ -17349,7 +17349,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 463.55) (xy 120.65 468.63)
+			(xy 124.46 466.09) (xy 124.46 468.63)
 		)
 		(stroke
 			(width 0)
@@ -17519,7 +17519,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 468.63) (xy 120.65 472.44)
+			(xy 124.46 468.63) (xy 124.46 472.44)
 		)
 		(stroke
 			(width 0)
@@ -18849,7 +18849,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 480.06) (xy 120.65 480.06)
+			(xy 116.84 480.06) (xy 124.46 480.06)
 		)
 		(stroke
 			(width 0)
@@ -19279,7 +19279,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 477.52) (xy 120.65 481.33)
+			(xy 124.46 477.52) (xy 124.46 481.33)
 		)
 		(stroke
 			(width 0)
@@ -21279,7 +21279,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 477.52) (xy 113.03 480.06)
+			(xy 116.84 477.52) (xy 116.84 480.06)
 		)
 		(stroke
 			(width 0)
@@ -24531,7 +24531,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 120.65 474.98 0)
+		(at 124.46 474.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24541,7 +24541,7 @@
 		(dnp no)
 		(uuid "0b1fe157-3900-4aa0-b162-5395d75d2c80")
 		(property "Reference" "C60"
-			(at 120.904 473.202 0)
+			(at 124.714 473.202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24552,7 +24552,7 @@
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 120.904 477.012 0)
+			(at 124.714 477.012 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24563,7 +24563,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 120.65 474.98 0)
+			(at 124.46 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24574,7 +24574,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0515d03b3b14483ea0d1d644694ce6a3.pdf?productCode=C126591"
-			(at 120.65 474.98 0)
+			(at 124.46 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24585,7 +24585,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 120.65 474.98 0)
+			(at 124.46 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24596,7 +24596,7 @@
 			)
 		)
 		(property "LCSC" "C126591"
-			(at 120.65 474.98 0)
+			(at 124.46 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24607,7 +24607,7 @@
 			)
 		)
 		(property "MPN" "GCM21BR71E225KA73L"
-			(at 120.65 474.98 0)
+			(at 124.46 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28537,7 +28537,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 120.65 481.33 0)
+		(at 124.46 481.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28547,7 +28547,7 @@
 		(dnp no)
 		(uuid "3605cdd3-0ab6-4291-bd0c-f9168bc08baa")
 		(property "Reference" "#PWR406"
-			(at 120.65 487.68 0)
+			(at 124.46 487.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28558,7 +28558,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 485.14 0)
+			(at 124.46 485.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28568,7 +28568,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 481.33 0)
+			(at 124.46 481.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28579,7 +28579,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 481.33 0)
+			(at 124.46 481.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28590,7 +28590,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 120.65 481.33 0)
+			(at 124.46 481.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37128,7 +37128,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 120.65 463.55 0)
+		(at 124.46 466.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37138,7 +37138,7 @@
 		(dnp no)
 		(uuid "97eeadbf-1a77-4dd5-b920-29513143b4fa")
 		(property "Reference" "#FLG400"
-			(at 120.65 461.645 0)
+			(at 124.46 464.185 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37149,7 +37149,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 120.65 459.74 0)
+			(at 124.46 462.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37159,7 +37159,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 463.55 0)
+			(at 124.46 466.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37170,7 +37170,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 463.55 0)
+			(at 124.46 466.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37181,7 +37181,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 120.65 463.55 0)
+			(at 124.46 466.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40517,7 +40517,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 113.03 474.98 0)
+		(at 116.84 474.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40527,7 +40527,7 @@
 		(dnp no)
 		(uuid "c035039e-3364-4bad-bb1e-b6b5a74a49db")
 		(property "Reference" "C59"
-			(at 113.284 473.202 0)
+			(at 117.094 473.202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40538,7 +40538,7 @@
 			)
 		)
 		(property "Value" "470pF"
-			(at 113.284 477.012 0)
+			(at 117.094 477.012 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40549,7 +40549,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 113.03 474.98 0)
+			(at 116.84 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40560,7 +40560,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C27694"
-			(at 113.03 474.98 0)
+			(at 116.84 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40571,7 +40571,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 113.03 474.98 0)
+			(at 116.84 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40582,7 +40582,7 @@
 			)
 		)
 		(property "LCSC" "C27694"
-			(at 113.03 474.98 0)
+			(at 116.84 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40593,7 +40593,7 @@
 			)
 		)
 		(property "MPN" "CL10C471JB8NNNC"
-			(at 113.03 474.98 0)
+			(at 116.84 474.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -15049,7 +15049,7 @@
 	)
 	(text "Ethernet 10/100"
 		(exclude_from_sim no)
-		(at 272.542 262.636 0)
+		(at 279.654 283.464 0)
 		(effects
 			(font
 				(size 1.8 1.8)

@@ -12623,6 +12623,12 @@
 		(uuid "e7d3fd90-b543-43f1-9286-78e7412fa604")
 	)
 	(junction
+		(at 189.23 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e946bad0-a1a3-410b-9c94-84aed7f216d7")
+	)
+	(junction
 		(at 289.56 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13095,6 +13101,16 @@
 			(type default)
 		)
 		(uuid "1773dbf2-d8d0-463d-bdcf-d0dde8720ded")
+	)
+	(wire
+		(pts
+			(xy 189.23 172.72) (xy 187.96 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19a7ffc5-b962-4234-88d1-18bee3a2ef3d")
 	)
 	(wire
 		(pts
@@ -14598,7 +14614,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 172.72) (xy 187.96 172.72)
+			(xy 199.39 172.72) (xy 189.23 172.72)
 		)
 		(stroke
 			(width 0)
@@ -16058,7 +16074,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 168.91) (xy 189.23 173.99)
+			(xy 189.23 168.91) (xy 189.23 172.72)
 		)
 		(stroke
 			(width 0)
@@ -16588,7 +16604,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 170.18) (xy 182.88 170.18)
+			(xy 177.8 170.18) (xy 179.07 170.18)
 		)
 		(stroke
 			(width 0)
@@ -17337,7 +17353,7 @@
 		(uuid "27c4592d-98f5-4803-95fc-57ec98a036bf")
 	)
 	(label "ESP_EN"
-		(at 182.88 170.18 0)
+		(at 179.07 170.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17497,12 +17513,12 @@
 		(uuid "47514b0f-e437-4c6b-8a8d-de015be92019")
 	)
 	(label "ESP_EN"
-		(at 189.23 173.99 270)
+		(at 189.23 172.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "4a0480b9-d1b0-417f-b44a-449fc6aa15fe")
 	)

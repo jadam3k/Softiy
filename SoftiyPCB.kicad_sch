@@ -15338,7 +15338,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 276.86) (xy 201.93 281.94)
+			(xy 195.58 269.24) (xy 195.58 274.32)
 		)
 		(stroke
 			(width 0)
@@ -15748,7 +15748,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 271.78) (xy 201.93 266.7)
+			(xy 195.58 264.16) (xy 195.58 259.08)
 		)
 		(stroke
 			(width 0)
@@ -25101,7 +25101,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 201.93 281.94 0)
+		(at 195.58 274.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25111,7 +25111,7 @@
 		(dnp no)
 		(uuid "5878c0ba-febe-4a75-8644-3b464b4efcd1")
 		(property "Reference" "#PWR120"
-			(at 201.93 276.86 0)
+			(at 195.58 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25122,7 +25122,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 201.93 287.25 90)
+			(at 195.58 279.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25132,7 +25132,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 201.93 281.94 0)
+			(at 195.58 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25143,7 +25143,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 281.94 0)
+			(at 195.58 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25154,7 +25154,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 201.93 281.94 0)
+			(at 195.58 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30089,7 +30089,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 201.93 274.32 0)
+		(at 195.58 266.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30099,7 +30099,7 @@
 		(dnp no)
 		(uuid "94655a50-2c5d-4928-8a88-d2ca2d5004ea")
 		(property "Reference" "C51"
-			(at 202.184 272.542 0)
+			(at 195.834 264.922 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30110,7 +30110,7 @@
 			)
 		)
 		(property "Value" "18pF"
-			(at 202.184 276.352 0)
+			(at 195.834 268.732 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30121,7 +30121,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 201.93 274.32 0)
+			(at 195.58 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30132,7 +30132,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C107040.html"
-			(at 201.93 274.32 0)
+			(at 195.58 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30143,7 +30143,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 201.93 274.32 0)
+			(at 195.58 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30154,7 +30154,7 @@
 			)
 		)
 		(property "LCSC" "C107040"
-			(at 201.93 274.32 0)
+			(at 195.58 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -1508,6 +1508,7 @@
 		(property "Reference" "FB1"
 			(at 0 -1.55 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "765c7390-f5dd-4b3a-a9c8-6801ef22af24")
 			(effects
 				(font
@@ -33058,6 +33059,7 @@
 		(property "Reference" "C15"
 			(at 0 -1.85 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "07bc260c-3a1f-47a4-a5c1-6edb26765692")
 			(effects
 				(font

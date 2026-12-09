@@ -37837,7 +37837,7 @@
 	)
 	(via
 		(at 36.91 73.48)
-		(size 0.9)
+		(size 1.2)
 		(drill 0.6)
 		(layers "F.Cu" "B.Cu")
 		(net "/ETH_SHIELD")

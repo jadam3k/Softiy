@@ -90,7 +90,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "009d88de-9956-4093-9cb4-e44aa3fdf378")
-		(at 101.87 255.04)
+		(at 169.83 87.56)
 		(property "Reference" "C61"
 			(at 0 -4 0)
 			(layer "F.SilkS")
@@ -13066,7 +13066,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "672ec06c-4042-470f-a7e6-f52be86016b1")
-		(at 98.0725 258.66 180)
+		(at 166.0325 91.18 180)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U11"
@@ -13745,7 +13745,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "68676891-ce14-41a5-8915-a10189261967")
-		(at 108.53 258.56 -90)
+		(at 176.49 91.08 -90)
 		(property "Reference" "C60"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -19051,7 +19051,7 @@
 	(footprint "lcsc_footprints:C132550_SOIC-8_L4_9-W3_9-P1_27-LS6_0-BL"
 		(layer "F.Cu")
 		(uuid "92fc879e-46c1-4c88-a41c-887ee9e3c063")
-		(at 103.81 258.56 90)
+		(at 171.77 91.08 90)
 		(property "Reference" "U10"
 			(at 0 -6.6 90)
 			(layer "F.SilkS")
@@ -20539,7 +20539,7 @@
 	(footprint "lcsc_footprints:C474953_CONN-TH_3P-P5_08_KF128-5_08-3P"
 		(layer "F.Cu")
 		(uuid "a05ad67c-07b7-476c-bbcc-d13356d2dd13")
-		(at 87.95 256.08 90)
+		(at 155.91 88.6 90)
 		(property "Reference" "J4"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -29504,7 +29504,7 @@
 	(footprint "lcsc_footprints:C114928_R1206"
 		(layer "F.Cu")
 		(uuid "dd1fe7ea-933c-4eb4-a89b-0b5dee806c78")
-		(at 94.65 258.72 -90)
+		(at 162.61 91.24 -90)
 		(property "Reference" "R33"
 			(at 0 -4 90)
 			(layer "F.SilkS")

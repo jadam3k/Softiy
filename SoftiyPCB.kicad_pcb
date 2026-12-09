@@ -4840,7 +4840,7 @@
 	(footprint "lcsc_footprints:C882506_C1206"
 		(layer "F.Cu")
 		(uuid "20ed2fcf-2573-46c9-9f3e-ccb122609653")
-		(at 38.64 59.73 90)
+		(at 38.9 59.68 90)
 		(property "Reference" "C49"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -16156,7 +16156,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "7bfae4f7-1ac6-4472-9c93-65ddddd7f84a")
-		(at 40.85 59.74 90)
+		(at 41.11 59.69 90)
 		(property "Reference" "C46"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -27504,7 +27504,7 @@
 	(footprint "lcsc_footprints:C474953_CONN-TH_3P-P5_08_KF128-5_08-3P"
 		(layer "F.Cu")
 		(uuid "cf2a9284-57a0-4845-96ed-7020fdf1f16f")
-		(at 29.46 64.96 90)
+		(at 29.62 64.87 90)
 		(property "Reference" "J5"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -29038,7 +29038,7 @@
 	(footprint "lcsc_footprints:C76811_L0805"
 		(layer "F.Cu")
 		(uuid "d7f5ee23-12e9-429e-ac0e-18e72af553ef")
-		(at 36.15 59.16 -90)
+		(at 36.41 59.11 -90)
 		(descr "2kΩ ±25% @100MHz")
 		(property "Reference" "L3"
 			(at 0.16 -7.81 90)

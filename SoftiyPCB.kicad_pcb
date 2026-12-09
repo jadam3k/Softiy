@@ -37220,14 +37220,6 @@
 		(uuid "e04fb229-c815-4ae3-b530-b51fd6213507")
 	)
 	(segment
-		(start 42.32 67.14)
-		(end 40.97 68.49)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "/GND_RS485_1")
-		(uuid "17ed6da3-0c90-4b91-99d4-7b72abe59ed0")
-	)
-	(segment
 		(start 36.58 64.02)
 		(end 36.51 63.95)
 		(width 0.5)
@@ -37244,12 +37236,20 @@
 		(uuid "394de55a-8343-4166-ae41-8b7db75ca53c")
 	)
 	(segment
-		(start 43.29 67.14)
-		(end 42.32 67.14)
+		(start 42.95 67.14)
+		(end 41.6 68.49)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/GND_RS485_1")
-		(uuid "5d452c28-0777-4932-a3e1-a0f16db80f9e")
+		(uuid "4bb57d59-7887-46ed-87fc-e7b58ef11ed3")
+	)
+	(segment
+		(start 43.29 67.14)
+		(end 42.95 67.14)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/GND_RS485_1")
+		(uuid "634e4c60-2d3e-4917-9ab1-8c834b077094")
 	)
 	(segment
 		(start 45.23 62.05)
@@ -37298,6 +37298,14 @@
 		(layer "F.Cu")
 		(net "/GND_RS485_1")
 		(uuid "e63519bf-d62d-450e-8fa8-a497c0dfefe2")
+	)
+	(segment
+		(start 41.6 68.49)
+		(end 40.97 68.49)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/GND_RS485_1")
+		(uuid "f89252a4-ccbf-4232-881f-1aba8cf0944e")
 	)
 	(segment
 		(start 43.29 62.05)

@@ -34012,6 +34012,14 @@
 		(uuid "0d87351d-2193-4679-a7f2-caabc297e50c")
 	)
 	(segment
+		(start 28.9 73.2)
+		(end 29.075 73.375)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "13cccec0-9a02-44a6-9cfa-90b1930590b8")
+	)
+	(segment
 		(start 70.375 89.025)
 		(end 70.89 88.51)
 		(width 0.2)
@@ -34124,6 +34132,14 @@
 		(uuid "7f6c33bd-f6b5-45f2-bc16-ac986ed1d83b")
 	)
 	(segment
+		(start 28.65 73.2)
+		(end 28.9 73.2)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "82ce1fe8-e505-4d2d-99a8-5f801f23db4e")
+	)
+	(segment
 		(start 67.75 88.17)
 		(end 67.63 88.29)
 		(width 0.2)
@@ -34146,6 +34162,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "93139e31-5f0f-4e51-8246-89d71d0f9b2e")
+	)
+	(segment
+		(start 29.075 73.375)
+		(end 30.475 73.375)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "a2688578-12f8-457d-a6aa-3b689e549362")
 	)
 	(segment
 		(start 49.71 92.865)
@@ -34330,6 +34354,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "6f078e7d-d4e5-46c2-a5a7-a1a51038ecb4")
+	)
+	(via
+		(at 28.65 73.2)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "92b1087e-f961-46a3-a661-77659d8caadb")
 	)
 	(via
 		(at 60.93 85.74)

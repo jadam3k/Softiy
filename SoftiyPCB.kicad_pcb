@@ -33846,6 +33846,14 @@
 		(uuid "3deee378-2eff-4c27-8974-20fbc705ea6e")
 	)
 	(segment
+		(start 89.25 70.62)
+		(end 90.71 70.62)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "422793f3-b1d4-449b-8064-2d0a555fd37d")
+	)
+	(segment
 		(start 52.805 65.815)
 		(end 52.75 65.87)
 		(width 0.2)
@@ -34132,6 +34140,14 @@
 		(layer "F.Cu")
 		(net "+3.3V")
 		(uuid "f5b880ac-9bdb-412a-9d30-a3b610f7737c")
+	)
+	(segment
+		(start 90.71 70.62)
+		(end 91.4 69.93)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "fb1b78be-d99a-4143-af17-1628c6f350ad")
 	)
 	(via
 		(at 68.53 75.15)
@@ -37237,6 +37253,14 @@
 	)
 	(segment
 		(start 89.25 71.12)
+		(end 93.29 71.12)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "08c8faac-e105-42bd-939e-cb800b810fac")
+	)
+	(segment
+		(start 89.25 71.12)
 		(end 88.6 71.77)
 		(width 0.2)
 		(layer "F.Cu")
@@ -37258,6 +37282,14 @@
 		(layer "F.Cu")
 		(net "+5V")
 		(uuid "d8dd6405-929f-49d6-aa00-2cb1d61ae3f0")
+	)
+	(segment
+		(start 93.29 71.12)
+		(end 94.32 72.15)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "ea6bdf40-c170-4311-ac3c-afbbf07afb66")
 	)
 	(segment
 		(start 87.6 72.61)

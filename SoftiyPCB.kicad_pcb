@@ -94,6 +94,7 @@
 		(property "Reference" "C61"
 			(at 0 -4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ce846ae4-4419-46af-8442-6a825f621878")
 			(effects
 				(font
@@ -13071,6 +13072,7 @@
 		(property "Reference" "U11"
 			(at 0 -2.4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "c35c2912-cd67-4b5b-9156-15409cbcb02c")
 			(effects
 				(font
@@ -13743,10 +13745,11 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "68676891-ce14-41a5-8915-a10189261967")
-		(at 96.648694 282.955)
+		(at 108.53 258.56 -90)
 		(property "Reference" "C60"
-			(at 0 -4 0)
+			(at 0 -4 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "4981a4c1-2796-4c8f-922a-3123c80493d6")
 			(effects
 				(font
@@ -13756,7 +13759,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 4 0)
+			(at 0 4 90)
 			(layer "F.Fab")
 			(uuid "ed1dc3d0-4e12-470d-888b-2117ce8b35a1")
 			(effects
@@ -13767,7 +13770,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811011224_Taiyo-Yuden-HMK107B7104KAHT_C268011.pdf"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e3822f24-8900-4fc2-b4cf-ea7ee3836601")
@@ -13778,7 +13781,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "567e9cc4-62c2-4dd7-8081-f50610250ddc")
@@ -13789,7 +13792,7 @@
 			)
 		)
 		(property "LCSC" "C268011"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13802,7 +13805,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN(太诱)"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13827,26 +13830,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.39 0.4)
-			(end -1.39 -0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "3c5a369e-c0c9-4660-b54c-5862b2bd8e9d")
-		)
-		(fp_line
-			(start -0.28 -0.71)
-			(end -1.08 -0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "ead96f7f-2593-4ddf-b37d-76791c704990")
-		)
-		(fp_line
 			(start -0.28 0.71)
 			(end -1.08 0.71)
 			(stroke
@@ -13855,16 +13838,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "d052a4b7-7bc3-4701-b36a-1f2d9729ad17")
-		)
-		(fp_line
-			(start 0.28 -0.71)
-			(end 1.08 -0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "5c5ab96a-b4aa-4d4f-8d2d-4fc4871c34f9")
 		)
 		(fp_line
 			(start 0.28 0.71)
@@ -13877,6 +13850,16 @@
 			(uuid "9630381d-8ddb-4990-92bd-9a6cff33abd4")
 		)
 		(fp_line
+			(start -1.39 0.4)
+			(end -1.39 -0.4)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3c5a369e-c0c9-4660-b54c-5862b2bd8e9d")
+		)
+		(fp_line
 			(start 1.39 -0.4)
 			(end 1.39 0.4)
 			(stroke
@@ -13886,16 +13869,25 @@
 			(layer "F.SilkS")
 			(uuid "2137a448-9789-490d-8853-715928a711de")
 		)
-		(fp_arc
-			(start -1.39 -0.4)
-			(mid -1.299203 -0.619203)
+		(fp_line
+			(start -0.28 -0.71)
 			(end -1.08 -0.71)
 			(stroke
 				(width 0.25)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "eeea925c-2670-4fb7-b6f7-870ddb1e8760")
+			(uuid "ead96f7f-2593-4ddf-b37d-76791c704990")
+		)
+		(fp_line
+			(start 0.28 -0.71)
+			(end 1.08 -0.71)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5c5ab96a-b4aa-4d4f-8d2d-4fc4871c34f9")
 		)
 		(fp_arc
 			(start -1.08 0.71)
@@ -13909,17 +13901,6 @@
 			(uuid "f1ec85e9-f737-4669-8e6b-73ec6de86ccf")
 		)
 		(fp_arc
-			(start 1.08 -0.71)
-			(mid 1.299203 -0.619203)
-			(end 1.39 -0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "3c7ccd5b-728b-4a7c-83a4-7af578d64cf4")
-		)
-		(fp_arc
 			(start 1.39 0.4)
 			(mid 1.299203 0.619203)
 			(end 1.08 0.71)
@@ -13929,6 +13910,28 @@
 			)
 			(layer "F.SilkS")
 			(uuid "b7e90ebd-bb32-40a7-858b-4545b056d6fc")
+		)
+		(fp_arc
+			(start -1.39 -0.4)
+			(mid -1.299203 -0.619203)
+			(end -1.08 -0.71)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "eeea925c-2670-4fb7-b6f7-870ddb1e8760")
+		)
+		(fp_arc
+			(start 1.08 -0.71)
+			(mid 1.299203 -0.619203)
+			(end 1.39 -0.4)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3c7ccd5b-728b-4a7c-83a4-7af578d64cf4")
 		)
 		(fp_circle
 			(center -0.8 0.4)
@@ -13942,16 +13945,6 @@
 			(uuid "f372eba1-b81b-4a4a-bbc6-d980c7034667")
 		)
 		(fp_line
-			(start -0.8 -0.4)
-			(end 0.8 -0.4)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "ae08157e-df2d-480a-a640-6101b3c6f817")
-		)
-		(fp_line
 			(start -0.8 0.4)
 			(end -0.8 -0.4)
 			(stroke
@@ -13960,16 +13953,6 @@
 			)
 			(layer "F.CrtYd")
 			(uuid "ddd433d1-6c85-4950-bbf9-7eb42ad1459f")
-		)
-		(fp_line
-			(start 0.8 -0.4)
-			(end 0.8 0.4)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "26829558-80f2-45e7-8cc1-cbe8ae483cf8")
 		)
 		(fp_line
 			(start 0.8 0.4)
@@ -13981,8 +13964,28 @@
 			(layer "F.CrtYd")
 			(uuid "e421b617-7f0f-49e3-9f2a-6f5850813b2f")
 		)
+		(fp_line
+			(start -0.8 -0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ae08157e-df2d-480a-a640-6101b3c6f817")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "26829558-80f2-45e7-8cc1-cbe8ae483cf8")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "510dd457-40ee-4d5c-a8ad-1ae08b8310f9")
 			(effects
@@ -13993,7 +13996,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.7 0)
+			(at -0.7 0 270)
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+5V")
@@ -14001,7 +14004,7 @@
 			(uuid "646aa267-f99d-48e6-b9e7-a3efa079a55c")
 		)
 		(pad "2" smd rect
-			(at 0.7 0)
+			(at 0.7 0 270)
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -19052,6 +19055,7 @@
 		(property "Reference" "U10"
 			(at 0 -6.6 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "dee4f471-e8af-4aff-b3ab-d18f12eee992")
 			(effects
 				(font

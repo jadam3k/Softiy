@@ -37166,7 +37166,7 @@
 	(segment
 		(start 48.145 74.14)
 		(end 38.39 74.14)
-		(width 0.2)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "Net-(J3-Pad9)")
 		(uuid "04064794-c031-4cbd-9e9b-e7a2452f4e13")
@@ -37174,7 +37174,7 @@
 	(segment
 		(start 34.995 77.535)
 		(end 32.49 77.535)
-		(width 0.2)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "Net-(J3-Pad9)")
 		(uuid "3403a0a6-7c1f-4483-a95b-1bfb5aa4e76e")
@@ -37182,7 +37182,7 @@
 	(segment
 		(start 38.39 74.14)
 		(end 34.995 77.535)
-		(width 0.2)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "Net-(J3-Pad9)")
 		(uuid "90d444b5-15fd-42fc-8dd8-686c233f49a8")
@@ -37190,7 +37190,7 @@
 	(segment
 		(start 49.72 75.715)
 		(end 48.145 74.14)
-		(width 0.2)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "Net-(J3-Pad9)")
 		(uuid "b594ca0a-0c6e-480a-b64b-44759751388f")

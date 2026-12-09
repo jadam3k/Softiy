@@ -15353,7 +15353,7 @@
 	(footprint "lcsc_footprints:C1613_C0603"
 		(layer "F.Cu")
 		(uuid "76a82023-665c-413d-891e-8b73788bdf92")
-		(at 91.7 73.79)
+		(at 91.46 73.4)
 		(descr "3.3nF (332) ±10% 50V")
 		(property "Reference" "C59"
 			(at 0 -4 0)

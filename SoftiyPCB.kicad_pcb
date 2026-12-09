@@ -2132,7 +2132,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "193928d7-50d3-4f02-877d-51e847f609d5")
-		(at 33.01 24.74 90)
+		(at 100.83 60.41 90)
 		(property "Reference" "C5"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -2587,7 +2587,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "1d76d9ba-5305-4bda-b844-bb969c3eb483")
-		(at 32.47 28.69 180)
+		(at 100.29 64.36 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C1"
@@ -4602,7 +4602,7 @@
 	(footprint "lcsc_footprints:C844918_R0603"
 		(layer "F.Cu")
 		(uuid "207b94d2-f72c-4093-8d43-59a103ecf7e2")
-		(at 32.435 27.09)
+		(at 100.255 62.76)
 		(property "Reference" "R10"
 			(at 0 -4 0)
 			(layer "F.SilkS")
@@ -6875,7 +6875,7 @@
 	(footprint "lcsc_footprints:C318884_SW-SMD_4P-L5_1-W5_1-P3_70-LS6_5-TL_H1_5"
 		(layer "F.Cu")
 		(uuid "385b4bbe-8596-48d1-a1b9-50e8ad3ccff0")
-		(at 46.14 48.3 90)
+		(at 113.96 83.97 90)
 		(property "Reference" "SW2"
 			(at 0 -5.85 90)
 			(layer "F.SilkS")
@@ -17322,7 +17322,7 @@
 	(footprint "lcsc_footprints:C318884_SW-SMD_4P-L5_1-W5_1-P3_70-LS6_5-TL_H1_5"
 		(layer "F.Cu")
 		(uuid "898e5650-a53f-416b-aa7f-aabda53a1e99")
-		(at 39.79 48.3 90)
+		(at 107.61 83.97 90)
 		(property "Reference" "SW1"
 			(at 0 -5.85 90)
 			(layer "F.SilkS")
@@ -17717,7 +17717,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "89c63bc8-6791-4c30-82ec-12011ff351d7")
-		(at 56.43 28.41)
+		(at 124.25 64.08)
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
 		(property "Reference" "J1"
@@ -23161,7 +23161,7 @@
 	(footprint "lcsc_footprints:C882506_C1206"
 		(layer "F.Cu")
 		(uuid "bab2e82d-03fc-499c-a062-42f8d50f3f8c")
-		(at 29.65 25.23 90)
+		(at 97.47 60.9 90)
 		(property "Reference" "C7"
 			(at 0 -4 90)
 			(layer "F.SilkS")
@@ -24014,7 +24014,7 @@
 	(footprint "lcsc_footprints:C2980297_WIRELM-SMD_ESP32-S3-WROOM-1U"
 		(layer "F.Cu")
 		(uuid "bdabef93-55ff-47a5-8df7-52885f60ebd7")
-		(at 43.93 32.95)
+		(at 111.75 68.62)
 		(property "Reference" "U1"
 			(at -2.02 -11.21 0)
 			(layer "F.SilkS")
@@ -31285,7 +31285,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ea6b6a7e-9283-4e3c-9eb7-0a351555f22d")
-		(at 54.49 41.455 90)
+		(at 122.31 77.125 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"

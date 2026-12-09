@@ -11184,10 +11184,10 @@
 	(footprint "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
 		(layer "F.Cu")
 		(uuid "5b5f6044-3173-4987-a313-656747b8b1e9")
-		(at 59.32 112.22)
+		(at 44.91 78.71 90)
 		(descr "SMD3225/4, Crystal, 3.2x2.5mm package, SMD, http://www.txccrystal.com/images/pdf/7m-accuracy.pdf")
 		(property "Reference" "X2"
-			(at 0 -2.45 0)
+			(at 0 -2.45 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "18c9b6c8-9f1d-4d12-b3e5-4f498891883c")
@@ -11199,7 +11199,7 @@
 			)
 		)
 		(property "Value" "8MHz"
-			(at 0 2.45 0)
+			(at 0 2.45 90)
 			(layer "F.Fab")
 			(uuid "24abde0a-034d-4f4c-81c5-ee14f104babd")
 			(effects
@@ -11210,7 +11210,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C2682775.html"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "04add57b-7afd-4a4a-90c6-8a1dac960827")
@@ -11221,7 +11221,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bde05586-818f-4c44-8ac0-78b9cac4b667")
@@ -11232,7 +11232,7 @@
 			)
 		)
 		(property "LCSC" "C2682775"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11300,7 +11300,7 @@
 			(uuid "ed89fe74-42a9-437d-9e15-cdd84585d9b8")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "c257e4f4-fa3f-4458-aadd-9a1be53a1533")
 			(effects
@@ -11311,7 +11311,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1 0.85)
+			(at -1.1 0.85 90)
 			(size 1.4 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -11321,7 +11321,7 @@
 			(uuid "0886ff65-a90f-4ff9-8292-d434441a1bc6")
 		)
 		(pad "2" smd roundrect
-			(at 1.1 0.85)
+			(at 1.1 0.85 90)
 			(size 1.4 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -11331,7 +11331,7 @@
 			(uuid "fb207fae-9821-4f2e-9847-86b616ed72ff")
 		)
 		(pad "3" smd roundrect
-			(at 1.1 -0.85)
+			(at 1.1 -0.85 90)
 			(size 1.4 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -11341,7 +11341,7 @@
 			(uuid "b68b557a-bc03-4330-af45-3e6ccb4741a1")
 		)
 		(pad "4" smd roundrect
-			(at -1.1 -0.85)
+			(at -1.1 -0.85 90)
 			(size 1.4 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -17161,11 +17161,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "8674ecf1-feac-4f05-a28d-a35d054bddff")
-		(at 56.38 112.2 90)
+		(at 44.89 81.65 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C11"
-			(at 0 -1.43 90)
+			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "9f8c7e00-dfa1-4e80-b263-5ec74c582e50")
@@ -17177,7 +17177,7 @@
 			)
 		)
 		(property "Value" "18pF"
-			(at 0 1.43 90)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "85e46bc8-3785-4f6d-be3c-ef8d070f6f42")
 			(effects
@@ -17188,7 +17188,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C107040.html"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e91cf519-5972-4333-9ab5-69f211f16f3a")
@@ -17199,7 +17199,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2b51bf31-f3af-4aa2-a99a-295a1f2f0fe7")
@@ -17210,7 +17210,7 @@
 			)
 		)
 		(property "LCSC" "C107040"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -17235,16 +17235,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.14058 -0.51)
-			(end 0.14058 -0.51)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "fe406f12-7538-447e-a4bb-9956c23f2295")
-		)
-		(fp_line
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
@@ -17253,6 +17243,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "4d0e539e-6b34-41e4-b0ff-bcce4f83d8cd")
+		)
+		(fp_line
+			(start -0.14058 -0.51)
+			(end 0.14058 -0.51)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fe406f12-7538-447e-a4bb-9956c23f2295")
 		)
 		(fp_rect
 			(start -1.48 -0.73)
@@ -17277,7 +17277,7 @@
 			(uuid "3390b456-47fe-4f28-a9d8-d89a9e78c8ad")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "668c44d7-cdc6-4a5f-957f-ed0d1d99c940")
 			(effects
@@ -17288,7 +17288,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0 90)
+			(at -0.775 0 180)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17297,7 +17297,7 @@
 			(uuid "f27df723-f3c4-4a3d-8a64-00a804f29600")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0 90)
+			(at 0.775 0 180)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27167,11 +27167,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c9d20689-3719-4f54-b2b7-f5f1ffe6dbff")
-		(at 62.27 112.2 -90)
+		(at 44.89 75.76)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C12"
-			(at 0 -1.43 90)
+			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b35f3348-b1fa-4b9d-990f-78f3d592b57f")
@@ -27183,7 +27183,7 @@
 			)
 		)
 		(property "Value" "18pF"
-			(at 0 1.43 90)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "1b7651be-9179-49ca-8884-570bca4b5c04")
 			(effects
@@ -27194,7 +27194,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C107040.html"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "196c1edc-8cb4-4aba-a117-881a146bce4b")
@@ -27205,7 +27205,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5e7c8201-793c-4bad-98e8-51ea1b7c53f6")
@@ -27216,7 +27216,7 @@
 			)
 		)
 		(property "LCSC" "C107040"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -27241,16 +27241,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.14058 0.51)
-			(end 0.14058 0.51)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a4314f9b-b654-4fa5-a706-db2d05cb7c86")
-		)
-		(fp_line
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
@@ -27259,6 +27249,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "4d001e6b-682d-40c6-b623-becbb288e23a")
+		)
+		(fp_line
+			(start -0.14058 0.51)
+			(end 0.14058 0.51)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a4314f9b-b654-4fa5-a706-db2d05cb7c86")
 		)
 		(fp_rect
 			(start -1.48 -0.73)
@@ -27283,7 +27283,7 @@
 			(uuid "186f4eeb-ae15-4fbc-9193-1dcdc98e9be3")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "5f49b063-398c-4674-939b-fb4073794b5a")
 			(effects
@@ -27294,7 +27294,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0 270)
+			(at -0.775 0)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27303,7 +27303,7 @@
 			(uuid "a66015af-4a13-4cdc-80ef-f70bd1a85ebc")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0 270)
+			(at 0.775 0)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32134,7 +32134,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "f607efc9-3368-4e0c-b615-493121f7c880")
-		(at 47.985 81.65 180)
+		(at 47.99 81.8 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C20"

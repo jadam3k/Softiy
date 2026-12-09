@@ -33443,10 +33443,10 @@
 	)
 	(gr_rect
 		(start 22.13 132.25)
-		(end 122.46 183.46)
+		(end 122.13 232.25)
 		(stroke
 			(width 0.05)
-			(type default)
+			(type solid)
 		)
 		(fill no)
 		(layer "Edge.Cuts")

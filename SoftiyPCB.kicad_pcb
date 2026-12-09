@@ -2753,6 +2753,7 @@
 		(property "Reference" "U4"
 			(at 0.6425 -12.33 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "18f5abb3-9115-4f5c-9ccf-c913fc376a4e")
 			(effects
 				(font
@@ -23438,7 +23439,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "bacd4dd8-ae50-417e-83ed-5187d4ed967e")
-		(at 59.93 115.34)
+		(at 64.285 65.84)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C34"

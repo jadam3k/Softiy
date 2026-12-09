@@ -29500,10 +29500,11 @@
 	(footprint "lcsc_footprints:C114928_R1206"
 		(layer "F.Cu")
 		(uuid "dd1fe7ea-933c-4eb4-a89b-0b5dee806c78")
-		(at 130.178694 243.025)
+		(at 94.65 258.72 -90)
 		(property "Reference" "R33"
-			(at 0 -4 0)
+			(at 0 -4 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "fec09301-bbe7-43c1-ac56-81fc3b7d4a4d")
 			(effects
 				(font
@@ -29513,7 +29514,7 @@
 			)
 		)
 		(property "Value" "120R"
-			(at 0 4 0)
+			(at 0 4 90)
 			(layer "F.Fab")
 			(uuid "b7314313-0507-45bd-b2c9-018a674a6eb4")
 			(effects
@@ -29524,7 +29525,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC1206FR-07120RL_C114928.pdf"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "026d2f59-7d98-436d-be01-5381a702235b")
@@ -29535,7 +29536,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1960863e-c881-4a1f-922d-4357370d5982")
@@ -29546,7 +29547,7 @@
 			)
 		)
 		(property "LCSC" "C114928"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -29559,7 +29560,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO(国巨)"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -29583,16 +29584,6 @@
 		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -2.31 -1.08)
-			(end -0.95 -1.08)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "c466ef10-56b7-420a-bd94-1123f3a9ef1c")
-		)
 		(fp_line
 			(start -2.31 1.08)
 			(end -2.31 -1.08)
@@ -29624,16 +29615,6 @@
 			(uuid "895da78b-def4-4927-b3a2-f9f87cbec4c2")
 		)
 		(fp_line
-			(start 2.31 -1.08)
-			(end 0.95 -1.08)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "e2579495-707f-4aab-8d97-19b00dd0a967")
-		)
-		(fp_line
 			(start 2.31 1.08)
 			(end 2.31 -1.08)
 			(stroke
@@ -29642,6 +29623,26 @@
 			)
 			(layer "F.SilkS")
 			(uuid "e60423fd-df91-411a-aa84-a8a4a0541ff4")
+		)
+		(fp_line
+			(start -2.31 -1.08)
+			(end -0.95 -1.08)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c466ef10-56b7-420a-bd94-1123f3a9ef1c")
+		)
+		(fp_line
+			(start 2.31 -1.08)
+			(end 0.95 -1.08)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e2579495-707f-4aab-8d97-19b00dd0a967")
 		)
 		(fp_circle
 			(center -1.55 0.79)
@@ -29655,16 +29656,6 @@
 			(uuid "cd4d45c0-7244-4919-afe4-71109c764f01")
 		)
 		(fp_line
-			(start -1.55 -0.79)
-			(end 1.55 -0.79)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "7a4ced16-4ed4-4d0b-ab7e-c7f1c0e0299d")
-		)
-		(fp_line
 			(start -1.55 0.79)
 			(end -1.55 -0.79)
 			(stroke
@@ -29673,16 +29664,6 @@
 			)
 			(layer "F.CrtYd")
 			(uuid "d1e42edf-0ae0-4573-9e89-eee9a0ae7b69")
-		)
-		(fp_line
-			(start 1.55 -0.79)
-			(end 1.55 0.79)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "6310baf7-9d9f-4fd5-a0b1-3ceb9f6877e5")
 		)
 		(fp_line
 			(start 1.55 0.79)
@@ -29694,8 +29675,28 @@
 			(layer "F.CrtYd")
 			(uuid "388d346d-cf1a-43e3-9334-abcc816ee7ef")
 		)
+		(fp_line
+			(start -1.55 -0.79)
+			(end 1.55 -0.79)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7a4ced16-4ed4-4d0b-ab7e-c7f1c0e0299d")
+		)
+		(fp_line
+			(start 1.55 -0.79)
+			(end 1.55 0.79)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6310baf7-9d9f-4fd5-a0b1-3ceb9f6877e5")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "4719d549-d80d-458c-b6f4-cca4cc3d744b")
 			(effects
@@ -29706,7 +29707,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -1.48 0)
+			(at -1.48 0 270)
 			(size 1.208 1.701)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/CANL")
@@ -29714,7 +29715,7 @@
 			(uuid "dccae66b-c8fa-4c14-8a1c-fe6eae62fd4b")
 		)
 		(pad "2" smd rect
-			(at 1.48 0)
+			(at 1.48 0 270)
 			(size 1.208 1.701)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/CANH")

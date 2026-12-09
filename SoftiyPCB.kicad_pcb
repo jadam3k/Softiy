@@ -33733,7 +33733,7 @@
 	(gr_text "{\n  \"ViaStitcher\": \"0.3.1\",\n  \"stitch_zone_0\": {\n    \"HSpacing\": \"1\",\n    \"VSpacing\": \"1\",\n    \"HOffset\": \"0\",\n    \"VOffset\": \"0\",\n    \"Clearance\": \"0\",\n    \"Randomize\": false,\n    \"Stagger\": false,\n    \"OnlyFilledCopper\": true\n  }\n}"
 		(at 0 0 0)
 		(layer "User.9")
-		(uuid "e11fe38f-2300-4c2e-ae80-7a09e130cd06")
+		(uuid "4911c5ee-e326-4867-8db7-c580659b84fd")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40695,6 +40695,159 @@
 		(net "/VIN_PROT")
 		(uuid "f1d36fc8-b767-45df-b20c-f27ac6adb320")
 	)
+	(via
+		(at 94 76)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "08e3be1e-8278-4ab7-8474-10f58212c863")
+	)
+	(via
+		(at 98 84)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "2bbc30c7-0a42-47eb-8ed1-aef3a285a89a")
+	)
+	(via
+		(at 92 76)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "57d75a62-391a-45fc-83d3-531db3c4445b")
+	)
+	(via
+		(at 94 78)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "749f1395-4ace-47a0-b39c-ba7e9528863e")
+	)
+	(via
+		(at 97 85)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "79537737-75c3-4f88-83e1-2610c30983c2")
+	)
+	(via
+		(at 98 85)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "7bb582c1-5a6a-4a28-8d25-6c1c29daa14c")
+	)
+	(via
+		(at 95 78)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "87014a2b-82a1-4688-9605-7a1a5750970e")
+	)
+	(via
+		(at 93 76)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "90f87fbb-3edf-49b8-a210-64f40865d61b")
+	)
+	(via
+		(at 95 76)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "ab39c842-3048-4ea9-917b-cdc769abbae5")
+	)
+	(via
+		(at 93 78)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "ca6592e5-5e7a-4b82-890d-94b57465b49d")
+	)
+	(via
+		(at 95 74)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "de71a130-16cd-4faf-8f1a-3f9d1f827bce")
+	)
+	(via
+		(at 97 84)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "df78b4ea-abb9-4771-a2a3-ea35ee765fea")
+	)
+	(via
+		(at 95 75)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "e58a7fa5-77ee-47d5-8e0a-ca57ea27a718")
+	)
+	(via
+		(at 93 77)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "e61394a6-5529-4d7f-9fba-660483fe9faa")
+	)
+	(via
+		(at 92 78)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "f538907a-e21a-4852-b787-3e8b5d7a8ba2")
+	)
+	(via
+		(at 94 77)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "fbf78f00-f8c5-4044-bbe1-4b27ea3c7a72")
+	)
+	(via
+		(at 95 77)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "/VIN_PROT")
+		(uuid "fe7930cc-b998-4beb-9bb1-e53bca53dbe7")
+	)
 	(segment
 		(start 79.5 76.5)
 		(end 79.5 79.7)
@@ -41376,6 +41529,7 @@
 		(net "/VIN_PROT")
 		(layer "F.Cu")
 		(uuid "3583ae53-304f-4660-83e1-a0ccc413902f")
+		(name "stitch_zone_0")
 		(hatch edge 0.5)
 		(priority 4)
 		(connect_pads yes
@@ -42649,31 +42803,40 @@
 	)
 	(group "VIA_STITCHING_GROUPstitch_zone_0"
 		(uuid "a66c66ec-ca4a-428f-8380-2fbbe6834067")
-		(members "04c047ec-589e-4e9f-803a-e18e4794106d" "16856dec-35ca-41b6-a5ce-592c9360e82d"
-			"1ad9f503-f034-4bb6-a1e4-20ba01a082f2" "1b48a6a5-704e-441b-b9ec-bc341940fce3"
+		(members "04c047ec-589e-4e9f-803a-e18e4794106d" "08e3be1e-8278-4ab7-8474-10f58212c863"
+			"16856dec-35ca-41b6-a5ce-592c9360e82d" "1ad9f503-f034-4bb6-a1e4-20ba01a082f2"
+			"1b48a6a5-704e-441b-b9ec-bc341940fce3" "2bbc30c7-0a42-47eb-8ed1-aef3a285a89a"
 			"2db3873b-c16f-4732-9f8d-948674379538" "33840c4e-6cd5-44a6-8851-882317997678"
 			"358bedee-1aaf-46f6-a48e-70fe61844da4" "3e11c780-78fa-4769-bcf4-f952c67e06ae"
 			"4241b435-7cef-40fe-849b-791da26cff45" "4b13b9d4-2e43-4d87-8c74-2e9620ea9613"
 			"4ccd9803-b0fe-4a0a-a973-4e87a4d27d0a" "4ee9e8ac-ba51-4c97-aa83-2fb468425c61"
-			"502e76bc-4d2c-475f-b957-9a65dcda2f00" "5b59bcef-2563-4089-b650-7a10837beb69"
-			"602df902-0ff4-44af-911c-50b78004ca9c" "631c4ec8-4256-4b86-87c6-90dc1bc48c6b"
-			"63f73e1b-1e41-46d7-85dc-5d598ddb4946" "659f82a2-c1b0-4cfa-b415-3eb202b3ff41"
-			"6aaef765-6131-4f68-ad6a-0ffe72bbe43d" "71b046dd-1121-4879-8ffc-e7a966a0a1ba"
-			"7461d3ae-6cc8-47d3-8e83-78eee2963112" "79251c05-4045-4259-b791-ff79d88092bb"
+			"502e76bc-4d2c-475f-b957-9a65dcda2f00" "57d75a62-391a-45fc-83d3-531db3c4445b"
+			"5b59bcef-2563-4089-b650-7a10837beb69" "602df902-0ff4-44af-911c-50b78004ca9c"
+			"631c4ec8-4256-4b86-87c6-90dc1bc48c6b" "63f73e1b-1e41-46d7-85dc-5d598ddb4946"
+			"659f82a2-c1b0-4cfa-b415-3eb202b3ff41" "6aaef765-6131-4f68-ad6a-0ffe72bbe43d"
+			"71b046dd-1121-4879-8ffc-e7a966a0a1ba" "7461d3ae-6cc8-47d3-8e83-78eee2963112"
+			"749f1395-4ace-47a0-b39c-ba7e9528863e" "79251c05-4045-4259-b791-ff79d88092bb"
+			"79537737-75c3-4f88-83e1-2610c30983c2" "7bb582c1-5a6a-4a28-8d25-6c1c29daa14c"
 			"7dad47ed-9cb1-4fff-97eb-81f61db06d57" "80113b20-f95e-4706-8cba-1fb254befa72"
 			"8331cc72-2c71-49eb-ae0b-0717d6ac7d04" "83bd463f-9c87-4848-9940-2e0ef22ff21b"
+			"87014a2b-82a1-4688-9605-7a1a5750970e" "90f87fbb-3edf-49b8-a210-64f40865d61b"
 			"93d55bf5-7538-4d3b-ba83-e29ffb73d359" "997dbc38-9868-49c0-9c71-3a899f2b50f0"
 			"9cb4b528-8ac2-41ec-91cd-9b8afc13cf4f" "9f04d752-efc5-4b43-9501-a88ba58cbe3e"
 			"a70da985-c307-4b42-8fc3-1cde71cedf94" "aa350858-efa3-4c04-baa8-2c24f256d186"
-			"b3a60e1c-27be-4ad2-8e65-71f95cf22cc5" "b5ec363a-d30d-447b-95fb-2ec6baa7a900"
-			"c5bcf39c-8b52-48dd-855b-88b7a721a460" "c5cf4f06-c2a6-42b9-a00c-7939ab2d35f0"
-			"c66fec7b-0cb4-4d46-8c7e-cb2a73215b2d" "c975c86b-dac9-4b4d-bca0-cb280d8c4b7b"
+			"ab39c842-3048-4ea9-917b-cdc769abbae5" "b3a60e1c-27be-4ad2-8e65-71f95cf22cc5"
+			"b5ec363a-d30d-447b-95fb-2ec6baa7a900" "c5bcf39c-8b52-48dd-855b-88b7a721a460"
+			"c5cf4f06-c2a6-42b9-a00c-7939ab2d35f0" "c66fec7b-0cb4-4d46-8c7e-cb2a73215b2d"
+			"c975c86b-dac9-4b4d-bca0-cb280d8c4b7b" "ca6592e5-5e7a-4b82-890d-94b57465b49d"
 			"d6d10ce1-f697-4885-9cdf-0e2a40148519" "dbf4d33f-b0ed-4ac2-9199-ef7a13aa8412"
 			"dc7543a0-67f7-4f78-a0e3-a315e514a80e" "dcc396d5-b572-4b2e-abbd-9078ce7018a7"
-			"dd5c77ad-dcc7-497f-9007-4b3b10305dbf" "dfe13091-253a-4a09-911d-75eb943c0239"
+			"dd5c77ad-dcc7-497f-9007-4b3b10305dbf" "de71a130-16cd-4faf-8f1a-3f9d1f827bce"
+			"df78b4ea-abb9-4771-a2a3-ea35ee765fea" "dfe13091-253a-4a09-911d-75eb943c0239"
 			"e1c98537-e936-4eeb-a58e-2af31b758869" "e45d7a01-233f-4903-b1fb-c107dc2cc7be"
-			"e4fdb5a5-72f5-4ffd-bc25-d2b565582367" "edd92cdc-4dcb-45e5-9974-290814680022"
+			"e4fdb5a5-72f5-4ffd-bc25-d2b565582367" "e58a7fa5-77ee-47d5-8e0a-ca57ea27a718"
+			"e61394a6-5529-4d7f-9fba-660483fe9faa" "edd92cdc-4dcb-45e5-9974-290814680022"
 			"f15d9d40-0837-4f80-b3a5-90d31f5599e6" "f4686a17-ba33-4e05-9997-46e25686d0a2"
+			"f538907a-e21a-4852-b787-3e8b5d7a8ba2" "fbf78f00-f8c5-4044-bbe1-4b27ea3c7a72"
+			"fe7930cc-b998-4beb-9bb1-e53bca53dbe7"
 		)
 	)
 	(group "ViaStitching GND F.Cu:B.Cu"

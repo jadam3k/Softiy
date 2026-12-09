@@ -38222,12 +38222,28 @@
 		(uuid "fc17851c-b8d6-47a7-b794-d180059aa17e")
 	)
 	(segment
+		(start 102.9864 38.3053)
+		(end 103.0264 38.3453)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/SD_D2")
+		(uuid "1f221f52-fb40-48b4-b5fc-f30add6857e3")
+	)
+	(segment
 		(start 100.2 38.165)
 		(end 100.2 38.54)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "/SD_D2")
 		(uuid "215fb09c-9c34-4a33-a02b-44e8b4ff384a")
+	)
+	(segment
+		(start 102.9864 38.1453)
+		(end 102.9864 38.3053)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/SD_D2")
+		(uuid "2228b3fe-dbf8-448b-8bce-7ab466a0613b")
 	)
 	(segment
 		(start 102.9864 38.1453)

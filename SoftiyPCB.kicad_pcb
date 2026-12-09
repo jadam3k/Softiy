@@ -5125,6 +5125,7 @@
 		(property "Reference" "R20"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "8e00084c-f256-40ec-b191-f4f9d6486bb7")
 			(effects
 				(font
@@ -14835,6 +14836,7 @@
 		(property "Reference" "R22"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "faa42bcf-5706-4804-a4fb-7aa0f0109516")
 			(effects
 				(font
@@ -15007,6 +15009,7 @@
 		(property "Reference" "R23"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "35589124-5f9b-48ee-8bdf-7558316cdcc3")
 			(effects
 				(font
@@ -21270,6 +21273,7 @@
 		(property "Reference" "R21"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "8cff86c8-e09b-44fe-8602-341108ac7d21")
 			(effects
 				(font

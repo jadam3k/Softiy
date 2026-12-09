@@ -35060,6 +35060,14 @@
 		(uuid "78e7b50a-faf8-4b71-892a-fae7d2d0c7e5")
 	)
 	(segment
+		(start 83.7 83.01)
+		(end 89.9 83.01)
+		(width 2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "7b05fb89-850b-46ce-9bee-c2f46c08ea57")
+	)
+	(segment
 		(start 93.99 45.21)
 		(end 93.28 45.92)
 		(width 0.2)
@@ -35682,6 +35690,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "e0150dd9-1b2a-4588-8fc0-7d140264f2f9")
+	)
+	(segment
+		(start 89.9 83.01)
+		(end 90.87 82.04)
+		(width 2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "e0819a57-7414-4532-8f24-febfd3fc6c5c")
 	)
 	(segment
 		(start 62.605 44.665)
@@ -40020,12 +40036,28 @@
 		(uuid "eb4d0432-65a9-4ee6-8cb3-88d1e1523ce6")
 	)
 	(segment
+		(start 89.54 78.29)
+		(end 90.87 76.96)
+		(width 1.5)
+		(layer "F.Cu")
+		(net "/VIN_PROT")
+		(uuid "61ec96ce-3652-46cd-985e-ad9000a13498")
+	)
+	(segment
 		(start 84.14 77.85)
 		(end 83.7 78.29)
 		(width 1.5)
 		(layer "F.Cu")
 		(net "/VIN_PROT")
 		(uuid "75d4865b-666f-4c12-9dab-4391a4279297")
+	)
+	(segment
+		(start 83.7 78.29)
+		(end 89.54 78.29)
+		(width 1.5)
+		(layer "F.Cu")
+		(net "/VIN_PROT")
+		(uuid "92af980b-6595-4cca-ac46-084cb2f07c0a")
 	)
 	(segment
 		(start 84.14 73.9)

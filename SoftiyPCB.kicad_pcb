@@ -37293,8 +37293,8 @@
 	)
 	(via
 		(at 36.91 73.48)
-		(size 0.6)
-		(drill 0.3)
+		(size 0.9)
+		(drill 0.6)
 		(layers "F.Cu" "B.Cu")
 		(net "/ETH_SHIELD")
 		(uuid "7f5af209-d92b-4fd3-9927-c33579b2f481")

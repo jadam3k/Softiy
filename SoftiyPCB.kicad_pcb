@@ -41243,7 +41243,7 @@
 	(segment
 		(start 95.9825 91.985)
 		(end 94.785 91.985)
-		(width 0.2)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "Net-(U7-FB)")
 		(uuid "527ab857-c530-4328-a3b6-26535f90158d")
@@ -41251,7 +41251,7 @@
 	(segment
 		(start 93.01 92.2)
 		(end 94.57 92.2)
-		(width 0.2)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "Net-(U7-FB)")
 		(uuid "d619e967-f753-4e65-b15f-777ad8c07dd7")
@@ -41259,7 +41259,7 @@
 	(segment
 		(start 94.785 91.985)
 		(end 94.57 92.2)
-		(width 0.2)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "Net-(U7-FB)")
 		(uuid "e6e1f0d9-2a3a-4ecf-85ec-36f46f923d69")
@@ -41339,7 +41339,7 @@
 	(segment
 		(start 98.5125 91.985)
 		(end 98.5125 94.0075)
-		(width 0.2)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "Net-(U7-BOOT)")
 		(uuid "4053645f-9ce5-4439-a69f-41e5835495e4")
@@ -41347,7 +41347,7 @@
 	(segment
 		(start 98.5125 94.0075)
 		(end 98.43 94.09)
-		(width 0.2)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "Net-(U7-BOOT)")
 		(uuid "c492ea13-bdec-4eed-aeb6-d64f861217ee")

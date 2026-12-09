@@ -5818,6 +5818,7 @@
 		(property "Reference" "D2"
 			(at 0 -2.4 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "373e23ee-66dd-4bbe-a8df-32b581bcabca")
 			(effects
 				(font
@@ -21269,11 +21270,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "a76ee2ef-352a-420c-9f57-beee259ddb79")
-		(at -97.805 101.04)
+		(at -93.29 68.79 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R21"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8cff86c8-e09b-44fe-8602-341108ac7d21")
@@ -21285,7 +21286,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "9ca02fe5-8e8e-41b7-b12a-eb14cb3a509d")
 			(effects
@@ -21296,7 +21297,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/c36a4396dea797f64834a4c908f2f73b.pdf?productCode=C844918"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b9e48926-c489-486b-ad0d-fb05416f7da5")
@@ -21307,7 +21308,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8addf720-f731-4e79-bf31-398e3d2bd345")
@@ -21318,7 +21319,7 @@
 			)
 		)
 		(property "LCSC" "C844918"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -21331,7 +21332,7 @@
 			)
 		)
 		(property "MPN" "CRCW060310K0FKEA"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -21398,7 +21399,7 @@
 			(uuid "c260a454-1ee1-4f91-acea-709df9cc921e")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "540e112d-2006-4c4d-8441-0025f634938c")
 			(effects
@@ -21409,7 +21410,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -21418,7 +21419,7 @@
 			(uuid "1b4e932e-0cb2-48b1-8623-ca1821ba1a02")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)

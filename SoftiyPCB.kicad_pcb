@@ -1020,6 +1020,7 @@
 		(property "Reference" "C38"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "17810121-e51b-433b-bdf0-d9e635e19abf")
 			(effects
 				(font
@@ -10390,6 +10391,7 @@
 		(property "Reference" "C30"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "eaaa6e14-6141-46f8-a0cf-bd37769f0c0e")
 			(effects
 				(font
@@ -20953,6 +20955,7 @@
 		(property "Reference" "C39"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "906de9c2-bfa7-41f7-aa32-99e3024fc5dd")
 			(effects
 				(font
@@ -22329,6 +22332,7 @@
 		(property "Reference" "C31"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "88cde266-8b13-4189-bc45-737d8396bcc4")
 			(effects
 				(font
@@ -31112,6 +31116,7 @@
 		(property "Reference" "C22"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f470a32e-5fbe-4612-9ad2-70204c251c8d")
 			(effects
 				(font

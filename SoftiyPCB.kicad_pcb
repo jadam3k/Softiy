@@ -90,7 +90,7 @@
 	(footprint "lcsc_footprints:C268011_C0603"
 		(layer "F.Cu")
 		(uuid "009d88de-9956-4093-9cb4-e44aa3fdf378")
-		(at 96.648694 285.625)
+		(at 101.87 255.04)
 		(property "Reference" "C61"
 			(at 0 -4 0)
 			(layer "F.SilkS")

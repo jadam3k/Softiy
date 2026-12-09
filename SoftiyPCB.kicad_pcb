@@ -13065,7 +13065,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "672ec06c-4042-470f-a7e6-f52be86016b1")
-		(at 96.96 258.73 180)
+		(at 98.0725 258.66 180)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U11"

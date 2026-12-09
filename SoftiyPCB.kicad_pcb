@@ -34814,7 +34814,7 @@
 	(segment
 		(start 82 84.71)
 		(end 82 89.51)
-		(width 0.2)
+		(width 2)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "4c796cfe-ceaa-4077-ae1d-b83de7d9b1f0")
@@ -34854,7 +34854,7 @@
 	(segment
 		(start 83.7 83.01)
 		(end 82 84.71)
-		(width 0.2)
+		(width 2)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "53411b15-9438-4148-abae-04f3c84302ab")
@@ -34934,7 +34934,7 @@
 	(segment
 		(start 82 89.51)
 		(end 82.07 89.58)
-		(width 0.2)
+		(width 2)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "5e73746a-851a-46ad-b0e3-1d9a289a4b2f")

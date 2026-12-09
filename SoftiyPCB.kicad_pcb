@@ -36364,6 +36364,22 @@
 		(uuid "b9c90cb3-f85b-447f-9ca6-ceea4dd7dac8")
 	)
 	(segment
+		(start 61.115 83.59)
+		(end 61.8825 82.8225)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U2-RBIAS)")
+		(uuid "c54a3fe2-97c2-42b3-9330-02afe722b790")
+	)
+	(segment
+		(start 60.42 83.59)
+		(end 61.115 83.59)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U2-RBIAS)")
+		(uuid "f264c5f8-8883-41e2-8961-92ea128fc01e")
+	)
+	(segment
 		(start 64.57 79.183114)
 		(end 65.21 78.543114)
 		(width 0.2)

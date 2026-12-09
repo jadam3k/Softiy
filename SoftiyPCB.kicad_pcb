@@ -34030,7 +34030,7 @@
 	(segment
 		(start 28.72 73.2)
 		(end 28.9 73.2)
-		(width 0.2)
+		(width 0.6)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "2c02e15a-3815-4a79-82d4-5328e78e5d17")
@@ -34046,7 +34046,7 @@
 	(segment
 		(start 29.075 73.375)
 		(end 30.475 73.375)
-		(width 0.2)
+		(width 0.6)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "2ebcbd77-9a13-4214-b011-91866436ff52")
@@ -34158,7 +34158,7 @@
 	(segment
 		(start 28.62 73.3)
 		(end 28.72 73.2)
-		(width 0.2)
+		(width 0.6)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "916d6e3d-ded3-4da4-a3c2-d58d159653ca")
@@ -34166,7 +34166,7 @@
 	(segment
 		(start 28.9 73.2)
 		(end 29.075 73.375)
-		(width 0.2)
+		(width 0.6)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "9294b757-a606-4b0b-8b96-59a23ed520e8")

@@ -33796,6 +33796,14 @@
 		(uuid "5312bc9e-82e3-44f5-99d5-0b58ba59f418")
 	)
 	(segment
+		(start 60.475 75.3375)
+		(end 58.6975 73.56)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "6847e300-92f9-411c-b3ca-f19169aa5e80")
+	)
+	(segment
 		(start 68.92 78.495)
 		(end 68.63 78.785)
 		(width 0.2)
@@ -33810,6 +33818,14 @@
 		(layer "F.Cu")
 		(net "+3.3V")
 		(uuid "8aa1405f-42d8-43d0-8aa6-01d008ef4827")
+	)
+	(segment
+		(start 61.2 75.3375)
+		(end 60.475 75.3375)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "8baec3e6-e6e7-4159-b37d-f7d2180c7084")
 	)
 	(segment
 		(start 66.28 71.065785)
@@ -34084,14 +34100,6 @@
 		(uuid "5be5081b-8b2b-4e53-a3e4-9b6fe06005a4")
 	)
 	(segment
-		(start 63.62 75.605)
-		(end 62.695 75.605)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "5be8266c-9379-4f42-a6c3-7327ea999839")
-	)
-	(segment
 		(start 58.77 84.18)
 		(end 59.14 84.55)
 		(width 0.2)
@@ -34132,12 +34140,12 @@
 		(uuid "8cb131b4-52c6-44b1-a320-f9a52a1fc25d")
 	)
 	(segment
-		(start 62.695 75.605)
-		(end 62.53 75.77)
+		(start 62.87 76.13)
+		(end 63.395 75.605)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "GND")
-		(uuid "a241cca2-5f9f-42f5-834d-35d1f0bbeba2")
+		(uuid "93139e31-5f0f-4e51-8246-89d71d0f9b2e")
 	)
 	(segment
 		(start 49.71 92.865)
@@ -34226,6 +34234,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "ec581f95-f8bd-4475-95e8-d4a7f2d533d1")
+	)
+	(segment
+		(start 63.395 75.605)
+		(end 63.62 75.605)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "f33f14d5-ba05-4952-a843-b58e4161c7e5")
 	)
 	(segment
 		(start 58.77 83.59)
@@ -34324,7 +34340,7 @@
 		(uuid "a235d4d5-da5b-4ead-aabe-58f5359d56f9")
 	)
 	(via
-		(at 62.53 75.77)
+		(at 62.87 76.13)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -34386,6 +34402,14 @@
 		(layer "F.Cu")
 		(net "/ETH_3V3A")
 		(uuid "10435f06-2c7e-46c0-91ac-b00a59d40c14")
+	)
+	(segment
+		(start 62.875 75.162352)
+		(end 61.2 76.837352)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/ETH_3V3A")
+		(uuid "15fafb55-df43-4749-a12c-22861bb1bce9")
 	)
 	(segment
 		(start 61.2 77.4625)
@@ -34540,6 +34564,14 @@
 		(uuid "ddd9ef06-99e1-4361-8a02-bf305aa66ee0")
 	)
 	(segment
+		(start 61.2 76.837352)
+		(end 61.2 77.4625)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/ETH_3V3A")
+		(uuid "ec0c33d1-7d3d-4c05-bf09-ab33ceceda6e")
+	)
+	(segment
 		(start 62.01 83.51)
 		(end 61.05 84.47)
 		(width 0.2)
@@ -34554,6 +34586,14 @@
 		(layer "F.Cu")
 		(net "/ETH_3V3A")
 		(uuid "f3fb5a1f-3269-46a9-b9df-6b869c033814")
+	)
+	(segment
+		(start 62.875 74.11)
+		(end 62.875 75.162352)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/ETH_3V3A")
+		(uuid "fd448c38-467e-4893-a1c0-cdcda9054077")
 	)
 	(via
 		(at 48.01 81.24)

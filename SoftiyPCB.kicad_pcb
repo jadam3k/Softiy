@@ -702,7 +702,7 @@
 			(uuid "236e2194-d842-4c48-916e-a93022fa97a9")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1062,7 +1062,7 @@
 			(uuid "b62146f8-9de5-4b59-a885-043f6a708b3f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C114218.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C114218.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1552,7 +1552,7 @@
 			(uuid "033a3437-7bdf-4db0-9509-cc461ef2c039")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C474952.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C474952.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2180,7 +2180,7 @@
 			(uuid "b8078f9e-60e9-42f3-a34c-79b76ed6b83c")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C21397.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C21397.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4888,7 +4888,7 @@
 			(uuid "fb60d2a3-2913-48e2-819a-af3672aba85b")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5170,7 +5170,7 @@
 			(uuid "cd70f9af-6024-42bf-9827-4ccd260f4caf")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5863,7 +5863,7 @@
 			(uuid "650fa8b2-27ba-4d53-b848-0b464e0025df")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C99782.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C99782.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6541,7 +6541,7 @@
 			(uuid "5e4cfc3b-7ad5-43a4-a210-5c67d553ace6")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C962978.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C962978.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7269,7 +7269,7 @@
 			(uuid "34a6fecf-45b9-45e6-ab0f-b58eb280d909")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C318884.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C318884.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8709,7 +8709,7 @@
 			(uuid "9b7f0051-b6e7-402f-b092-f0aa201d4192")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C157525.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C157525.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9020,7 +9020,7 @@
 			(uuid "96b40906-605a-4bfa-b0e3-6f8574662dd3")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C19229.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C19229.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9302,7 +9302,7 @@
 			(uuid "920d8ace-4c94-429f-97ef-8112249b51b0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11183,7 +11183,7 @@
 			(uuid "8675e7f9-8416-4ac0-b4a7-d2ffe0bce30a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C964756.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C964756.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11603,7 +11603,7 @@
 			(uuid "a95ed66d-ddaf-4bd4-8481-170c3f9696fb")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12242,7 +12242,7 @@
 			(uuid "3b818342-ec39-4390-b86b-26af82f0d556")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C76811.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C76811.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12460,7 +12460,7 @@
 			(uuid "031386fb-165d-4f74-b738-9267114673f9")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C407995.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C407995.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13746,7 +13746,7 @@
 			(uuid "030b251f-6090-40b2-854c-0fc248ac1f2b")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C21397.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C21397.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14426,7 +14426,7 @@
 			(uuid "7777b867-1ab0-47c2-86dd-ec5e4c58b73d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C137761.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C137761.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14837,7 +14837,7 @@
 			(uuid "7ee63d65-52ee-4cc9-9787-2a55fa0b146b")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15864,7 +15864,7 @@
 			(uuid "15a9d45d-f0ca-404a-8c61-66c58627f1d8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C1329375.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C1329375.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16146,7 +16146,7 @@
 			(uuid "3025c7fc-1f8e-44b4-b33f-80b43d0e5a7a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C21397.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C21397.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16915,7 +16915,7 @@
 			(uuid "3b064765-7366-45db-805c-a6bfbe6d281e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C3192337.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C3192337.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17153,7 +17153,7 @@
 			(uuid "31509735-9da5-4b28-b0a8-48933f68d084")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17708,7 +17708,7 @@
 			(uuid "1aa9cbd2-66b1-443d-8383-9c42546fa49c")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C318884.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C318884.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18897,7 +18897,7 @@
 			(uuid "25751c89-ac24-48c3-a2b4-ec202ce3a9de")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C81563.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C81563.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19473,7 +19473,7 @@
 			(uuid "7986bc35-766c-42ff-a07a-97c350dffde3")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C132550.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C132550.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20070,7 +20070,7 @@
 			(uuid "a049d585-b730-4e84-bf87-3d9373b012c6")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C14675.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C14675.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20308,7 +20308,7 @@
 			(uuid "49adff32-f95a-46b7-a244-b2f9f4a4a85e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C99782.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C99782.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20546,7 +20546,7 @@
 			(uuid "e186d262-ccea-4d12-946e-449abfdc9389")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20949,7 +20949,7 @@
 			(uuid "34a05e06-e024-4484-a746-93fff3961653")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C474953.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C474953.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21871,7 +21871,7 @@
 			(uuid "ffb68e44-3af4-4f35-9b20-b41523697a2d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C39494-centered.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C39494.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22153,7 +22153,7 @@
 			(uuid "6e489059-27a9-47bd-8a5e-e72114079459")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C92775.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C92775.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23434,7 +23434,7 @@
 			(uuid "fb6106b5-57db-410f-a0d3-fbbe38297e99")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23832,7 +23832,7 @@
 			(uuid "b19d506e-6b8f-459a-b3c5-e7f277e1a2ef")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C137692.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C137692.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24701,7 +24701,7 @@
 			(uuid "3ac2bf8f-310e-4483-ad56-80ec9fdc28a5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C2980297.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C2980297.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25517,7 +25517,7 @@
 			(uuid "781ba9fb-813a-4665-a3fd-aef0f5b03d5c")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C621425.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C621425.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25755,7 +25755,7 @@
 			(uuid "e369f808-0585-41b9-a684-85cca35900cf")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C108661.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C108661.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26164,7 +26164,7 @@
 			(uuid "dea12e5e-dfd5-4618-bf83-5b94ef043ff0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C404012.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C404012.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26728,7 +26728,7 @@
 			(uuid "344eb986-b8aa-4d3e-850a-9c806920f006")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C92775.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C92775.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26988,7 +26988,7 @@
 			(uuid "a3686d49-50bb-447f-be44-2e66c9370c41")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C179005.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C179005.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -27897,7 +27897,7 @@
 			(uuid "549875d8-914f-44b4-8988-63073b70202d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C474953.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C474953.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29347,7 +29347,7 @@
 			(uuid "9c99b0fa-daef-4308-96bd-cefbd0b31898")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C76811.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C76811.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30040,7 +30040,7 @@
 			(uuid "863c9e75-96d7-492c-8086-3a8b6b1f974e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C92775.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C92775.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30436,7 +30436,7 @@
 			(uuid "66c160fd-4d98-42b9-93b8-0452f95d6ce9")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C32346.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C32346.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30718,7 +30718,7 @@
 			(uuid "092d01fa-0e94-477d-9853-fcd48956f2a3")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31116,7 +31116,7 @@
 			(uuid "a5496860-0e4c-4015-bd4e-8174aa557323")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32128,7 +32128,7 @@
 			(uuid "89aa59c6-7521-41df-9fab-f254c65ea19d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C780183.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C780183.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32526,7 +32526,7 @@
 			(uuid "22658491-13e0-42b3-bf71-9185e8847c54")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32807,7 +32807,7 @@
 			(uuid "4f5a4332-b14f-419e-b64e-c9c68941f697")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C21397.wrl"
+		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C21397.step"
 			(offset
 				(xyz 0 0 0)
 			)

@@ -704,7 +704,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.65)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -1064,7 +1064,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C114218.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.07 -0.34 1.89)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -2182,7 +2182,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C21397.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 1.25)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -4890,7 +4890,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -5172,7 +5172,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.65)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -5865,7 +5865,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C99782.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -6543,7 +6543,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C962978.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.02)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -7271,7 +7271,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C318884.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.05)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -8711,7 +8711,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C157525.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.1)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -9022,7 +9022,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C19229.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.1)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -9304,7 +9304,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.65)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11185,7 +11185,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C964756.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11605,7 +11605,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12462,7 +12462,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C407995.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 12.62)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -13748,7 +13748,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C21397.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 1.25)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -14428,7 +14428,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C137761.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -14839,7 +14839,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -15866,7 +15866,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C1329375.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -16148,7 +16148,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C21397.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 1.25)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -16917,7 +16917,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C3192337.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.8)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -17155,7 +17155,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -17710,7 +17710,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C318884.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.05)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -18899,7 +18899,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C81563.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz -0.05 0 0.02)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -20072,7 +20072,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C14675.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -20310,7 +20310,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C99782.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -20548,7 +20548,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -21873,7 +21873,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C39494.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.05)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -22155,7 +22155,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C92775.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 1.25)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -23436,7 +23436,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.65)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -23834,7 +23834,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C137692.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -24703,7 +24703,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C2980297.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0.505 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -25757,7 +25757,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C108661.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -26166,7 +26166,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C404012.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 -0.05)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -26730,7 +26730,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C92775.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 1.25)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -26990,7 +26990,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C179005.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 1.3)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -30042,7 +30042,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C92775.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 1.25)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -30720,7 +30720,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C882506.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.65)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -31118,7 +31118,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -32130,7 +32130,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C780183.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.1)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -32528,7 +32528,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C844918.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.01)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -32809,7 +32809,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/libs/lcsc/3dmodels/C21397.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 1.25)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -33665,11 +33665,88 @@
 		(uuid "7198a5e6-0889-4c60-bb88-5f82f5ad39ee")
 		(effects
 			(font
+				(face "Arial")
 				(size 1.68 1.68)
 				(thickness 0.26)
 				(bold yes)
 			)
 			(justify left)
+		)
+		(render_cache "SOFTIY" 0
+			(polygon
+				(pts
+					(xy 29.334937 24.95885) (xy 29.665457 24.926024) (xy 29.694276 25.030321) (xy 29.735023 25.108131)
+					(xy 29.786503 25.164937) (xy 29.851379 25.205881) (xy 29.932048 25.231816) (xy 30.0327 25.241156)
+					(xy 30.140276 25.232308) (xy 30.220626 25.208598) (xy 30.280025 25.172734) (xy 30.327561 25.122715)
+					(xy 30.354361 25.07002) (xy 30.363219 25.012706) (xy 30.354288 24.957782) (xy 30.328239 24.912688)
+					(xy 30.284484 24.876698) (xy 30.205961 24.840881) (xy 29.934016 24.766201) (xy 29.753334 24.710746)
+					(xy 29.630248 24.654127) (xy 29.550667 24.597864) (xy 29.481849 24.522661) (xy 29.434126 24.441795)
+					(xy 29.405527 24.353844) (xy 29.395769 24.256676) (xy 29.403813 24.172475) (xy 29.42785 24.092203)
+					(xy 29.468602 24.01448) (xy 29.523459 23.946147) (xy 29.592791 23.88903) (xy 29.67869 23.842655)
+					(xy 29.771958 23.811028) (xy 29.881379 23.790846) (xy 30.009722 23.783671) (xy 30.170358 23.793986)
+					(xy 30.299825 23.82236) (xy 30.403722 23.865925) (xy 30.486625 23.923285) (xy 30.556729 23.998277)
+					(xy 30.607699 24.083905) (xy 30.640581 24.182119) (xy 30.654757 24.29576) (xy 30.315006 24.308891)
+					(xy 30.293112 24.225887) (xy 30.261559 24.165491) (xy 30.221451 24.122704) (xy 30.170413 24.093114)
+					(xy 30.1006 24.073381) (xy 30.006337 24.065976) (xy 29.909195 24.073684) (xy 29.833401 24.094708)
+					(xy 29.774501 24.127013) (xy 29.744252 24.156374) (xy 29.726606 24.190675) (xy 29.720543 24.231646)
+					(xy 29.73284 24.286563) (xy 29.771013 24.334126) (xy 29.819355 24.363828) (xy 29.915395 24.401327)
+					(xy 30.08317 24.447684) (xy 30.313591 24.513001) (xy 30.449799 24.569859) (xy 30.52398 24.617257)
+					(xy 30.585527 24.674118) (xy 30.635677 24.741069) (xy 30.671955 24.816252) (xy 30.694782 24.904755)
+					(xy 30.702868 25.009423) (xy 30.693994 25.103631) (xy 30.667476 25.193538) (xy 30.622547 25.28065)
+					(xy 30.562072 25.357219) (xy 30.486993 25.419587) (xy 30.395327 25.46858) (xy 30.295487 25.501224)
+					(xy 30.174727 25.522397) (xy 30.029212 25.530027) (xy 29.868182 25.519457) (xy 29.736001 25.490128)
+					(xy 29.627686 25.444638) (xy 29.539178 25.384155) (xy 29.46465 25.305913) (xy 29.405615 25.210998)
+					(xy 29.361957 25.096583)
+				)
+			)
+			(polygon
+				(pts
+					(xy 31.881933 23.793745) (xy 32.0134 23.822659) (xy 32.130299 23.869182) (xy 32.234747 23.933094)
+					(xy 32.32828 24.015198) (xy 32.405814 24.11084) (xy 32.467249 24.22067) (xy 32.512724 24.346776)
+					(xy 32.541399 24.491856) (xy 32.551498 24.659106) (xy 32.541493 24.824923) (xy 32.513069 24.968958)
+					(xy 32.467964 25.09434) (xy 32.406997 25.203709) (xy 32.330024 25.299115) (xy 32.237191 25.380969)
+					(xy 32.133383 25.444702) (xy 32.017053 25.491111) (xy 31.886069 25.519968) (xy 31.737818 25.530027)
+					(xy 31.58747 25.51996) (xy 31.455067 25.491128) (xy 31.337912 25.44486) (xy 31.233794 25.381469)
+					(xy 31.141099 25.300243) (xy 31.063943 25.205177) (xy 31.002951 25.09659) (xy 30.957915 24.972513)
+					(xy 30.929583 24.830397) (xy 30.919624 24.66721) (xy 30.920262 24.65572) (xy 31.269634 24.65572)
+					(xy 31.279278 24.801306) (xy 31.305918 24.919541) (xy 31.34705 25.015295) (xy 31.401554 25.092515)
+					(xy 31.472542 25.157941) (xy 31.550881 25.203787) (xy 31.638146 25.231577) (xy 31.73669 25.241156)
+					(xy 31.83531 25.231611) (xy 31.922281 25.203973) (xy 32.000001 25.158469) (xy 32.070081 25.093643)
+					(xy 32.123557 25.017188) (xy 32.164204 24.921009) (xy 32.190712 24.800758) (xy 32.20036 24.651104)
+					(xy 32.190911 24.50292) (xy 32.165022 24.384484) (xy 32.125451 24.290347) (xy 32.073569 24.216054)
+					(xy 32.005459 24.153627) (xy 31.927995 24.109296) (xy 31.83931 24.082047) (xy 31.73669 24.072542)
+					(xy 31.634248 24.082114) (xy 31.54531 24.109614) (xy 31.467222 24.154472) (xy 31.398169 24.217798)
+					(xy 31.345482 24.29303) (xy 31.305375 24.388003) (xy 31.279181 24.507107) (xy 31.269634 24.65572)
+					(xy 30.920262 24.65572) (xy 30.92911 24.496251) (xy 30.955547 24.353329) (xy 30.996561 24.234108)
+					(xy 31.064273 24.111841) (xy 31.153101 24.002581) (xy 31.222754 23.939007) (xy 31.295135 23.888656)
+					(xy 31.370677 23.850452) (xy 31.47742 23.814232) (xy 31.597591 23.791581) (xy 31.733304 23.783671)
+				)
+			)
+			(polygon
+				(pts
+					(xy 32.819135 25.497201) (xy 32.819135 23.809932) (xy 33.972567 23.809932) (xy 33.972567 24.092237)
+					(xy 33.158886 24.092237) (xy 33.158886 24.499283) (xy 33.861265 24.499283) (xy 33.861265 24.781588)
+					(xy 33.158886 24.781588) (xy 33.158886 25.497201)
+				)
+			)
+			(polygon
+				(pts
+					(xy 34.631759 25.497201) (xy 34.631759 24.092237) (xy 34.132492 24.092237) (xy 34.132492 23.809932)
+					(xy 35.469546 23.809932) (xy 35.469546 24.092237) (xy 34.971408 24.092237) (xy 34.971408 25.497201)
+				)
+			)
+			(polygon
+				(pts
+					(xy 35.678813 25.497201) (xy 35.678813 23.809932) (xy 36.018565 23.809932) (xy 36.018565 25.497201)
+				)
+			)
+			(polygon
+				(pts
+					(xy 36.784237 25.497201) (xy 36.784237 24.787025) (xy 36.167924 23.809932) (xy 36.56625 23.809932)
+					(xy 36.962114 24.478766) (xy 37.350079 23.809932) (xy 37.741429 23.809932) (xy 37.122757 24.789385)
+					(xy 37.122757 25.497201)
+				)
+			)
 		)
 	)
 	(gr_text "{\n  \"ViaStitcher\": \"0.3.1\",\n  \"stitch_zone_0\": {\n    \"HSpacing\": \"1\",\n    \"VSpacing\": \"1\",\n    \"HOffset\": \"0\",\n    \"VOffset\": \"0\",\n    \"Clearance\": \"0\",\n    \"Randomize\": false,\n    \"Stagger\": false,\n    \"OnlyFilledCopper\": true\n  }\n}"

@@ -1,0 +1,16 @@
+# Lokalne ustawienia, blokady i kopie KiCada
+*.kicad_prl
+~*.lck
+.history/
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+fp-info-cache
+
+*.dsn
+*.ses
+
+# Pliki systemowe
+Thumbs.db
+.DS_Store

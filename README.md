@@ -1,0 +1,48 @@
+# SOFTIY Industrial Gateway
+
+I’m studying industrial automation, and right now we’re covering communication modules and control systems in class. That got me thinking, “Why not build one myself?” What’s the worst that could happen?.... I burn down half the house because 12 V somehow makes it from the CAN bus to the MCU?
+
+SOFTIY is a DIN rail gateway I designed to connect industrial devices that use CAN FD or RS-485 to a computer over Ethernet or Wi-Fi.
+
+Say I have a temperature sensor in a control cabinet and it only talks over RS-485. I want to be able to check the temperature from my laptop and see what happened overnight. The idea is for SOFTIY to read the sensor, translate the readings into a format my laptop understands and save a copy on the microSD card with the date and time.
+
+For now the firmware sends a random number to both the ESP32 and the RS-485 port once a second so I can compare what comes out on each side. Reading sensors, logging data and sending it over the network are still on my list. :0
+
+| SOFTIY Gateway | SoftiyPCB |
+| --- | --- |
+| ![Assembled gateway](media/studio/01-SOFTIY-produkt.png) | ![Populated PCB](media/studio/04-SOFTIY-PCB.png) |
+| ![Exploded view](media/SOFTIY-DIN-exploded.png) | ![Inside the housing](media/studio/03-SOFTIY-wnetrze.png) |
+
+## PCB layers
+
+| L1 · F.Cu | L2 · In1.Cu |
+| --- | --- |
+| ![Front copper](media/SoftiyPCB-F_Cu.svg) | ![Inner ground plane](media/SoftiyPCB-In1_Cu.svg) |
+| **L3 · In2.Cu** | **L4 · B.Cu** |
+| ![Inner routing](media/SoftiyPCB-In2_Cu.svg) | ![Back copper](media/SoftiyPCB-B_Cu.svg) |
+
+## Schematic
+
+![Complete SOFTIY Industrial Gateway schematic](media/SoftiyPCB-schematic.svg)
+
+## How it works
+
+The DC input feeds a 5 V converter followed by a 3.3 V converter. The STM32H753 connects to a TCAN1042 CAN FD transceiver, an isolated ADM2582E RS-485 transceiver and a LAN8742A Ethernet PHY. An ESP32-S3 module provides Wi-Fi. The PCF8523 keeps time on backup power, and the microSD socket provides removable storage for timestamped records.
+
+## Firmware
+
+Every second the [STM32](firmware/SoftiySTM/SoftiySTM.ino) sends the same random number from 0 to 100 to the [ESP32-S3](firmware/SoftiyESP/SoftiyESP.ino) and the RS-485 port. The ESP32 prints it in the Serial Monitor at 115200 baud. The RS-485 output runs at 9600 baud.
+
+The sketches use the Arduino board packages **STM32 MCU based boards** (Generic H753ZITx) and **esp32 by Espressif Systems** (ESP32S3 Dev Module). No extra libraries are needed.
+
+## A few thoughts at the end
+
+SOFTIY was a pretty tough little project, but I really enjoyed it. Looking back at the first few tracks I routed and then at the finished layout, I can see how much better I’ve gotten at routing. That’s probably the part I’m happiest with.
+
+I used AI to help me find my way around Fusion 360 UI, check whether the components I picked would work by looking through their datasheets, and translate my journal and README into English :3.
+
+One thing to keep in mind if you build your own is that the PCB has no mounting holes. The base supports it from underneath and the lid holds it in place. If yours still rattles after you tighten the lid, a small dab of electrically insulating, electronics-safe silicone on the supports should help. Go easy on it if you ever want to get the board out again, haha.
+
+Feel free to change either sketch whenever you like.
+
+Thanks for following along! I’m still figuring out how to light things in Blender, so go easy on me about the renders :(

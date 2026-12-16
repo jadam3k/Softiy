@@ -278,47 +278,7 @@ The first time I checked it the old offsets were back on disk. KiCad was still o
 
 ---
 
-## 0.15 DIN Rail Enclosure
-
-**DEVLOG | 12.12.2026**
-
-Small problem. I want to mount this thing on a DIN rail and I have exactly 0 mounting holes in my PCB.
-
-I didn't want to move a bunch of tracks just to fit screws through the board. So the idea was to let the PCB sit on 5 little supports and have the lid hold it down. The 4 screws go around the outside of the PCB. The clip on the back is a separate print because if I break it I would rather print a tiny clip again than the entire case.
-
-The first version had these really tall posts sticking out next to the PCB. They looked a bit ridiculous with the lid off. The inserts now sit down in the rim and the long part is on the lid instead. I still need to try this with an actual print.
-
-*I reopened the [Fusion file](Boards/SoftiyPCB/CAD/SOFTIY-DIN-assembly.f3d) on 15 December to grab these two screenshots. The PCB sits next to the case in this file.*
-
-With the lid hidden you can actually see the little supports. The four big holes in the corners are for the case screws. All four miss the PCB which is pretty much the whole point of this design lol.
-
-![Fusion view of the PCB next to the base with the lid hidden](media/screenshots%20for%20devlogs/fusion-base.png)
-
-With the lid back on you can see why there are rectangular holes above the terminals. The wires go in from the side but the screwdriver has to go in from the top.
-
-![Fusion view of the lid and screwdriver openings next to the PCB](media/screenshots%20for%20devlogs/fusion-cover.png)
-
-I had SWD written next to one opening and UART next to the other. Technically correct but I have 2 microcontrollers on this board and I know I'm going to forget which one is which.
-
-The top one now says STM32 SWD and the bottom one says ESP32 UART. I also wanted to be able to press BOOT and RESET without taking the whole thing apart.
-
-After that I made the renders in Blender. Here's how the board is supposed to sit in the base and how the whole thing goes together.
-
-![PCB seated in the base in Blender](media/studio/03-SOFTIY-wnetrze.png)
-
-![Exploded render of the lid, PCB, base and DIN clip](media/SOFTIY-DIN-exploded.png)
-
-I think the little white labels came out pretty nice. I'm still losing the battle with Blender lighting though :(
-
-![STM32 SWD and ESP32 UART labels on the lid](media/studio/05-SOFTIY-programowanie.png)
-
-**TIME: 4,2H**
-
-
----
-
-
-## 0.16 STM32 Firmware
+## 0.15 STM32 Firmware
 
 **DEVLOG | 14.12.2026**
 
@@ -332,7 +292,7 @@ The one bit that's different on the RS485 side is PD4. It goes high before sendi
 
 ---
 
-## 0.17 ESP32 Firmware
+## 0.16 ESP32 Firmware
 
 **DEVLOG | 14.12.2026**
 
@@ -344,6 +304,6 @@ I still need to try this on the actual board. If I see 42 on one side and 42 on 
 
 **TIME: 3 Minutes 22 secs (i speedruned lol)**
 
-*Quick note for the reviewer: If firmware hours only count when tracked through Hackatime then feel free to exclude entries 0.16 and 0.17 from my total. I'm fine with that :)*
+*Quick note for the reviewer: If firmware hours only count when tracked through Hackatime then feel free to exclude entries 0.15 and 0.16 from my total. I'm fine with that :)*
 
 ---

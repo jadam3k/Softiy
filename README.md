@@ -2,16 +2,13 @@
 
 I’m studying industrial automation, and right now we’re covering communication modules and control systems in class. That got me thinking, “Why not build one myself?” What’s the worst that could happen?.... I burn down half the house because 12 V somehow makes it from the CAN bus to the MCU?
 
-SOFTIY is a DIN rail gateway I designed to connect industrial devices that use CAN FD or RS-485 to a computer over Ethernet or Wi-Fi.
+SOFTIY is an industrial gateway board I designed to connect industrial devices that use CAN FD or RS-485 to a computer over Ethernet or Wi-Fi.
 
 Say I have a temperature sensor in a control cabinet and it only talks over RS-485. I want to be able to check the temperature from my laptop and see what happened overnight. The idea is for SOFTIY to read the sensor, translate the readings into a format my laptop understands and save a copy on the microSD card with the date and time.
 
 For now the firmware sends a random number to both the ESP32 and the RS-485 port once a second so I can compare what comes out on each side. Reading sensors, logging data and sending it over the network are still on my list. :0
 
-| SOFTIY Gateway | SoftiyPCB |
-| --- | --- |
-| ![Assembled gateway](media/studio/01-SOFTIY-produkt.png) | ![Populated PCB](media/studio/04-SOFTIY-PCB.png) |
-| ![Exploded view](media/SOFTIY-DIN-exploded.png) | ![Inside the housing](media/studio/03-SOFTIY-wnetrze.png) |
+![SOFTIY Industrial Gateway PCB](media/studio/04-SOFTIY-PCB.png)
 
 ## PCB layers
 
@@ -39,10 +36,14 @@ The sketches use the Arduino board packages **STM32 MCU based boards** (Generic 
 
 SOFTIY was a pretty tough little project, but I really enjoyed it. Looking back at the first few tracks I routed and then at the finished layout, I can see how much better I’ve gotten at routing. That’s probably the part I’m happiest with.
 
-I used AI to help me find my way around Fusion 360 UI, check whether the components I picked would work by looking through their datasheets, and translate my journal and README into English :3.
-
-One thing to keep in mind if you build your own is that the PCB has no mounting holes. The base supports it from underneath and the lid holds it in place. If yours still rattles after you tighten the lid, a small dab of electrically insulating, electronics-safe silicone on the supports should help. Go easy on it if you ever want to get the board out again, haha.
-
 Feel free to change either sketch whenever you like.
 
-Thanks for following along! I’m still figuring out how to light things in Blender, so go easy on me about the renders :(
+Thanks for following along!
+
+## Correction - 16 December 2026
+
+I used AI to create the enclosure. I lied about how I made it. My original README made it sound like I just needed help finding my way around Fusion. I should have been honest about that from the start and I'm sorry.
+
+I've removed the enclosure from this submission and taken its 4.2 hours out of the journal. Please exclude those hours from my review.
+
+I also used AI to check datasheets, help with the schematic and PCB layout, write the test sketches and prepare the renders and documentation.

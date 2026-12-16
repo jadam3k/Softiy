@@ -1,6 +1,28 @@
-**KiCad history**
+## KiCad history
 
-The [original KiCad saves](https://github.com/jadam3k/Softiy/commits/kicad-history/) cover the schematic and PCB from December 4 to 15. KiCad recorded 710 saves including 478 autosaves. The two routing views in entry 0.12 come from [12:59](https://github.com/jadam3k/Softiy/commit/625db52edb9175eb377a60e463043943de271379) and [13:37](https://github.com/jadam3k/Softiy/commit/5097bfd4dec332e2343a69144bdf9608708afbf7) on December 9.
+KiCad recorded [710 saves](https://github.com/jadam3k/Softiy/commits/kicad-history/) including 478 autosaves. I picked 19 that show how the schematic and board changed. Times are local to Poland (December 2026, UTC+1).
+
+| Date and time | Save | What to look for |
+| --- | --- | --- |
+| 4 Dec 21:33 | [`9f2074b`](https://github.com/jadam3k/Softiy/commit/9f2074be5e14352d439a96939ccfdc0a2faae592) | Power input with the fuse, Schottky diode and LMR38020 converter. |
+| 5 Dec 20:13 | [`eebd598`](https://github.com/jadam3k/Softiy/commit/eebd598c50f2b46b71e89b40ab3e391aca911a33) | The TPS62132 stage for the 3.3 V rail. |
+| 5 Dec 20:18 | [`5229fb2`](https://github.com/jadam3k/Softiy/commit/5229fb2a07f350bed73f32fb0713038da7e2ba1d) | CAN FD interface with the TCAN1042 transceiver. |
+| 6 Dec 13:34 | [`6446dd8`](https://github.com/jadam3k/Softiy/commit/6446dd8a123eef7e4ee81774ef67806bee71a38a) | Isolated RS-485 interface with the ADM2582E. |
+| 6 Dec 13:47 | [`671d54b`](https://github.com/jadam3k/Softiy/commit/671d54b1154f60a5796023d427e5baee31c447dc) | PCF8523 real-time clock. |
+| 6 Dec 14:00 | [`d8e7f2e`](https://github.com/jadam3k/Softiy/commit/d8e7f2e3b4cf335f1a8bc055896d45a985b32c74) | The microSD socket and its connections. |
+| 6 Dec 14:06 | [`7f0b953`](https://github.com/jadam3k/Softiy/commit/7f0b95319fe588a341136462a44b3f25984d09e4) | ESP32-S3 module with the external antenna connector. |
+| 8 Dec 14:25 | [`74cc7a6`](https://github.com/jadam3k/Softiy/commit/74cc7a684314d94629a7f1d402708f8f9fa0627b) | STM32H753 pin assignments, 8 MHz crystal and SWD header. |
+| 8 Dec 15:10 | [`aedd5ce`](https://github.com/jadam3k/Softiy/commit/aedd5cebecdc135499227889f2cfbbc8084dc722) | Ethernet schematic with the LAN8742A PHY and RJ45 jack. |
+| 8 Dec 20:00 | [`2ded422`](https://github.com/jadam3k/Softiy/commit/2ded4225ece81bd38d25d039219e1de0aedc4062) | All 129 footprints on the board before routing. |
+| 8 Dec 21:47 | [`94e94bb`](https://github.com/jadam3k/Softiy/commit/94e94bb160be71b44b6fb6e75c3a72c666d9d805) | A different placement with the microSD socket rotated 90 degrees. |
+| 9 Dec 12:38 | [`80aab3a`](https://github.com/jadam3k/Softiy/commit/80aab3aeda37d6a471bbb2ef3ac0c036a69664ae) | Port labels on the silkscreen and a GND pour. |
+| 9 Dec 12:53 | [`59cfaab`](https://github.com/jadam3k/Softiy/commit/59cfaab1f19d966e20a79efb2c03c2fd17a02d54) | Routing in progress with 439 track segments and 42 vias. |
+| 9 Dec 12:59 | [`625db52`](https://github.com/jadam3k/Softiy/commit/625db52edb9175eb377a60e463043943de271379) | First routing view in [entry 0.12](#012-the-rest-of-the-board). 707 track segments and 109 vias. |
+| 9 Dec 13:37 | [`5097bfd`](https://github.com/jadam3k/Softiy/commit/5097bfd4dec332e2343a69144bdf9608708afbf7) | Second view in entry 0.12. 1,289 track segments and 256 vias. |
+| 9 Dec 20:16 | [`ac775e5`](https://github.com/jadam3k/Softiy/commit/ac775e5e40a712ab70156398690198cc8eff7255) | Changes to the Ethernet TX and RX tracks. |
+| 12 Dec 12:54 | [`3ca9e23`](https://github.com/jadam3k/Softiy/commit/3ca9e23d106f1eb8a0e0483dd4e6b28a95930897) | All 129 model references now point to STEP files. |
+| 12 Dec 13:31 | [`306ebb9`](https://github.com/jadam3k/Softiy/commit/306ebb91cfab6ad3d2629d5ccdb98bd809423fe2) | Adjustments to 3D model offsets in the schematic library. |
+| 15 Dec 16:52 | [`8658e9c`](https://github.com/jadam3k/Softiy/commit/8658e9ccebf8a3eccbb952d4c8f87dbb27373fad) | Final schematic save in the archive with changes to wire junction positions. |
 
 ## 0.1 Project Initialization
 

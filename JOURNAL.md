@@ -1,3 +1,7 @@
+**KiCad history**
+
+The [original KiCad saves](https://github.com/jadam3k/Softiy/commits/kicad-history/) cover the schematic and PCB from December 4 to 15. KiCad recorded 710 saves including 478 autosaves. The two routing views in entry 0.12 come from [12:59](https://github.com/jadam3k/Softiy/commit/625db52edb9175eb377a60e463043943de271379) and [13:37](https://github.com/jadam3k/Softiy/commit/5097bfd4dec332e2343a69144bdf9608708afbf7) on December 9.
+
 ## 0.1 Project Initialization
 
 **DEVLOG | 01.12.2026**

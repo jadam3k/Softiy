@@ -40,10 +40,15 @@ Feel free to change either sketch whenever you like.
 
 Thanks for following along!
 
-## Correction - 16 December 2026
+## Correction
 
 I used AI to create the enclosure. I lied about how I made it. My original README made it sound like I just needed help finding my way around Fusion. I should have been honest about that from the start and I'm sorry.
 
 I've removed the enclosure from this submission and taken its 4.2 hours out of the journal. Please exclude those hours from my review.
 
 I also used AI to check datasheets, help with the schematic and PCB layout, write the test sketches and prepare the renders and documentation.
+
+
+For the schematic, I used AI to check the MCU pinout and datasheets and help me find suitable components for some of the main circuits. For the PCB layout, I asked about Ethernet differential pairs, track widths, power routing and component placement. I did the initial placement and routing myself.
+
+I wrote my journal in Polish and used AI to translate it into English and help with the README. AI also helped prepare the renders, but I didn't log any separate hours for rendering.
